@@ -17,6 +17,10 @@ on:
         description: "Solo revisar: compila y corre las pruebas de D21, sin publicar"
         type: boolean
         default: false
+      sin_publicar:
+        description: "Compilar el zip de prueba (queda como artefacto del run) sin publicar la release"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -205,7 +209,7 @@ jobs:
   publicar:
     name: Firmar y publicar
     needs: compilar
-    if: needs.compilar.outputs.seguir == 'true'
+    if: needs.compilar.outputs.seguir == 'true' && !inputs.sin_publicar
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
