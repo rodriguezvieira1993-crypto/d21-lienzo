@@ -36,6 +36,7 @@ jobs:
       CARGO_TERM_COLOR: always
       CARGO_INCREMENTAL: 0
       TARGET: x86_64-pc-windows-msvc
+      MSYS_NO_PATHCONV: "1" # que Git Bash no convierta «rama:ruta» en ruta de Windows
     steps:
       - uses: actions/checkout@v4
         with:
