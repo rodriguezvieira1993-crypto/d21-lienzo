@@ -1,0 +1,10 @@
+D21 Lienzo
+
+Copia de PhotoCraft (https://github.com/storytold/photocraft, licencia MIT o Apache-2.0) con el
+menú y el panel de ATLAS de D21. La instala y la actualiza el D21 Launcher.
+
+photocraft.exe      el programa
+photocraft-cli.exe  la línea de comandos (la usa Laura)
+portable.txt        guarda preferencias y pinceles en la carpeta PhotoCraftData de al lado
+
+Código: https://github.com/rodriguezvieira1993-crypto/d21-lienzo (rama d21)
