@@ -89,6 +89,9 @@ pub const SHELL_COMMANDS: &[(&str, &str, &[&str], Option<&str>)] = &[
     ("help.checkForUpdates", "Check for Updates…", &["Help"], None),
     ("help.systemInfo", "System Info…", &["Help"], None),
     ("help.about", "About PhotoCraft", &["Help"], None),
+    // D21 Lienzo: el menú ATLAS (el panel vive en `ui-egui/src/d21_atlas.rs`).
+    ("window.panel.atlas", "Activar panel ATLAS", &["ATLAS"], None),
+    ("d21.abrirAtlas", "Abrir ATLAS", &["ATLAS"], None),
 ];
 
 /// The tools, in toolbar order: shortcut id (`tools.select.<tool>`), Photoshop's name for it

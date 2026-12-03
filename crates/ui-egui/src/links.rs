@@ -14,8 +14,15 @@ pub const GITHUB: &str = "https://github.com/storytold/photocraft";
 pub const ISSUES: &str = "https://github.com/storytold/photocraft/issues";
 
 /// Help-menu link commands: (id, url). Labels live in `menus::UI_COMMANDS`.
-pub const COMMANDS: &[(&str, &str)] =
-    &[("help.discord", DISCORD), ("help.website", APP_PAGE), ("help.artcraftWebsite", ARTCRAFT_WEBSITE), ("help.github", GITHUB), ("help.reportIssue", ISSUES)];
+pub const COMMANDS: &[(&str, &str)] = &[
+    ("help.discord", DISCORD),
+    ("help.website", APP_PAGE),
+    ("help.artcraftWebsite", ARTCRAFT_WEBSITE),
+    ("help.github", GITHUB),
+    ("help.reportIssue", ISSUES),
+    // D21 Lienzo: ATLAS › Abrir ATLAS.
+    ("d21.abrirAtlas", crate::d21_atlas::ATLAS_URL),
+];
 
 pub fn url_for(id: &str) -> Option<&'static str> {
     static URLS: std::sync::OnceLock<std::collections::HashMap<&'static str, &'static str>> = std::sync::OnceLock::new();

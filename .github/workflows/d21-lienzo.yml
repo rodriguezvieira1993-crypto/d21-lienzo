@@ -13,6 +13,10 @@ on:
         description: "Publicar aunque no haya nada nuevo"
         type: boolean
         default: false
+      revisar:
+        description: "Solo revisar: compila y corre las pruebas de D21, sin publicar"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -23,8 +27,35 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  revisar:
+    name: Revisar (compilar y pruebas de D21)
+    if: inputs.revisar
+    runs-on: windows-latest
+    timeout-minutes: 120
+    env:
+      CARGO_TERM_COLOR: always
+      CARGO_INCREMENTAL: 0
+      MSYS_NO_PATHCONV: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Rust
+        shell: bash
+        run: rustup toolchain install && rustc -vV
+      - uses: Swatinem/rust-cache@v2
+        with:
+          key: d21-revisar
+      - name: Compilar
+        shell: bash
+        run: cargo check --locked -p photocraft -p photocraft-cli
+      - name: Pruebas de D21
+        shell: bash
+        run: cargo test --locked -p photocraft-ui-egui --lib d21_
+
   compilar:
     name: Fusionar y compilar (Windows x64)
+    if: ${{ !inputs.revisar }}
     runs-on: windows-latest
     timeout-minutes: 180
     outputs:

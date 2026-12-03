@@ -6,7 +6,7 @@ use super::menu_gate;
 
 /// Mnemonic letters of the top-level menus (File F, Edit E, …). A title takes its letter only when
 /// no earlier title took it.
-pub(super) const TOP_PREFERRED: [(&str, char); 10] = [
+pub(super) const TOP_PREFERRED: [(&str, char); 11] = [
     ("File", 'F'),
     ("Edit", 'E'),
     ("Image", 'I'),
@@ -16,6 +16,7 @@ pub(super) const TOP_PREFERRED: [(&str, char); 10] = [
     ("Filter", 'T'),
     ("View", 'V'),
     ("Window", 'W'),
+    ("ATLAS", 'A'),
     ("Help", 'H'),
 ];
 
