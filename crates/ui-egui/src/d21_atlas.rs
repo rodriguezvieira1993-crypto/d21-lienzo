@@ -538,7 +538,8 @@ fn cuerpo(e: &mut Estado, ui: &mut egui::Ui, ctx: &egui::Context, acciones: &mut
     });
     ui.separator();
 
-    let alto_pie = 64.0;
+    // Lo que ocupa el pie: cuántas elegidas, «Laura hace N a la vez», el botón y un aviso.
+    let alto_pie = 118.0;
     egui::ScrollArea::vertical()
         .id_salt("d21-atlas-fichas")
         .auto_shrink([false, false])
