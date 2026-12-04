@@ -121,6 +121,13 @@ struct Conversacion {
     exportando: bool,
 }
 
+impl Conversacion {
+    /// Laura trabaja o la pieza sube: hay que seguir preguntándole al launcher.
+    fn esperando_al_launcher(&self) -> bool {
+        self.vista.as_ref().is_some_and(|v| v.pensando || v.subida.as_deref() == Some("subiendo"))
+    }
+}
+
 enum Voz {
     Quieta,
     Ocupada,
@@ -302,13 +309,11 @@ pub(super) fn panel(app: &mut PhotocraftApp, ui: &mut egui::Ui, ctx: &egui::Cont
             _ => None,
         };
         // Mientras Laura trabaja o la pieza sube, se pregunta seguido.
-        let (ocupada, toca) = {
+        let toca = {
             let c = e.conv.entry(doc.id).or_default();
-            let ocupada = c.vista.as_ref().is_some_and(|v| v.pensando || v.subida.as_deref() == Some("subiendo"));
-            let toca = (ocupada && !c.pidiendo && c.ultima.is_none_or(|t| t.elapsed() > Duration::from_millis(1500)))
+            (c.esperando_al_launcher() && !c.pidiendo && c.ultima.is_none_or(|t| t.elapsed() > Duration::from_millis(1500)))
                 .then(|| c.vista.as_ref().map(|v| v.id.clone()))
-                .flatten();
-            (ocupada, toca)
+                .flatten()
         };
         if let Some(id) = toca {
             drop(e);
@@ -317,9 +322,6 @@ pub(super) fn panel(app: &mut PhotocraftApp, ui: &mut egui::Ui, ctx: &egui::Cont
         }
         let c = e.conv.entry(doc.id).or_default();
         cuerpo(c, ui, &doc, &mut acciones, (grabando_aqui, voz_ocupada, segundos));
-        if ocupada || segundos.is_some() {
-            ctx.request_repaint_after(Duration::from_millis(500));
-        }
     }
     for a in acciones {
         match a {
@@ -330,6 +332,16 @@ pub(super) fn panel(app: &mut PhotocraftApp, ui: &mut egui::Ui, ctx: &egui::Cont
             Accion::Detener(id) => orden(doc.id, format!("/v1/chat/{id}/detener"), json!({}), ctx),
             Accion::Voz(que) => voz(doc.id, que, ctx),
         }
+    }
+    // El panel es una vista memorizada: si no pide volver por el runtime de craft, el cuadro
+    // siguiente repite su dibujo viejo y ni pregunta al launcher ni muestra lo que trajo un hilo
+    // (con `ctx.request_repaint_after` de egui se quedaba en «Mirando el documento…»).
+    let e = estado();
+    let algo_en_curso = !matches!(e.voz, Voz::Quieta)
+        || e.conv.get(&doc.id).is_some_and(|c| c.pidiendo || c.exportando || c.esperando_al_launcher());
+    drop(e);
+    if algo_en_curso {
+        craft::ui::runtime::frame::request_repaint_after(ctx, 0.5);
     }
 }
 

@@ -470,7 +470,9 @@ pub(crate) fn panel(app: &mut PhotocraftApp, ui: &mut egui::Ui) {
         if !e.pestana_chat {
             cuerpo(&mut e, ui, &ctx, &mut acciones);
         }
-        ctx.request_repaint_after(ritmo_laura(&e).min(REFRESCO));
+        // Vista memorizada: volver se pide por el runtime de craft (con el de egui el panel repetía
+        // su dibujo viejo y el progreso de Laura no se movía hasta tocar la ventana).
+        craft::ui::runtime::frame::request_repaint_after(&ctx, ritmo_laura(&e).min(REFRESCO).as_secs_f64());
     }
     // El chat toma su propio candado: el del panel ya está suelto.
     if estado().pestana_chat {
