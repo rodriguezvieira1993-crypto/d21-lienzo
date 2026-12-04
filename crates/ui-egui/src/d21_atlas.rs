@@ -8,6 +8,8 @@
 //! fichas al D21 Launcher por su canal privado (`127.0.0.1`, puerto y llave en
 //! `%LOCALAPPDATA%\D21\Lienzo\canal.json`, que el launcher reescribe cada vez que arranca).
 //!
+//! La pestaña «Laura» (Fase 5) es el chat con Laura sobre el documento abierto: `d21_atlas/chat.rs`.
+//!
 //! Todo vive en este archivo para que la fusión semanal con PhotoCraft no choque: fuera de aquí solo
 //! hay una línea en el registro de paneles, dos comandos y el título del menú «ATLAS».
 
@@ -21,6 +23,8 @@ use egui::{Color32, RichText};
 use serde_json::{Value, json};
 
 use crate::PhotocraftApp;
+
+mod chat;
 
 /// ATLAS en internet: «Abrir ATLAS» y «Abrir en ATLAS» (la ruta de cada ficha va detrás).
 pub const ATLAS_URL: &str = "https://atlas-app.7iw1lw.easypanel.host";
@@ -127,6 +131,8 @@ struct Estado {
     abiertos: HashSet<String>,
     /// La nota para el PM de cada pieza lista, mientras se escribe.
     notas: HashMap<String, String>,
+    /// La pestaña «Laura» (el chat) en vez de «Fichas».
+    pestana_chat: bool,
 }
 
 fn estado() -> std::sync::MutexGuard<'static, Estado> {
@@ -145,6 +151,7 @@ fn estado() -> std::sync::MutexGuard<'static, Estado> {
             laura_aviso: None,
             abiertos: HashSet::new(),
             notas: HashMap::new(),
+            pestana_chat: false,
         })
     })
     .lock()
@@ -459,8 +466,15 @@ pub(crate) fn panel(app: &mut PhotocraftApp, ui: &mut egui::Ui) {
             e.abiertos.insert(id);
             acciones.push(Accion::AbrirPieza(psd));
         }
-        cuerpo(&mut e, ui, &ctx, &mut acciones);
+        pestanas(&mut e, ui);
+        if !e.pestana_chat {
+            cuerpo(&mut e, ui, &ctx, &mut acciones);
+        }
         ctx.request_repaint_after(ritmo_laura(&e).min(REFRESCO));
+    }
+    // El chat toma su propio candado: el del panel ya está suelto.
+    if estado().pestana_chat {
+        chat::panel(app, ui, &ctx);
     }
     for a in acciones {
         match a {
@@ -481,6 +495,20 @@ fn abrir_pieza(app: &mut PhotocraftApp, psd: &str) {
 
 #[cfg(target_arch = "wasm32")]
 fn abrir_pieza(_app: &mut PhotocraftApp, _psd: &str) {}
+
+/// «Fichas» · «Laura»: las fichas de ATLAS o el chat con Laura sobre el documento abierto.
+fn pestanas(e: &mut Estado, ui: &mut egui::Ui) {
+    ui.add_space(2.0);
+    ui.horizontal(|ui| {
+        if ui.add(egui::Button::new("Fichas").selected(!e.pestana_chat)).clicked() {
+            e.pestana_chat = false;
+        }
+        if ui.add(egui::Button::new("Laura").selected(e.pestana_chat)).on_hover_text("Habla con Laura sobre este documento").clicked() {
+            e.pestana_chat = true;
+        }
+    });
+    ui.separator();
+}
 
 fn cuerpo(e: &mut Estado, ui: &mut egui::Ui, ctx: &egui::Context, acciones: &mut Vec<Accion>) {
     ui.add_space(4.0);
