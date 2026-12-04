@@ -1,22 +1,24 @@
 //! D21 LIENZO · EL PANEL ATLAS (código de D21, no de PhotoCraft; Fase 3 del plan «Laura dentro de
 //! PhotoCraft»).
 //!
-//! Enseña las fichas de diseño de ATLAS (Hoy · Semana · Asignadas) para elegir varias y, desde la
-//! Fase 4, mandárselas a Laura. El Lienzo nunca habla con ATLAS ni guarda su clave: le pide las
+//! Enseña las fichas de diseño de ATLAS (Hoy · Semana · Asignadas) para elegir varias y mandárselas
+//! a Laura (Fase 4): el launcher la arranca por cada ficha, hasta N a la vez; aquí se ve el paso y el
+//! porcentaje de cada pieza, la pieza terminada se abre sola como pestaña nueva y desde aquí se sube
+//! a la ficha de ATLAS (pasa a revisión de arte del PM). El Lienzo nunca habla con ATLAS ni guarda su clave: le pide las
 //! fichas al D21 Launcher por su canal privado (`127.0.0.1`, puerto y llave en
 //! `%LOCALAPPDATA%\D21\Lienzo\canal.json`, que el launcher reescribe cada vez que arranca).
 //!
 //! Todo vive en este archivo para que la fusión semanal con PhotoCraft no choque: fuera de aquí solo
 //! hay una línea en el registro de paneles, dos comandos y el título del menú «ATLAS».
 
-use std::collections::HashSet;
+use std::collections::{HashMap, HashSet};
 use std::io::{Read, Write};
 use std::net::{SocketAddr, TcpStream};
 use std::sync::{Mutex, OnceLock};
 use std::time::{Duration, Instant};
 
 use egui::{Color32, RichText};
-use serde_json::Value;
+use serde_json::{Value, json};
 
 use crate::PhotocraftApp;
 
@@ -77,6 +79,37 @@ enum Carga {
     Error(String),
 }
 
+/// Un trabajo de Laura tal como lo cuenta el launcher (`GET /v1/laura`).
+#[derive(Clone, Debug, PartialEq)]
+struct Trabajo {
+    id: String,
+    ficha: String,
+    titulo: String,
+    cliente: String,
+    estado: String,
+    paso: String,
+    porcentaje: u8,
+    psd: Option<String>,
+    entregables: usize,
+    notas: Option<String>,
+    error: Option<String>,
+    subida: Option<String>,
+    subida_error: Option<String>,
+}
+
+impl Trabajo {
+    fn en_curso(&self) -> bool {
+        matches!(self.estado.as_str(), "en_cola" | "trabajando") || self.subida.as_deref() == Some("subiendo")
+    }
+}
+
+struct Laura {
+    max: u8,
+    /// Hay Claude Code y el agente de Laura en esta computadora.
+    lista: bool,
+    trabajos: Vec<Trabajo>,
+}
+
 struct Estado {
     carga: Carga,
     ultima: Option<Instant>,
@@ -84,6 +117,16 @@ struct Estado {
     vista: Vista,
     elegidas: HashSet<String>,
     abierta: Option<String>,
+    /// None = todavía no se sabe; Some(Err) = el launcher no tiene a Laura (versión vieja o cerrado).
+    laura: Option<Result<Laura, String>>,
+    laura_ultima: Option<Instant>,
+    laura_pidiendo: bool,
+    /// Lo que respondió el launcher a la última orden, si fue un error.
+    laura_aviso: Option<String>,
+    /// Piezas ya abiertas como pestaña (o que estaban listas al abrir el panel).
+    abiertos: HashSet<String>,
+    /// La nota para el PM de cada pieza lista, mientras se escribe.
+    notas: HashMap<String, String>,
 }
 
 fn estado() -> std::sync::MutexGuard<'static, Estado> {
@@ -96,6 +139,12 @@ fn estado() -> std::sync::MutexGuard<'static, Estado> {
             vista: Vista::Hoy,
             elegidas: HashSet::new(),
             abierta: None,
+            laura: None,
+            laura_ultima: None,
+            laura_pidiendo: false,
+            laura_aviso: None,
+            abiertos: HashSet::new(),
+            notas: HashMap::new(),
         })
     })
     .lock()
@@ -144,12 +193,25 @@ fn leer_respuesta(bruto: &[u8]) -> Option<(u16, Vec<u8>)> {
 }
 
 fn get(ruta: &str) -> Result<(u16, Value), String> {
+    pedir("GET", ruta, None)
+}
+
+fn post(ruta: &str, cuerpo: &Value) -> Result<(u16, Value), String> {
+    pedir("POST", ruta, Some(cuerpo))
+}
+
+fn pedir(metodo: &str, ruta: &str, cuerpo: Option<&Value>) -> Result<(u16, Value), String> {
     let (puerto, llave) = canal()?;
     let dir = SocketAddr::from(([127, 0, 0, 1], puerto));
     let mut s = TcpStream::connect_timeout(&dir, Duration::from_secs(3)).map_err(|_| SIN_LAUNCHER.to_string())?;
     let _ = s.set_read_timeout(Some(Duration::from_secs(40)));
-    write!(s, "GET {ruta} HTTP/1.1\r\nHost: 127.0.0.1:{puerto}\r\nAuthorization: Bearer {llave}\r\nConnection: close\r\n\r\n")
-        .map_err(|_| SIN_LAUNCHER.to_string())?;
+    let cuerpo = cuerpo.map(Value::to_string).unwrap_or_default();
+    write!(
+        s,
+        "{metodo} {ruta} HTTP/1.1\r\nHost: 127.0.0.1:{puerto}\r\nAuthorization: Bearer {llave}\r\nContent-Type: application/json\r\nContent-Length: {}\r\nConnection: close\r\n\r\n{cuerpo}",
+        cuerpo.len()
+    )
+    .map_err(|_| SIN_LAUNCHER.to_string())?;
     let mut bruto = Vec::new();
     s.read_to_end(&mut bruto).map_err(|_| "El D21 Launcher no respondió a tiempo.".to_string())?;
     let (estado, cuerpo) = leer_respuesta(&bruto).ok_or("Respuesta rara del D21 Launcher.")?;
@@ -222,6 +284,94 @@ fn lanzar(e: &mut Estado, ctx: &egui::Context) {
     });
 }
 
+// ─────────────────────────── Laura (por el launcher) ───────────────────────────
+
+fn trabajo_de(v: &Value) -> Option<Trabajo> {
+    Some(Trabajo {
+        id: texto(&v["id"])?,
+        ficha: texto(&v["ficha"]).unwrap_or_default(),
+        titulo: texto(&v["titulo"]).unwrap_or_default(),
+        cliente: texto(&v["cliente"]).unwrap_or_default(),
+        estado: texto(&v["estado"]).unwrap_or_default(),
+        paso: texto(&v["paso"]).unwrap_or_default(),
+        porcentaje: v["porcentaje"].as_u64().map_or(0, |n| n.min(100) as u8),
+        psd: texto(&v["psd"]),
+        entregables: v["entregables"].as_array().map_or(0, Vec::len),
+        notas: texto(&v["notas"]),
+        error: texto(&v["error"]),
+        subida: texto(&v["subida"]),
+        subida_error: texto(&v["subida_error"]),
+    })
+}
+
+fn laura_de(v: &Value) -> Option<Laura> {
+    Some(Laura {
+        max: v["max"].as_u64().map_or(3, |n| n.clamp(1, 5) as u8),
+        lista: v["listo_para_laura"].as_bool().unwrap_or(false),
+        trabajos: v["trabajos"].as_array()?.iter().filter_map(trabajo_de).collect(),
+    })
+}
+
+/// Lo que el launcher necesita de cada ficha para el encargo de Laura.
+fn encargo_de(f: &Ficha) -> Value {
+    json!({
+        "id": f.id, "titulo": f.titulo, "cliente": f.cliente, "detalle": f.detalle, "entrega": f.entrega,
+        "copy": f.copy, "caption": f.caption, "brief": f.brief, "indicacion": f.indicacion,
+        "nota_pm": f.nota_pm, "vuelta": f.vuelta, "marca": f.marca, "ruta": f.ruta,
+    })
+}
+
+/// Una respuesta del launcher sobre Laura: su estado, o el error para mostrar.
+fn respuesta_laura(r: Result<(u16, Value), String>) -> Result<Laura, String> {
+    let (codigo, v) = r?;
+    match codigo {
+        200 => laura_de(&v).ok_or_else(|| "Respuesta rara del D21 Launcher.".to_string()),
+        404 => Err("Actualiza el D21 Launcher para trabajar con Laura.".into()),
+        _ => Err(texto(&v["mensaje"]).unwrap_or_else(|| format!("El D21 Launcher respondió {codigo}."))),
+    }
+}
+
+/// Pide (o manda) algo de Laura en segundo plano y deja el resultado en el estado.
+fn laura_en_fondo(e: &mut Estado, ctx: &egui::Context, orden: Option<(String, Value)>) {
+    e.laura_pidiendo = true;
+    e.laura_ultima = Some(Instant::now());
+    let ctx = ctx.clone();
+    std::thread::spawn(move || {
+        let es_orden = orden.is_some();
+        let r = respuesta_laura(match &orden {
+            Some((ruta, cuerpo)) => post(ruta, cuerpo),
+            None => get("/v1/laura"),
+        });
+        let mut e = estado();
+        e.laura_pidiendo = false;
+        match r {
+            Ok(l) => {
+                if e.laura.is_none() || matches!(e.laura, Some(Err(_))) {
+                    // Lo que ya estaba listo al abrir el panel no se vuelve a abrir solo.
+                    for t in l.trabajos.iter().filter(|t| t.estado == "lista") {
+                        e.abiertos.insert(t.id.clone());
+                    }
+                }
+                e.laura = Some(Ok(l));
+                if es_orden {
+                    e.laura_aviso = None;
+                }
+            }
+            Err(m) if es_orden => e.laura_aviso = Some(m),
+            Err(m) => e.laura = Some(Err(m)),
+        }
+        ctx.request_repaint();
+    });
+}
+
+/// Cada cuánto se pregunta por Laura: seguido mientras trabaja, de vez en cuando si no.
+fn ritmo_laura(e: &Estado) -> Duration {
+    match &e.laura {
+        Some(Ok(l)) if l.trabajos.iter().any(Trabajo::en_curso) => Duration::from_secs(2),
+        _ => Duration::from_secs(30),
+    }
+}
+
 // ─────────────────────────── Fechas ───────────────────────────
 
 /// Días desde 1970-01-01 de un `YYYY-MM-DD` (calendario civil).
@@ -279,6 +429,8 @@ const AMBAR: Color32 = Color32::from_rgb(0xfb, 0xbf, 0x24);
 /// Lo que el panel pide hacer fuera del candado del estado.
 enum Accion {
     Abrir(String),
+    /// Abrir el PSD que dejó Laura como pestaña nueva.
+    AbrirPieza(String),
 }
 
 /// El cuerpo del panel ATLAS (registro de paneles: `atlas`).
@@ -290,17 +442,45 @@ pub(crate) fn panel(app: &mut PhotocraftApp, ui: &mut egui::Ui) {
         if !e.pidiendo && e.ultima.is_none_or(|t| t.elapsed() > REFRESCO) {
             lanzar(&mut e, &ctx);
         }
+        if !e.laura_pidiendo && e.laura_ultima.is_none_or(|t| t.elapsed() > ritmo_laura(&e)) {
+            laura_en_fondo(&mut e, &ctx, None);
+        }
+        // Lo que Laura terminó desde la última vez se abre solo, una vez.
+        let nuevas: Vec<(String, String)> = match &e.laura {
+            Some(Ok(l)) => l
+                .trabajos
+                .iter()
+                .filter(|t| t.estado == "lista" && !e.abiertos.contains(&t.id))
+                .filter_map(|t| t.psd.clone().map(|p| (t.id.clone(), p)))
+                .collect(),
+            _ => vec![],
+        };
+        for (id, psd) in nuevas {
+            e.abiertos.insert(id);
+            acciones.push(Accion::AbrirPieza(psd));
+        }
         cuerpo(&mut e, ui, &ctx, &mut acciones);
+        ctx.request_repaint_after(ritmo_laura(&e).min(REFRESCO));
     }
     for a in acciones {
         match a {
             Accion::Abrir(url) => {
                 crate::links::open(app, &ctx, &url);
             }
+            Accion::AbrirPieza(psd) => abrir_pieza(app, &psd),
         }
     }
-    ctx.request_repaint_after(REFRESCO);
 }
+
+#[cfg(not(target_arch = "wasm32"))]
+fn abrir_pieza(app: &mut PhotocraftApp, psd: &str) {
+    if let Err(m) = app.open_path(psd) {
+        estado().laura_aviso = Some(format!("No pude abrir la pieza: {m}"));
+    }
+}
+
+#[cfg(target_arch = "wasm32")]
+fn abrir_pieza(_app: &mut PhotocraftApp, _psd: &str) {}
 
 fn cuerpo(e: &mut Estado, ui: &mut egui::Ui, ctx: &egui::Context, acciones: &mut Vec<Accion>) {
     ui.add_space(4.0);
@@ -364,6 +544,7 @@ fn cuerpo(e: &mut Estado, ui: &mut egui::Ui, ctx: &egui::Context, acciones: &mut
         .auto_shrink([false, false])
         .max_height((ui.available_height() - alto_pie).max(80.0))
         .show(ui, |ui| {
+            seccion_laura(e, ui, ctx, acciones);
             if visibles.is_empty() {
                 ui.add_space(8.0);
                 ui.label(RichText::new("No hay fichas en esta vista.").weak());
@@ -375,14 +556,194 @@ fn cuerpo(e: &mut Estado, ui: &mut egui::Ui, ctx: &egui::Context, acciones: &mut
         });
 
     ui.separator();
+    pie(e, ui, ctx, &fichas);
+}
+
+/// «3 fichas elegidas · Laura hace [3] a la vez» y «Ejecutar con Laura (3)».
+fn pie(e: &mut Estado, ui: &mut egui::Ui, ctx: &egui::Context, fichas: &[Ficha]) {
     let n = e.elegidas.len();
-    ui.label(match n {
-        0 => "Elige una o varias fichas.".to_string(),
-        1 => "1 ficha elegida".to_string(),
-        n => format!("{n} fichas elegidas"),
+    let (lista, max, problema) = match &e.laura {
+        Some(Ok(l)) => (l.lista, l.max, (!l.lista).then(|| "Laura no está instalada en esta computadora (falta Claude Code o su agente).".to_string())),
+        Some(Err(m)) => (false, 3, Some(m.clone())),
+        None => (false, 3, Some("Preguntando por Laura al D21 Launcher…".into())),
+    };
+    ui.horizontal(|ui| {
+        ui.label(match n {
+            0 => "Elige una o varias fichas.".to_string(),
+            1 => "1 ficha elegida".to_string(),
+            n => format!("{n} fichas elegidas"),
+        });
+        if lista {
+            ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
+                ui.label("a la vez");
+                let mut m = max;
+                let cambio = egui::ComboBox::from_id_salt("d21-laura-max")
+                    .width(42.0)
+                    .selected_text(m.to_string())
+                    .show_ui(ui, |ui| {
+                        for k in 1..=5u8 {
+                            ui.selectable_value(&mut m, k, k.to_string());
+                        }
+                    });
+                if m != max && !e.laura_pidiendo {
+                    laura_en_fondo(e, ctx, Some(("/v1/laura/max".into(), json!({ "max": m }))));
+                }
+                let _ = cambio;
+                ui.label("Laura hace");
+            });
+        }
     });
-    ui.add_enabled(false, egui::Button::new("Ejecutar con Laura"))
-        .on_disabled_hover_text("Llega en la próxima versión del D21 Lienzo (Fase 4).");
+    let texto_boton = if n > 0 { format!("Ejecutar con Laura ({n})") } else { "Ejecutar con Laura".into() };
+    let b = ui.add_enabled(lista && n > 0 && !e.laura_pidiendo, egui::Button::new(texto_boton));
+    let b = match &problema {
+        Some(p) => b.on_disabled_hover_text(p.as_str()),
+        None => b.on_disabled_hover_text("Elige una o varias fichas."),
+    };
+    if b.clicked() {
+        let encargos: Vec<Value> = fichas.iter().filter(|f| e.elegidas.contains(&f.id)).map(encargo_de).collect();
+        e.elegidas.clear();
+        laura_en_fondo(e, ctx, Some(("/v1/laura".into(), json!({ "fichas": encargos }))));
+    }
+    if let Some(a) = &e.laura_aviso {
+        ui.add(egui::Label::new(RichText::new(a.as_str()).small().color(ROJO)).wrap());
+    }
+}
+
+/// «Laura está trabajando»: una fila por pieza con su barra, o lo que quedó listo para revisar y subir.
+fn seccion_laura(e: &mut Estado, ui: &mut egui::Ui, ctx: &egui::Context, acciones: &mut Vec<Accion>) {
+    let trabajos = match &e.laura {
+        Some(Ok(l)) if !l.trabajos.is_empty() => l.trabajos.clone(),
+        _ => return,
+    };
+    let activos = trabajos.iter().filter(|t| t.estado == "trabajando").count();
+    let listas = trabajos.iter().filter(|t| t.estado == "lista").count();
+    let mut cabeza = String::from(if activos > 0 { "Laura está trabajando" } else { "Laura" });
+    if activos > 0 {
+        cabeza.push_str(&format!(" · {activos} a la vez"));
+    }
+    if listas > 0 {
+        cabeza.push_str(&format!(" · {listas} {}", if listas == 1 { "lista" } else { "listas" }));
+    }
+    ui.label(RichText::new(cabeza).strong());
+    ui.add_space(2.0);
+    for t in trabajos.iter().rev() {
+        trabajo_ui(e, ui, ctx, t, acciones);
+        ui.add_space(3.0);
+    }
+    ui.separator();
+}
+
+fn trabajo_ui(e: &mut Estado, ui: &mut egui::Ui, ctx: &egui::Context, t: &Trabajo, acciones: &mut Vec<Accion>) {
+    let orden = |accion: &str| (format!("/v1/laura/{}/{accion}", t.id), json!({}));
+    let mut mandar: Option<(String, Value)> = None;
+    egui::Frame::group(ui.style()).show(ui, |ui| {
+        ui.set_width(ui.available_width());
+        let cabeza = if t.cliente.is_empty() { recortar(&t.titulo, 70) } else { format!("{} · {}", t.cliente, recortar(&t.titulo, 60)) };
+        ui.label(RichText::new(cabeza).small());
+        match t.estado.as_str() {
+            "trabajando" => {
+                ui.add(
+                    egui::ProgressBar::new(f32::from(t.porcentaje) / 100.0)
+                        .desired_height(14.0)
+                        .text(RichText::new(format!("{}% · {}", t.porcentaje, recortar(&t.paso, 60))).small()),
+                );
+                if ui.small_button("Cancelar").clicked() {
+                    mandar = Some(orden("cancelar"));
+                }
+            }
+            "en_cola" => {
+                ui.horizontal(|ui| {
+                    ui.label(RichText::new("En espera: empieza cuando termine otra").small().weak());
+                    if ui.small_button("Cancelar").clicked() {
+                        mandar = Some(orden("cancelar"));
+                    }
+                });
+            }
+            "lista" => {
+                let subida = t.subida.as_deref();
+                ui.horizontal_wrapped(|ui| {
+                    ui.label(RichText::new("Lista").small().strong().color(AZUL));
+                    match subida {
+                        Some("subida") => {
+                            ui.label(RichText::new("· subida a la ficha, en revisión de arte").small().weak());
+                        }
+                        Some("subiendo") => {
+                            ui.spinner();
+                            ui.label(RichText::new("Subiendo a la ficha…").small().weak());
+                        }
+                        _ => {}
+                    }
+                });
+                if let Some(n) = &t.notas {
+                    ui.add(egui::Label::new(RichText::new(recortar(n, 400)).small().weak()).wrap());
+                }
+                ui.horizontal_wrapped(|ui| {
+                    if let Some(p) = &t.psd
+                        && ui.small_button("Abrir").clicked()
+                    {
+                        acciones.push(Accion::AbrirPieza(p.clone()));
+                    }
+                    if ui.small_button("Carpeta").clicked() {
+                        mandar = Some(orden("carpeta"));
+                    }
+                    if subida == Some("subida") && ui.small_button("Quitar de la lista").clicked() {
+                        mandar = Some(orden("quitar"));
+                    }
+                });
+                if !matches!(subida, Some("subida") | Some("subiendo")) {
+                    if let Some(err) = &t.subida_error {
+                        ui.add(egui::Label::new(RichText::new(err.as_str()).small().color(ROJO)).wrap());
+                    }
+                    if t.entregables == 0 {
+                        ui.label(RichText::new("Laura no dejó imágenes para subir.").small().color(AMBAR));
+                    } else {
+                        let nota = e.notas.entry(t.id.clone()).or_default();
+                        ui.add(
+                            egui::TextEdit::singleline(nota)
+                                .hint_text("Nota para el PM (opcional)")
+                                .desired_width(f32::INFINITY),
+                        );
+                        let boton = if t.entregables == 1 {
+                            "Subir a la ficha de ATLAS".to_string()
+                        } else {
+                            format!("Subir a la ficha de ATLAS ({} imágenes)", t.entregables)
+                        };
+                        if ui.button(boton).on_hover_text("La pieza va a la ficha y pasa a revisión de arte del PM.").clicked() {
+                            let nota = e.notas.remove(&t.id).unwrap_or_default();
+                            mandar = Some((format!("/v1/laura/{}/subir", t.id), json!({ "nota": nota })));
+                        }
+                    }
+                }
+            }
+            "error" => {
+                ui.add(
+                    egui::Label::new(RichText::new(t.error.as_deref().unwrap_or("Laura no pudo terminar.")).small().color(ROJO))
+                        .wrap(),
+                );
+                ui.horizontal(|ui| {
+                    if ui.small_button("Carpeta").clicked() {
+                        mandar = Some(orden("carpeta"));
+                    }
+                    if ui.small_button("Quitar de la lista").clicked() {
+                        mandar = Some(orden("quitar"));
+                    }
+                });
+            }
+            _ => {
+                ui.horizontal(|ui| {
+                    ui.label(RichText::new("Cancelada").small().weak());
+                    if ui.small_button("Quitar de la lista").clicked() {
+                        mandar = Some(orden("quitar"));
+                    }
+                });
+            }
+        }
+    });
+    if let Some(m) = mandar
+        && !e.laura_pidiendo
+    {
+        laura_en_fondo(e, ctx, Some(m));
+    }
 }
 
 fn tarjeta(e: &mut Estado, ui: &mut egui::Ui, f: &Ficha, hoy: &str, acciones: &mut Vec<Accion>) {
@@ -419,6 +780,11 @@ fn tarjeta(e: &mut Estado, ui: &mut egui::Ui, f: &Ficha, hoy: &str, acciones: &m
                     ui.label(RichText::new(t).small().color(color));
                     ui.label(RichText::new("·").small().weak());
                     ui.label(RichText::new(estado_texto(f)).small().weak());
+                    if let Some(Ok(l)) = &e.laura
+                        && l.trabajos.iter().any(|t| t.ficha == f.id && matches!(t.estado.as_str(), "en_cola" | "trabajando" | "lista"))
+                    {
+                        ui.label(RichText::new("Laura").small().strong().color(AZUL));
+                    }
                 });
             });
         });
@@ -476,6 +842,58 @@ mod tests {
         assert_eq!(entrega_texto(Some("2026-12-04"), hoy), ("Entrega mañana".into(), 0));
         assert_eq!(entrega_texto(Some("2026-12-09"), hoy), ("Entrega 9 dic".into(), 0));
         assert_eq!(entrega_texto(None, hoy), ("Sin fecha".into(), 0));
+    }
+
+    #[test]
+    fn laura_desde_el_json_del_launcher() {
+        let v: Value = serde_json::from_str(
+            r#"{"max":9,"listo_para_laura":true,"trabajos":[
+              {"id":"t1","ficha":"a","titulo":"Flyer","cliente":"Taxes Elite","estado":"trabajando","paso":"Armando el fondo",
+               "porcentaje":40,"carpeta":"C:/x","entregables":[],"subida":null,"creado":1},
+              {"id":"t2","ficha":"b","estado":"lista","paso":"Lista","porcentaje":100,"psd":"C:/x/pieza.psd",
+               "entregables":["C:/x/01.png","C:/x/02.png"],"notas":"ok","subida":"subiendo","creado":2},
+              {"estado":"sin id"}]}"#,
+        )
+        .unwrap();
+        let l = laura_de(&v).unwrap();
+        assert_eq!(l.max, 5, "nunca más de 5");
+        assert!(l.lista);
+        assert_eq!(l.trabajos.len(), 2);
+        assert_eq!(l.trabajos[0].porcentaje, 40);
+        assert!(l.trabajos[0].en_curso());
+        assert_eq!(l.trabajos[1].entregables, 2);
+        assert!(l.trabajos[1].en_curso(), "subiendo cuenta como en curso");
+        assert_eq!(respuesta_laura(Ok((404, Value::Null))).err().as_deref(), Some("Actualiza el D21 Launcher para trabajar con Laura."));
+        assert_eq!(
+            respuesta_laura(Ok((409, json!({"mensaje": "Laura no está instalada en esta computadora."})))).err().as_deref(),
+            Some("Laura no está instalada en esta computadora.")
+        );
+    }
+
+    #[test]
+    fn el_encargo_lleva_lo_que_necesita_laura() {
+        let f = Ficha {
+            id: "a".into(),
+            titulo: "Flyer".into(),
+            cliente: "Taxes Elite".into(),
+            detalle: "Post · Instagram".into(),
+            estado: "devuelta".into(),
+            entrega: Some("2026-12-02".into()),
+            vistas: vec![],
+            copy: Some("Hola".into()),
+            caption: None,
+            brief: None,
+            indicacion: None,
+            nota_pm: Some("Logo más grande".into()),
+            vuelta: Some(2),
+            marca: Some("https://drive.google.com/drive/folders/x".into()),
+            ruta: "/p".into(),
+        };
+        let v = encargo_de(&f);
+        assert_eq!(v["id"], "a");
+        assert_eq!(v["nota_pm"], "Logo más grande");
+        assert_eq!(v["vuelta"], 2);
+        assert_eq!(v["caption"], Value::Null);
     }
 
     #[test]
