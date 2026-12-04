@@ -567,32 +567,30 @@ fn pie(e: &mut Estado, ui: &mut egui::Ui, ctx: &egui::Context, fichas: &[Ficha])
         Some(Err(m)) => (false, 3, Some(m.clone())),
         None => (false, 3, Some("Preguntando por Laura al D21 Launcher…".into())),
     };
-    ui.horizontal(|ui| {
-        ui.label(match n {
-            0 => "Elige una o varias fichas.".to_string(),
-            1 => "1 ficha elegida".to_string(),
-            n => format!("{n} fichas elegidas"),
-        });
-        if lista {
-            ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
-                ui.label("a la vez");
-                let mut m = max;
-                let cambio = egui::ComboBox::from_id_salt("d21-laura-max")
-                    .width(42.0)
-                    .selected_text(m.to_string())
-                    .show_ui(ui, |ui| {
-                        for k in 1..=5u8 {
-                            ui.selectable_value(&mut m, k, k.to_string());
-                        }
-                    });
-                if m != max && !e.laura_pidiendo {
-                    laura_en_fondo(e, ctx, Some(("/v1/laura/max".into(), json!({ "max": m }))));
-                }
-                let _ = cambio;
-                ui.label("Laura hace");
-            });
-        }
+    // Una cosa por línea: en un panel angosto, todo en una fila empujaba el panel fuera de la pantalla.
+    ui.label(match n {
+        0 => "Elige una o varias fichas.".to_string(),
+        1 => "1 ficha elegida".to_string(),
+        n => format!("{n} fichas elegidas"),
     });
+    if lista {
+        ui.horizontal(|ui| {
+            ui.label("Laura hace");
+            let mut m = max;
+            egui::ComboBox::from_id_salt("d21-laura-max")
+                .width(42.0)
+                .selected_text(m.to_string())
+                .show_ui(ui, |ui| {
+                    for k in 1..=5u8 {
+                        ui.selectable_value(&mut m, k, k.to_string());
+                    }
+                });
+            ui.label(if m == 1 { "a la vez (una por una)" } else { "a la vez" });
+            if m != max && !e.laura_pidiendo {
+                laura_en_fondo(e, ctx, Some(("/v1/laura/max".into(), json!({ "max": m }))));
+            }
+        });
+    }
     let texto_boton = if n > 0 { format!("Ejecutar con Laura ({n})") } else { "Ejecutar con Laura".into() };
     let b = ui.add_enabled(lista && n > 0 && !e.laura_pidiendo, egui::Button::new(texto_boton));
     let b = match &problema {
@@ -615,15 +613,7 @@ fn seccion_laura(e: &mut Estado, ui: &mut egui::Ui, ctx: &egui::Context, accione
         Some(Ok(l)) if !l.trabajos.is_empty() => l.trabajos.clone(),
         _ => return,
     };
-    let activos = trabajos.iter().filter(|t| t.estado == "trabajando").count();
-    let listas = trabajos.iter().filter(|t| t.estado == "lista").count();
-    let mut cabeza = String::from(if activos > 0 { "Laura está trabajando" } else { "Laura" });
-    if activos > 0 {
-        cabeza.push_str(&format!(" · {activos} a la vez"));
-    }
-    if listas > 0 {
-        cabeza.push_str(&format!(" · {listas} {}", if listas == 1 { "lista" } else { "listas" }));
-    }
+    let cabeza = cabeza_laura(&trabajos);
     ui.label(RichText::new(cabeza).strong());
     ui.add_space(2.0);
     for t in trabajos.iter().rev() {
@@ -631,6 +621,20 @@ fn seccion_laura(e: &mut Estado, ui: &mut egui::Ui, ctx: &egui::Context, accione
         ui.add_space(3.0);
     }
     ui.separator();
+}
+
+/// «Laura está trabajando en 2 · 1 en espera · 1 lista».
+fn cabeza_laura(trabajos: &[Trabajo]) -> String {
+    let cuenta = |e: &str| trabajos.iter().filter(|t| t.estado == e).count();
+    let (activos, espera, listas) = (cuenta("trabajando"), cuenta("en_cola"), cuenta("lista"));
+    let mut partes = vec![if activos > 0 { format!("Laura está trabajando en {activos}") } else { "Laura".to_string() }];
+    if espera > 0 {
+        partes.push(format!("{espera} en espera"));
+    }
+    if listas > 0 {
+        partes.push(format!("{listas} {}", if listas == 1 { "lista" } else { "listas" }));
+    }
+    partes.join(" · ")
 }
 
 fn trabajo_ui(e: &mut Estado, ui: &mut egui::Ui, ctx: &egui::Context, t: &Trabajo, acciones: &mut Vec<Accion>) {
@@ -652,12 +656,10 @@ fn trabajo_ui(e: &mut Estado, ui: &mut egui::Ui, ctx: &egui::Context, t: &Trabaj
                 }
             }
             "en_cola" => {
-                ui.horizontal(|ui| {
-                    ui.label(RichText::new("En espera: empieza cuando termine otra").small().weak());
-                    if ui.small_button("Cancelar").clicked() {
-                        mandar = Some(orden("cancelar"));
-                    }
-                });
+                ui.add(egui::Label::new(RichText::new("En espera: empieza cuando termine otra").small().weak()).wrap());
+                if ui.small_button("Cancelar").clicked() {
+                    mandar = Some(orden("cancelar"));
+                }
             }
             "lista" => {
                 let subida = t.subida.as_deref();
@@ -862,6 +864,8 @@ mod tests {
         assert_eq!(l.trabajos[0].porcentaje, 40);
         assert!(l.trabajos[0].en_curso());
         assert_eq!(l.trabajos[1].entregables, 2);
+        assert_eq!(cabeza_laura(&l.trabajos), "Laura está trabajando en 1 · 1 lista");
+        assert_eq!(cabeza_laura(&[]), "Laura");
         assert!(l.trabajos[1].en_curso(), "subiendo cuenta como en curso");
         assert_eq!(respuesta_laura(Ok((404, Value::Null))).err().as_deref(), Some("Actualiza el D21 Launcher para trabajar con Laura."));
         assert_eq!(
