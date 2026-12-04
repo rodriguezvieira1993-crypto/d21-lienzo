@@ -377,7 +377,7 @@ fn cuerpo(c: &mut Conversacion, ui: &mut egui::Ui, doc: &Doc, acciones: &mut Vec
                             ui.add(egui::Label::new(RichText::new(format!("Laura: {paso}…")).color(AZUL)).wrap());
                         });
                         if v.pasos > 0 {
-                            ui.label(RichText::new(format!("{} pasos hasta ahora", v.pasos)).small().weak());
+                            ui.label(RichText::new(if v.pasos == 1 { "1 paso hasta ahora".to_string() } else { format!("{} pasos hasta ahora", v.pasos) }).small().weak());
                         }
                         if ui.add_enabled(!c.pidiendo, egui::Button::new("Detener")).clicked() {
                             acciones.push(Accion::Detener(v.id.clone()));
@@ -420,7 +420,7 @@ fn mensaje_ui(ui: &mut egui::Ui, m: &Mensaje) {
             ui.label(RichText::new("Laura").strong().color(AZUL));
             ui.add(egui::Label::new(m.texto.as_str()).wrap());
             if m.pasos > 0 {
-                ui.label(RichText::new(format!("{} pasos en el Historial · Ctrl+Z los deshace uno a uno", m.pasos)).small().weak());
+                ui.label(RichText::new(if m.pasos == 1 { "1 paso en el Historial · Ctrl+Z lo deshace".to_string() } else { format!("{} pasos en el Historial · Ctrl+Z los deshace uno a uno", m.pasos) }).small().weak());
             }
         }
         _ => {
