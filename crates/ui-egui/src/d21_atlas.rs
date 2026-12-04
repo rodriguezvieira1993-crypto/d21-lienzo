@@ -499,6 +499,17 @@ fn abrir_pieza(app: &mut PhotocraftApp, psd: &str) {
 fn abrir_pieza(_app: &mut PhotocraftApp, _psd: &str) {}
 
 /// «Fichas» · «Laura»: las fichas de ATLAS o el chat con Laura sobre el documento abierto.
+/// La nota para el PM al subir. Campo de craft: con `egui::TextEdit` los atajos de una letra del
+/// programa (M, L, E…) se comían lo que se escribía.
+fn campo_nota(ui: &mut egui::Ui, nota: &mut String) {
+    use craft::ui::contract::{Bind, Props as _, Show as _, Sizing};
+    use craft::ui::runtime::env::Label;
+    craft::ui::text::TextField::new(Label::from("Nota para el PM".to_string()), Bind::bound(nota))
+        .placeholder(Label::from("Nota para el PM (opcional)".to_string()))
+        .sizing(Sizing::FillWidth)
+        .show(ui);
+}
+
 fn pestanas(e: &mut Estado, ui: &mut egui::Ui) {
     ui.add_space(2.0);
     ui.horizontal(|ui| {
@@ -731,11 +742,7 @@ fn trabajo_ui(e: &mut Estado, ui: &mut egui::Ui, ctx: &egui::Context, t: &Trabaj
                         ui.label(RichText::new("Laura no dejó imágenes para subir.").small().color(AMBAR));
                     } else {
                         let nota = e.notas.entry(t.id.clone()).or_default();
-                        ui.add(
-                            egui::TextEdit::singleline(nota)
-                                .hint_text("Nota para el PM (opcional)")
-                                .desired_width(f32::INFINITY),
-                        );
+                        campo_nota(ui, nota);
                         let boton = if t.entregables == 1 {
                             "Subir a la ficha de ATLAS".to_string()
                         } else {

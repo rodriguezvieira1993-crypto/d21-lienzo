@@ -21,6 +21,9 @@ use std::sync::{Mutex, OnceLock};
 use std::time::{Duration, Instant};
 
 use craft::host::{PickKind, PickRequest, Picked};
+use craft::ui::contract::{Bind, Props as _, Show as _, Sizing};
+use craft::ui::runtime::env::Label;
+use craft::ui::text::TextField;
 use egui::{Color32, RichText};
 use serde_json::{Value, json};
 
@@ -467,7 +470,7 @@ fn cierre_ui(c: &mut Conversacion, ui: &mut egui::Ui, doc: &Doc, acciones: &mut 
             ui.selectable_value(&mut c.ficha, Some(f.id.clone()), recortar(&format!("{} · {}", f.cliente, f.titulo), 60));
         }
     });
-    ui.add(egui::TextEdit::singleline(&mut c.nota).hint_text("Nota para el PM (opcional)").desired_width(f32::INFINITY));
+    super::campo_nota(ui, &mut c.nota);
     let puede = c.ficha.is_some() && !c.exportando && !c.pidiendo;
     let b = ui.add_enabled(puede, egui::Button::new(if c.exportando { "Preparando la pieza…" } else { "Subir a la ficha de ATLAS" }));
     if b.on_disabled_hover_text("Elige la ficha a la que va la pieza.").clicked() {
@@ -495,12 +498,14 @@ fn redactor(c: &mut Conversacion, ui: &mut egui::Ui, doc: &Doc, acciones: &mut V
     if let Some(i) = quitar {
         c.adjuntos.remove(i);
     }
-    ui.add(
-        egui::TextEdit::multiline(&mut c.borrador)
-            .hint_text("Escríbele a Laura o pega un enlace…")
-            .desired_rows(2)
-            .desired_width(f32::INFINITY),
-    );
+    // Campo de craft (no `egui::TextEdit`): avisa que se está escribiendo y los atajos de una letra
+    // (M, L, E…) no se comen el texto.
+    TextField::new(Label::from("Mensaje para Laura".to_string()), Bind::bound(&mut c.borrador))
+        .placeholder(Label::from("Escríbele a Laura o pega un enlace…".to_string()))
+        .lines(2)
+        .max_lines(8)
+        .sizing(Sizing::FillWidth)
+        .show(ui);
     ui.horizontal_wrapped(|ui| {
         if ui.add_enabled(!pensando, egui::Button::new("Adjuntar")).on_hover_text("Imágenes de referencia, PDF u otros archivos").clicked() {
             acciones.push(Accion::Adjuntar);
