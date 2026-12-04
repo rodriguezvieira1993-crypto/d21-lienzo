@@ -8,7 +8,7 @@ use super::screen_mode_names;
 use super::{LANGUAGE, PIXEL_ASPECTS, PhotocraftApp, SCREEN_MODES, Show, SnapTo, Value, json};
 
 /// The ids `panel_docking::command` runs for Window › panels and the Type menu's Character and Paragraph.
-const PANEL_IDS: [&str; 27] = [
+const PANEL_IDS: [&str; 28] = [
     "window.panel.layerComps",
     "window.panel.layers",
     "window.panel.history",
@@ -36,6 +36,8 @@ const PANEL_IDS: [&str; 27] = [
     "window.panel.timeline",
     "type.panels.character",
     "type.panels.paragraph",
+    // D21 Lienzo: ATLAS › Activar panel ATLAS (sin esto el menú lo dejaba en gris).
+    "window.panel.atlas",
 ];
 
 /// The Window item and its shell command for the contextual task bar, which is a flag of the canvas tools, not a

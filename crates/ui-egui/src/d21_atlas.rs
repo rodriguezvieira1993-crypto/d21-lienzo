@@ -922,4 +922,12 @@ mod tests {
         assert_eq!(estado_texto(f), "Devuelta por el PM · vuelta 2");
         assert_eq!(f.marca.as_deref(), Some("https://drive.google.com/drive/folders/x"));
     }
+
+    /// El menú ATLAS no puede dejar el panel en gris: es la única forma de abrirlo a mano.
+    #[test]
+    fn el_menu_abre_el_panel_atlas() {
+        let app = crate::PhotocraftApp::new(photocraft_engine::Session::new(), crate::Services::default());
+        assert!(crate::menus::is_enabled(&app, "window.panel.atlas"));
+        assert!(crate::menus::is_enabled(&app, "d21.abrirAtlas"));
+    }
 }
