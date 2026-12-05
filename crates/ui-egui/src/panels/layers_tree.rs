@@ -339,7 +339,16 @@ impl LayerTree for PhotoLayers {
         };
         // An Indexed Color document's Background row reads "Index" in italics; the stored name stays (#16763).
         let index_row = doc.mode == ColorMode::Indexed && doc.is_background(l.id);
-        let mut info = LayerInfo::new(if index_row { tl!("Index").to_string() } else { l.name.clone() }, kind);
+        // D21 Lienzo: la capa de fondo con su nombre de siempre se lee en el idioma de la interfaz
+        // («Fondo»); el nombre guardado sigue siendo «Background», como lo esperan otros programas.
+        let name = if index_row {
+            tl!("Index").to_string()
+        } else if l.name == "Background" && doc.is_background(l.id) {
+            tl!("Background").to_string()
+        } else {
+            l.name.clone()
+        };
+        let mut info = LayerInfo::new(name, kind);
         info.italic = index_row;
         info.visible = l.visible;
         let index = doc.layers.index();

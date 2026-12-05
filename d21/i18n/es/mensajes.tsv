@@ -2,6 +2,15 @@
 # Traducciones propias de D21, escritas desde el significado llano del inglés (sala limpia: sin
 # consultar la traducción de otros programas). Columnas separadas por TAB.
 
+ on this machine. This 32-bit build of PhotoCraft can use at most 2 GiB of memory for a file, or less if the computer has less memory free. The 64-bit build may be able to open it: download it from {releases}	 en este equipo. Esta versión de 32 bits de PhotoCraft puede usar como máximo 2 GiB de memoria por archivo, o menos si el equipo tiene menos memoria libre. La versión de 64 bits quizá pueda abrirlo: descárguela en {releases}
+ on this machine	 en este equipo
+ of the browser version of PhotoCraft. To open it, download the desktop app from {releases}	 de la versión para navegador de PhotoCraft. Para abrirlo, descargue la aplicación de escritorio en {releases}
+. PhotoCraft measured no free memory, or could not read this system's memory limit. Close other apps and try again	. PhotoCraft no encontró memoria libre o no pudo leer el límite de memoria de este sistema. Cierre otras aplicaciones e inténtelo de nuevo
+. About {} of memory is free. Close other apps and try again	. Hay unos {} de memoria libre. Cierre otras aplicaciones e inténtelo de nuevo
+{reason}; spilling is paused (tiles stay in memory), retrying in {} s	{reason}; se dejó de usar el disco y todo queda en memoria; se reintentará en {} s
+scratch disk {} reached its size limit ({} MB) or is low on free space	el disco de memoria virtual {} llegó a su límite de tamaño ({} MB) o tiene poco espacio libre
+scratch disk {} is low on free space	el disco de memoria virtual {} tiene poco espacio libre
+command `{0}` is not available right now: {1}	esta acción no está disponible ahora: {1}
 native coverage operation cancelled	la operación de cobertura nativa se canceló
 native coverage bounds are invalid	los límites de la cobertura nativa no son válidos
 native coverage operation requires an alpha-capable layer	la operación de cobertura nativa requiere una capa que admita transparencia
@@ -1290,8 +1299,6 @@ layer "{}": its Color Lookup has no usable table for a {size}³ lookup; the laye
 not enough memory to copy PSD linked-layer records	no hay suficiente memoria para copiar los registros de capas vinculadas del PSD
 can't verify a PSD linked-layer source ID with invalid UTF-8	no se puede verificar un ID de origen de capa vinculada del PSD con UTF-8 no válido
 can't copy a truncated selected PSD linked-layer record	no se puede copiar un registro de capa vinculada del PSD seleccionado que está truncado
-. PhotoCraft measured no free memory, or could not read this system's memory limit. Close other apps and try again	. PhotoCraft no detectó memoria libre o no pudo leer el límite de memoria de este sistema. Cierre otras aplicaciones e inténtelo de nuevo
-. About {} of memory is free. Close other apps and try again	. Hay unos {} de memoria libre. Cierre otras aplicaciones e inténtelo de nuevo
 not enough memory to open this {w} × {h} px image: it needs about {:.1} GB and {:.1} GB is free	no hay suficiente memoria para abrir esta imagen de {w} × {h} px: necesita unos {:.1} GB y hay {:.1} GB libres
 multichannel pixel size overflow	desbordamiento del tamaño de píxel multicanal
 multichannel channel depth does not match its pixel layout	la profundidad de canal multicanal no coincide con su disposición de píxeles
@@ -1457,8 +1464,6 @@ a spilled tile has no scratch copy; editing and saving are blocked	un bloque des
 scratch write to {} failed: {e}	falló la escritura en el disco de memoria virtual {}: {e}
 tile decoded to {n} bytes, expected {len}	el bloque se descodificó en {n} bytes; se esperaban {len}
 could not create a scratch file in {}: {e}	no se pudo crear un archivo de memoria virtual en {}: {e}
-scratch disk {} reached its size limit ({} MB) or is low on free space	el disco de memoria virtual {} alcanzó su límite de tamaño ({} MB) o le queda poco espacio libre
-scratch disk {} is low on free space	al disco de memoria virtual {} le queda poco espacio libre
 scratch pixels are unreadable; editing and saving are blocked	los píxeles del disco de memoria virtual no se pueden leer; no se puede editar ni guardar
 scratch read failed during this operation; the result was discarded	falló una lectura del disco de memoria virtual durante esta operación; se descartó el resultado
 stage file too large	el archivo de preparación es demasiado grande
@@ -1857,7 +1862,835 @@ more than {MAX_BANDS} bands (the layer's content is spread too widely)	más de {
 too many parameters (limit {MAX_PARAMS})	demasiados parámetros (límite {MAX_PARAMS})
 its path has more than {MAX_SEGMENTS} segments	su trazado tiene más de {MAX_SEGMENTS} segmentos
 action nesting exceeds {MAX_CALLERS} levels	las acciones están anidadas a más de {MAX_CALLERS} niveles
- on this machine. This 32-bit build of PhotoCraft can use at most 2 GiB of memory for a file, or less if the computer has less memory free. The 64-bit build may be able to open it: download it from {releases}	 en este equipo. Esta versión de 32 bits de PhotoCraft puede usar como máximo 2 GiB de memoria por archivo, o menos si el equipo tiene menos memoria libre. La versión de 64 bits quizá pueda abrirlo: descárguela en {releases}
- on this machine	 en este equipo
- of the browser version of PhotoCraft. To open it, download the desktop app from {releases}	 de la versión para navegador de PhotoCraft. Para abrirlo, descargue la aplicación de escritorio en {releases}
-{reason}; spilling is paused (tiles stay in memory), retrying in {} s	{reason}; se dejó de usar el disco y todo queda en memoria; se reintentará en {} s
+invalid LCP {key}	LCP {key} no válido
+invalid LCP XML: {e}	XML de LCP no válido: {e}
+filter cancelled	filtro cancelado
+native HDR cancelled	HDR nativo cancelado
+invalid viewport reduction	reducción de la vista no válida
+invalid viewport sample	muestra de la vista no válida
+invalid viewport accumulator	acumulador de la vista no válido
+import conversion: {message}	conversión al importar: {message}
+pattern creation cancelled	creación de motivo cancelada
+it is empty	está vacío
+unknown style attribute {k:?}	atributo de estilo desconocido {k:?}
+unknown filter `{id}`	filtro desconocido `{id}`
+unknown adjustment kind `{other}`	tipo de ajuste desconocido `{other}`
+curves eyedropper	cuentagotas de curvas
+levels eyedropper	cuentagotas de niveles
+`eyedropper` applies to Levels and Curves only	`eyedropper` solo se aplica a Niveles y Curvas
+no target layer	no hay capa de destino
+missing eyedropper	falta el cuentagotas
+`eyedropper` applies to Levels and Curves adjustment layers only	`eyedropper` solo se aplica a capas de ajuste de Niveles y Curvas
+`eyedropper.at` is outside the image	`eyedropper.at` está fuera de la imagen
+invalid sample area	área de muestra no válida
+empty sample area	área de muestra vacía
+`eyedropper` needs `at` [x, y] or `color` [r, g, b]	`eyedropper` necesita `at` [x, y] o `color` [r, g, b]
+unknown `source.method` {m}: the gradient uses classic (the methods are classic, perceptual, linear and smooth)	`source.method` desconocido {m}: el degradado usa classic (los métodos son classic, perceptual, linear y smooth)
+`source.midpoints` must hold {segments} numbers, one per segment	`source.midpoints` debe contener {segments} números, uno por segmento
+requested size overflowed	el tamaño solicitado es demasiado grande
+not enough memory	no hay suficiente memoria
+no active layer	no hay ninguna capa activa
+copying a channel	copiar un canal
+`{percent_key}` is outside the canvas coordinate range	`{percent_key}` está fuera del rango de coordenadas del lienzo
+recorded layer `{name}` does not exist	la capa grabada `{name}` no existe
+invalid parameters for `actions.play`: action playback exceeded the {MAX_PLAYBACK_STEPS}-step limit	parámetros no válidos para `actions.play`: la reproducción de la acción superó el límite de {MAX_PLAYBACK_STEPS} pasos
+no such action	no existe esa acción
+recursive action call to `{}`	llamada recursiva a la acción `{}`
+no action named `{name}`	no hay ninguna acción llamada `{name}`
+already recording; stop first	ya se está grabando; detenga la grabación primero
+not recording	no se está grabando
+batch limit reached	se alcanzó el límite del lote
+unknown error	error desconocido
+script failed: {error}	el script falló: {error}
+unknown input	entrada desconocida
+Batch: {} file(s) failed, {saved} saved; first failure `{file}`: {error}	Lote: fallaron {} archivo(s), {saved} guardados; primer fallo `{file}`: {error}
+action `{}` step {} failed: {}	la acción `{}` falló en el paso {}: {}
+select a path	seleccione un trazado
+select a step	seleccione un paso
+needs `id`, the command the step runs	falta `id`, el comando que ejecuta el paso
+`at` {at} is past the last step ({len})	`at` {at} está después del último paso ({len})
+`set` is empty; pass null to take the action out of its set	`set` está vacío; pase null para sacar la acción de su conjunto
+a set named `{name}` already exists	ya existe un conjunto llamado `{name}`
+unknown condition `{condition}` ({})	condición desconocida `{condition}` ({})
+needs `if`, one of {}	falta `if`, que debe ser uno de {}
+no action named `{name}` in set `{set}`	no hay ninguna acción llamada `{name}` en el conjunto `{set}`
+unknown range `{c}` (ranges: {})	rango desconocido `{c}` (rangos: {})
+unknown look `{id}` (built-ins: {})	aspecto desconocido `{id}` (integrados: {})
+`data` is not valid base64	`data` no es base64 válido
+can't read {path}	no se puede leer {path}
+`{}` declares DOMAIN_MIN {:?} / DOMAIN_MAX {:?}: Color Lookup applies the plain 0..1 domain, so the look would shift; honouring a custom domain is not supported yet	`{}` declara DOMAIN_MIN {:?} / DOMAIN_MAX {:?}: Consulta de colores aplica el dominio simple 0..1, así que el aspecto cambiaría; todavía no se admite un dominio personalizado
+this adjustment	este ajuste
+no document open	no hay ningún documento abierto
+localized clusters need eyedropper `points` (where the colour was picked)	los grupos localizados necesitan los `points` del cuentagotas (donde se tomó el color)
+bad point {pt} in `points` (want [x, y])	punto incorrecto {pt} en `points` (se espera [x, y])
+no document {i}	no existe el documento {i}
+`filter` needs a smart object layer	`filter` necesita una capa de objeto inteligente
+unknown layer blend mode `{m}`	modo de fusión de capa desconocido `{m}`
+no ruler line	no hay línea de regla
+several layers selected	hay varias capas seleccionadas
+the Background	el Fondo
+a group	un grupo
+unknown preset `{other}` (default|custom)	ajuste preestablecido desconocido `{other}` (default|custom)
+`{key}` is not a {source} data point ({})	`{key}` no es un punto de datos de {source} ({})
+pass both `start` and `end`	pase `start` y `end`
+pass `x` and `y`	pase `x` e `y`
+no such group	no existe ese grupo
+no marker {i}	no existe el marcador {i}
+pass `index` or `x`/`y`	pase `index` o `x`/`y`
+unknown source `{other}` (auto|selection|ruler|count)	origen desconocido `{other}` (auto|selection|ruler|count)
+pass `rows`: [ids] or `all`: true	pase `rows`: [ids] o `all`: true
+unknown background `{o}` (white|black|transparent|custom)	fondo desconocido `{o}` (white|black|transparent|custom)
+pass the shift to `follow_shift`, or the Color Samplers and symmetry stay behind (#9302)	pase el desplazamiento en `follow_shift`; si no, los muestreadores de color y la simetría se quedan atrás (#9302)
+action `{}` has a color with no ATN index	la acción `{}` tiene un color sin índice ATN
+`{id}` with numeric layer {n}	`{id}` con la capa numérica {n}
+step {} of `{}` ({step_name}) has no Photoshop equivalent; pass "skipUnsupported": true to leave it out	el paso {} de `{}` ({step_name}) no tiene equivalente en Photoshop; pase "skipUnsupported": true para omitirlo
+no actions in a set named `{set}`	no hay acciones en un conjunto llamado `{set}`
+cannot write paths on the web ({path}); omit `path` to get the bytes back as `data`	no se pueden escribir rutas en la web ({path}); omita `path` para recibir los bytes en `data`
+only `id` and `eventKind` are supported; a menu item has no recorded settings	solo se admiten `id` y `eventKind`; un elemento de menú no tiene ajustes grabados
+interactive-required: `{id}` needs its menu item dialog; no recorded settings were supplied	interactive-required: `{id}` necesita el cuadro de diálogo de su elemento de menú; no se proporcionaron ajustes grabados
+quick mask	máscara rápida
+step needs "command"	el paso necesita "command"
+give "path" (a script file), "script" (its text) or "steps"	indique "path" (un archivo de script), "script" (su texto) o "steps"
+no binding {i}	no existe la asignación {i}
+add needs "event"	add necesita "event"
+unknown event `{event}` ({})	evento desconocido `{event}` ({})
+add needs "script" (a file) or "steps" (an action)	add necesita "script" (un archivo) o "steps" (una acción)
+no input images	no hay imágenes de entrada
+unknown stack mode `{mode}`	modo de apilamiento desconocido `{mode}`
+missing "input" (files or a folder)	falta "input" (archivos o una carpeta)
+`{k}` is longer than {MAX_NAME} characters	`{k}` supera los {MAX_NAME} caracteres
+no brush preset named `{name}`	no hay ningún ajuste preestablecido de pincel llamado `{name}`
+a brush preset named `{new}` already exists	ya existe un ajuste preestablecido de pincel llamado `{new}`
+no such preset	no existe ese ajuste preestablecido
+`before` names the preset being moved	`before` indica el mismo ajuste preestablecido que se está moviendo
+`before` is not in group `{target}`	`before` no está en el grupo `{target}`
+`before` is not in that folder	`before` no está en esa carpeta
+no brush preset group named `{g}`	no hay ningún grupo de ajustes preestablecidos de pincel llamado `{g}`
+no folder `{}` in brush preset group `{g}`	no existe la carpeta `{}` en el grupo de ajustes preestablecidos de pincel `{g}`
+`before` names the folder being moved	`before` indica la misma carpeta que se está moviendo
+`before` must name a folder next to the one being moved	`before` debe indicar una carpeta junto a la que se está moviendo
+`index` can't be combined with `into` (use `before`)	`index` no se puede combinar con `into` (use `before`)
+`into`: the group is already at the top level	`into`: el grupo ya está en el nivel superior
+`into` names the folder being moved or one of its own folders	`into` indica la carpeta que se está moviendo o una de sus subcarpetas
+a folder named `{leaf}` already exists there	ya existe ahí una carpeta llamada `{leaf}`
+`before`: no folder named `{b}` there	`before`: no hay ahí ninguna carpeta llamada `{b}`
+`before` names the group being moved	`before` indica el mismo grupo que se está moviendo
+a folder named `{new}` already exists there	ya existe ahí una carpeta llamada `{new}`
+a group named `{new}` already exists	ya existe un grupo llamado `{new}`
+unsupported blending `{}`	fusión no admitida `{}`
+unknown result `{other}` (newChannel|newDocument|selection)	resultado desconocido `{other}` (newChannel|newDocument|selection)
+missing or unknown `channel`	falta `channel` o es desconocido
+no alpha channel {i}	no existe el canal alfa {i}
+a layer mask's options are only `color` and `opacity`	las únicas opciones de una máscara de capa son `color` y `opacity`
+no open document {i}	no existe el documento abierto {i}
+`{key}` must name an alpha channel (index or name)	`{key}` debe indicar un canal alfa (índice o nombre)
+no colour channel {k}	no existe el canal de color {k}
+unsupported blending `{other}`	fusión no admitida `{other}`
+unknown operation `{op}`	operación desconocida `{op}`
+unknown operation `{other}`	operación desconocida `{other}`
+no spot channel	no hay canal de color plano
+unknown mode `{other}`	modo desconocido `{other}`
+bad document index	índice de documento incorrecto
+invalid adjustment target	destino de ajuste no válido
+`color` as an array must hold 3 or 4 numbers in 0..1	`color` como lista debe contener 3 o 4 números entre 0 y 1
+`contour` is not a usable contour (unknown name, or a curve with fewer than 2 or more than 64 points)	`contour` no es un contorno utilizable (nombre desconocido, o una curva con menos de 2 o más de 64 puntos)
+unknown mode `{m}` (append|replace)	modo desconocido `{m}` (append|replace)
+no user contour "{n}"	no existe el contorno de usuario «{n}»
+no subject found	no se encontró ningún sujeto
+`meshSize` is px per field node (1..64)	`meshSize` son los px por nodo del campo (1..64)
+unknown mode "{m}" (rigid|normal|distort)	modo desconocido «{m}» (rigid|normal|distort)
+unknown density "{d}" (fewer|normal|more)	densidad desconocida «{d}» (fewer|normal|more)
+unknown straighten "{s}" (horizontal|vertical|auto)	enderezado desconocido «{s}» (horizontal|vertical|auto)
+a string	un texto
+true or false	true o false
+unknown parameter `{key}`	parámetro desconocido `{key}`
+invalid settings: {e}	ajustes no válidos: {e}
+copying pixels	copiar píxeles
+copying the mask	copiar la máscara
+pasting pixels	pegar píxeles
+nothing to paste	no hay nada que pegar
+nothing to transform	no hay nada que transformar
+`position` {text:?} is not a length: give a number of pixels, a number with px, in, cm, mm, pt, pc or %, or arithmetic on them (+ - * /)	`position` {text:?} no es una longitud: indique un número de píxeles, un número con px, in, cm, mm, pt, pc o %, u operaciones con ellos (+ - * /)
+`position` is out of range (at most {MAX_GUIDE_PX} px from the canvas origin)	`position` está fuera de rango (como máximo a {MAX_GUIDE_PX} px del origen del lienzo)
+`color` {text:?} is not a guide colour: use "#rrggbb" or one of {}	`color` {text:?} no es un color de guía: use "#rrggbb" o uno de {}
+no such guide	no existe esa guía
+`toOrientation` applies to view.moveGuide only	`toOrientation` solo se aplica a view.moveGuide
+`{key}` takes at most {MAX_CAF_EDITS} entries	`{key}` admite como máximo {MAX_CAF_EDITS} elementos
+a lasso edit	un retoque con lazo
+unknown fill edit `{o}` (new|add|subtract|intersect|expand|contract)	retoque de relleno desconocido `{o}` (new|add|subtract|intersect|expand|contract)
+unknown stroke mode `{o}` (add|subtract)	modo de trazo desconocido `{o}` (add|subtract)
+a sampling stroke	un trazo de muestreo
+no selection	no hay selección
+custom sampling needs `area` [x,y,w,h], `channel` (alpha channel index or name) or `samplingStrokes`	el muestreo personalizado necesita `area` [x,y,w,h], `channel` (índice o nombre de un canal alfa) o `samplingStrokes`
+unknown sampling `{other}` (auto|rectangular|custom)	muestreo desconocido `{other}` (auto|rectangular|custom)
+`protect` must name an alpha channel (index or name) or "none"	`protect` debe indicar un canal alfa (índice o nombre) o "none"
+nothing to fade	no hay nada que desvanecer
+fading pixels	desvanecer píxeles
+unknown blend mode	modo de fusión desconocido
+no previous state	no hay estado anterior
+unknown action `{other}` (find|change|changeFind|changeAll)	acción desconocida `{other}` (find|change|changeFind|changeAll)
+no such path	no existe ese trazado
+unknown preset kind `{kind}` ({})	tipo de ajuste preestablecido desconocido `{kind}` ({})
+no preset {i}	no existe el ajuste preestablecido {i}
+give `index` or `name`	indique `index` o `name`
+no preset named `{name}`	no hay ningún ajuste preestablecido llamado `{name}`
+unknown preset kind `{k}`	tipo de ajuste preestablecido desconocido `{k}`
+unknown action `{other}` (list|rename|delete|move)	acción desconocida `{other}` (list|rename|delete|move)
+effect cache	caché de efectos
+mask cache	caché de máscaras
+smart filter cache	caché de filtros inteligentes
+brush mip cache	caché de escalas de pincel
+shape stroke cache	caché de trazos de formas
+adjustment table cache	caché de tablas de ajuste
+nothing to purge	no hay nada que purgar
+brush preset `{}`: {e}	ajuste preestablecido de pincel `{}`: {e}
+not a preset file (format `{}`)	no es un archivo de ajustes preestablecidos (formato `{}`)
+unknown action `{other}` (export|import)	acción desconocida `{other}` (export|import)
+nothing to undo	no hay nada que deshacer
+nothing to redo	no hay nada que rehacer
+unknown blend mode `{m}`	modo de fusión desconocido `{m}`
+unknown layer blend mode `{name}`	modo de fusión de capa desconocido `{name}`
+fill opacity	opacidad del relleno
+missing naming component	falta un componente del nombre
+unknown naming component	componente del nombre desconocido
+naming: unclosed token	nombres: marcador sin cerrar
+naming: unknown token {{{token}}}	nombres: marcador desconocido {{{token}}}
+flatOutput needs namingComponents	flatOutput necesita namingComponents
+compatibility needs namingComponents	compatibility necesita namingComponents
+saving document	guardar el documento
+`path` is the document's own file, so the copy would replace it: choose another path, or pass "overwrite": true	`path` es el propio archivo del documento, así que la copia lo reemplazaría: elija otra ruta o pase "overwrite": true
+floating selection	selección flotante
+no document	no hay documento
+layer "{}" is locked	la capa «{}» está bloqueada
+pass `family`, a font family name	pase `family`, el nombre de una familia tipográfica
+`family` is longer than {MAX_FAMILY_CHARS} characters	`family` supera los {MAX_FAMILY_CHARS} caracteres
+`family` contains control characters	`family` contiene caracteres de control
+select a layer	seleccione una capa
+select a frame	seleccione un marco
+not a group	no es un grupo
+not a frame	no es un marco
+invalid converted frame	marco convertido no válido
+effect {k}: unknown gallery filter `{key}`	efecto {k}: filtro de la galería desconocido `{key}`
+`smoothness` is a percentage 0..100	`smoothness` es un porcentaje de 0 a 100
+`angle` is a number (degrees)	`angle` es un número (grados)
+`{k}` needs finite coordinates within ±{MAX_COORD}	`{k}` necesita coordenadas finitas dentro de ±{MAX_COORD}
+unknown style `{o}` (linear|radial|angle|reflected|diamond)	estilo desconocido `{o}` (linear|radial|angle|reflected|diamond)
+`style` is a string	`style` es un texto
+`align` is a boolean	`align` debe ser true o false
+`scale` is a positive percentage	`scale` es un porcentaje positivo
+`offset` needs finite percentages	`offset` necesita porcentajes finitos
+`reverse` is a boolean	`reverse` debe ser true o false
+`dither` is a boolean	`dither` debe ser true o false
+midpoints are numbers	los puntos medios son números
+unknown kind `{o}` (color|opacity)	tipo desconocido `{o}` (color|opacity)
+no {what} {i} (there are {len})	no existe {what} {i} (en total: {len})
+opacity stop	parada de opacidad
+no opacity stop {i}	no existe la parada de opacidad {i}
+unknown action `{o}` for opacity stops (add|move|delete|opacity)	acción desconocida `{o}` para paradas de opacidad (add|move|delete|opacity)
+colour stop	parada de color
+no colour stop {i}	no existe la parada de color {i}
+missing or bad `color`	falta `color` o es incorrecto
+no segment {i}	no existe el segmento {i}
+unknown action `{o}` (add|move|delete|color|midpoint)	acción desconocida `{o}` (add|move|delete|color|midpoint)
+no layer	no hay capa
+no snapshot {id}	no existe la instantánea {id}
+no such snapshot	no existe esa instantánea
+no later state	no hay estado posterior
+no earlier state	no hay estado anterior
+pass a `state` or a `snapshot`, not both	pase un `state` o un `snapshot`, no ambos
+no history state {i}	no existe el estado de historia {i}
+unsupported `units` for these dimensions	`units` no admitidas para estas dimensiones
+`{key}` cannot be converted to pixels	`{key}` no se puede convertir a píxeles
+duplicate merged	duplicado combinado
+`x`, `y`, `width` and `height` go together: pass all four as numbers of pixels, with `width` and `height` rounding to at least 1	`x`, `y`, `width` y `height` van juntos: pase los cuatro como números de píxeles, con `width` y `height` redondeados a 1 como mínimo
+an `angle` needs an explicit `x`, `y`, `width` and `height`	un `angle` necesita `x`, `y`, `width` y `height` explícitos
+`targetWidth` and `targetHeight` go together	`targetWidth` y `targetHeight` van juntos
+a `targetWidth` x `targetHeight` crop needs resampling: `resample` can't be "none"	un recorte de `targetWidth` x `targetHeight` necesita remuestreo: `resample` no puede ser "none"
+no document {i} (there are {})	no existe el documento {i} (hay {})
+no layer selected	no hay ninguna capa seleccionada
+`layer` must name a layer when supplied	`layer` debe indicar una capa cuando se proporciona
+the linked file	el archivo vinculado
+bad layer path	ruta de capa incorrecta
+layer "{}" is position-locked	la capa «{}» tiene la posición bloqueada
+unknown edge	borde desconocido
+unknown kind `{k}`	tipo desconocido `{k}`
+multiple layers named `{name}`; specify `targetOccurrence`	hay varias capas llamadas `{name}`; indique `targetOccurrence`
+no layer named `{name}` at occurrence {index}	no hay ninguna capa llamada `{name}` en la aparición {index}
+unknown units `{other}` (px|pt)	unidades desconocidas `{other}` (px|pt)
+give either `layer` or `layers`, not both	indique `layer` o `layers`, no ambos
+duplicate layer id	id de capa duplicado
+needs `layer` or `name`	falta `layer` o `name`
+use either `layer` or `name`, not both	use `layer` o `name`, no ambos
+multiple layers named `{name}`; specify `occurrence`	hay varias capas llamadas `{name}`; indique `occurrence`
+`layers` is a non-empty list of layer ids, got {list}	`layers` debe ser una lista no vacía de ids de capa; se recibió {list}
+`layers` holds layer ids, got {v}	`layers` contiene ids de capa; se recibió {v}
+unknown mode `{mode}`	modo desconocido `{mode}`
+layer tree changed	el árbol de capas cambió
+no layer there	no hay ninguna capa ahí
+no layer named "{name}"; {}	no hay ninguna capa llamada «{name}»; {}
+no work path	no hay trazado de trabajo
+no path named "{n}"	no hay ningún trazado llamado «{n}»
+unknown edge `{other}` (transparency|edgeExtension|black|white|color)	borde desconocido `{other}` (transparency|edgeExtension|black|white|color)
+unknown profile `{other}` (none|auto|generic)	perfil desconocido `{other}` (none|auto|generic)
+at most {MAX_POINTS} points	como máximo {MAX_POINTS} puntos
+bad point {q} (want [x, y])	punto incorrecto {q} (se espera [x, y])
+unknown mode `{other}` (off|gray|overlay|toggleGray|toggleOverlay)	modo desconocido `{other}` (off|gray|overlay|toggleGray|toggleOverlay)
+layer "{name}" has no {}	la capa «{name}» no tiene {}
+filter mask	máscara de filtro
+need `path` to a presets or preferences file	falta `path` a un archivo de ajustes preestablecidos o de preferencias
+unknown table `{name}`	tabla desconocida `{name}`
+entry index `{k}`	índice de elemento `{k}`
+entry {i}: bad colour	elemento {i}: color incorrecto
+resolution {output} is outside {}..{} pixels/inch	la resolución {output} está fuera del rango {}..{} píxeles/pulgada
+converting to Multichannel	convertir a Multicanal
+converting from Multichannel	convertir desde Multicanal
+the layer already has a layer mask (pass `replace`)	la capa ya tiene una máscara de capa (pase `replace`)
+multiple layers named `{name}`; specify `toOccurrence`	hay varias capas llamadas `{name}`; indique `toOccurrence`
+`{key}` must fit a finite 32-bit number	`{key}` debe caber en un número finito de 32 bits
+invalid number	número no válido
+no patterns	no hay motivos
+no library pattern "{key}"	no existe el motivo de biblioteca «{key}»
+no pattern "{k}"	no existe el motivo «{k}»
+`phase` needs finite coordinates within ±{max}	`phase` necesita coordenadas finitas dentro de ±{max}
+`pattern` is a pattern id or name	`pattern` es el id o el nombre de un motivo
+`link` is true or false	`link` debe ser true o false
+`phase` needs finite coordinates within ±{MAX_PHASE}	`phase` necesita coordenadas finitas dentro de ±{MAX_PHASE}
+a perspective crop	un recorte en perspectiva
+unknown layout `{layout_s}` (auto|perspective|cylindrical|spherical|collage|reposition)	composición desconocida `{layout_s}` (auto|perspective|cylindrical|spherical|collage|reposition)
+`exposures` needs one EV value per image	`exposures` necesita un valor EV por imagen
+`ghostBase` is an image index	`ghostBase` es el índice de una imagen
+unknown method `{other}` (localAdaptation|exposureGamma|highlightCompression|equalizeHistogram)	método desconocido `{other}` (localAdaptation|exposureGamma|highlightCompression|equalizeHistogram)
+`data` is larger than the module limit	`data` supera el límite de tamaño del módulo
+give `path` (a .wasm file) or `data` (the module as base64)	indique `path` (un archivo .wasm) o `data` (el módulo en base64)
+installing from a path is not available on the web; pass the module as base64 `data`	la instalación desde una ruta no está disponible en la web; pase el módulo en base64 en `data`
+no folder: pass `path` or set Preferences › Plug-ins › Additional Plug-ins Folder	no hay carpeta: pase `path` o configure Preferencias › Plugins › Carpeta de plugins adicionales
+`data` is too large	`data` es demasiado grande
+give `path` ({what}) or `data` (base64)	indique `path` ({what}) o `data` (base64)
+image file	archivo de imagen
+no printer called `{r}`; the print server knows: {choices}	no hay ninguna impresora llamada `{r}`; el servidor de impresión conoce: {choices}
+job {id} on {printer}	trabajo {id} en {printer}
+nothing to print	no hay nada que imprimir
+unknown paper `{name}` ({})	papel desconocido `{name}` ({})
+orientation is "portrait" or "landscape"	la orientación es "portrait" o "landscape"
+unknown package format `{f}` (pcraft|psd|psb)	formato de paquete desconocido `{f}` (pcraft|psd|psb)
+invalid parameters: {e}	parámetros no válidos: {e}
+degenerate quad	cuadrilátero sin área
+unknown slice type `{v}` (image|noImage|table)	tipo de sector desconocido `{v}` (image|noImage|table)
+background is "none" or "#rrggbb"	el fondo es "none" o "#rrggbb"
+give "slice" (id) or "number"	indique "slice" (id) o "number"
+no slice number {n}	no existe el sector número {n}
+slice vanished	el sector desapareció
+no such slice	no existe ese sector
+can't read {path}: {e}	no se puede leer {path}: {e}
+unknown filter {}	filtro desconocido {}
+unreadable Displace settings	ajustes de Desplazar ilegibles
+unknown blend mode `{b}`	modo de fusión desconocido `{b}`
+name the filter with `filter` (no `filter`: all of them)	indique el filtro con `filter` (sin `filter`: todos)
+layer "{name}" is locked	la capa «{name}» está bloqueada
+invalid hexadecimal color	color hexadecimal no válido
+invalid alpha	alfa no válido
+invalid stored Color	color guardado no válido
+color is required	el color es obligatorio
+no styles	no hay estilos
+no style "{name}"	no existe el estilo «{name}»
+no style group "{g}"	no existe el grupo de estilos «{g}»
+give `swatch` (a name) or `index`	indique `swatch` (un nombre) o `index`
+no swatch group "{name}"	no existe el grupo de muestras «{name}»
+unknown kind `{k}` (process|global|spot)	tipo desconocido `{k}` (process|global|spot)
+no swatch "{name}"	no existe la muestra «{name}»
+unknown target `{t}` (foreground|background)	destino desconocido `{t}` (foreground|background)
+unknown format `{f}` (aco|act|ase|gpl)	formato desconocido `{f}` (aco|act|ase|gpl)
+unknown format `{f}` (aco|act|ase|gpl|css)	formato desconocido `{f}` (aco|act|ase|gpl|css)
+no path named `{name}`	no hay ningún trazado llamado `{name}`
+give `document` or `offset`, not both	indique `document` u `offset`, no ambos
+needs `document` (a tab index) or `offset`	falta `document` (un índice de pestaña) u `offset`
+`document` out of range	`document` está fuera de rango
+`withLinks` is not supported with "document": "new"	`withLinks` no se admite con "document": "new"
+`name` renames one layer, not several	`name` cambia el nombre de una capa, no de varias
+`layers` is a non-empty list of layer ids, got {v}	`layers` debe ser una lista no vacía de ids de capa; se recibió {v}
+unknown blend mode `{v}`	modo de fusión desconocido `{v}`
+unknown lock `{k}`	bloqueo desconocido `{k}`
+profile `{}` is {:?}; the document is {:?}	el perfil `{}` es {:?}; el documento es {:?}
+`layers` is a non-empty list of at most 10000 layer ids, got {v}	`layers` debe ser una lista no vacía de como máximo 10000 ids de capa; se recibió {v}
+runs[{i}]: `end` ({end}) is before `start` ({start})	runs[{i}]: `end` ({end}) está antes de `start` ({start})
+`add` needs a single `word`	`add` necesita una sola `word`
+unknown action {other:?}	acción desconocida {other:?}
+a def needs `name`	una definición necesita `name`
+a def needs `layer`	una definición necesita `layer`
+a def needs a valid `type`	una definición necesita un `type` válido
+duplicate variable `{name}`	variable duplicada `{name}`
+a data set needs `name`	un conjunto de datos necesita `name`
+a value needs `variable`	un valor necesita `variable`
+a value needs `kind` and `value`	un valor necesita `kind` y `value`
+the image	la imagen
+no data set `{name}`	no existe el conjunto de datos `{name}`
+need `name` or `index`	falta `name` o `index`
+empty CSV	CSV vacío
+`start` {start} is past the last of {} data sets	`start` {start} está después del último de los {} conjuntos de datos
+`format` is a format name such as `psd` or `png`, not `{f}`	`format` es un nombre de formato como `psd` o `png`, no `{f}`
+`format` is a format name, not {other}	`format` es un nombre de formato, no {other}
+`extension` applies to PSD only, not to format `{format}` (got {other})	`extension` solo se aplica a PSD, no al formato `{format}` (se recibió {other})
+`extension` is `.psd` or `.PSD`, not {other}	`extension` es `.psd` o `.PSD`, no {other}
+data sets `{first}` and `{}` resolve to the same output `{name}`; include {{index}} in `naming` to use distinct filenames	los conjuntos de datos `{first}` y `{}` producen la misma salida `{name}`; incluya {{index}} en `naming` para usar nombres de archivo distintos
+`center` must contain two finite coordinates within ±10 million pixels	`center` debe contener dos coordenadas finitas dentro de ±10 millones de píxeles
+path needs `subpaths`	el trazado necesita `subpaths`
+subpath {i} needs `knots`	el subtrazado {i} necesita `knots`
+knot {i}.{j}: missing anchor	nodo {i}.{j}: falta el punto de ancla
+subpath {i}: unknown op `{o}`	subtrazado {i}: operación desconocida `{o}`
+too many {what} (max {MAX_GRADIENT_STOPS})	demasiadas {what} (máximo {MAX_GRADIENT_STOPS})
+colour stops	paradas de color
+opacity stops	paradas de opacidad
+unrecognised fill {v}	relleno no reconocido {v}
+unknown align `{o}`	alineación desconocida `{o}`
+unknown cap `{o}`	remate desconocido `{o}`
+unknown join `{o}`	unión desconocida `{o}`
+`rect`: [x, y, w, h] is required	`rect`: se necesita [x, y, w, h]
+unknown kind `{o}`	tipo desconocido `{o}`
+no path named "{name}"	no hay ningún trazado llamado «{name}»
+unknown op `{o}`	operación desconocida `{o}`
+missing saved path `name`	falta `name` del trazado guardado
+no clipping path	no hay trazado de recorte
+`{key}` must hold {n} finite numbers with magnitude at most 1000000	`{key}` debe contener {n} números finitos de magnitud no mayor que 1000000
+`anchors` must list [subpath, knot] pairs	`anchors` debe enumerar pares [subpath, knot]
+`rect` must have a positive width and height (a straight path needs a `rect`)	`rect` debe tener ancho y alto positivos (un trazado recto necesita un `rect`)
+`matrix` must contain six numbers	`matrix` debe contener seis números
+pass `matrix`, `quad`, a warp (`style`, `mesh` or `warp`) or translate/scale/angle parameters	pase `matrix`, `quad`, una deformación (`style`, `mesh` o `warp`) o parámetros de traslación/escala/ángulo
+`to` cannot name the work path	`to` no puede indicar el trazado de trabajo
+unknown tool `{o}` ({})	herramienta desconocida `{o}` ({})
+kind "path" needs `path`	el tipo "path" necesita `path`
+give `name` or `path`, not both	indique `name` o `path`, no ambos
+this shape has no live-shape parameters; pass `kind` or `path`	esta forma no tiene parámetros de forma dinámica; pase `kind` o `path`
+unknown op `{op}`	operación desconocida `{op}`
+no such subpath	no existe ese subtrazado
+`{k}`: a shape layer's vector mask is its path; only `density` and `feather` apply	`{k}`: la máscara vectorial de una capa de forma es su trazado; solo se aplican `density` y `feather`
+at most {MAX_PLANES} planes	como máximo {MAX_PLANES} planos
+the first plane needs four `corners`	el primer plano necesita cuatro `corners`
+plane {i}: `corners` or `from` (an earlier plane)	plano {i}: falta `corners` o `from` (un plano anterior)
+plane {i}: unknown edge `{e}`	plano {i}: borde desconocido `{e}`
+`clone` is a list of strokes	`clone` es una lista de trazos
+paste {k}: no plane {plane}	pegado {k}: no existe el plano {plane}
+paste {k}: nothing on the clipboard (or pass `layer`)	pegado {k}: no hay nada en el portapapeles (o pase `layer`)
+malformed warp mesh	malla de deformación mal formada
+unknown warp style "{st}"	estilo de deformación desconocido «{st}»
+pass `style` (arc, flag, …, custom), `mesh` or `warp`	pase `style` (arc, flag, …, custom), `mesh` o `warp`
+a cylinder needs `values`: seven numbers [left, bottom, right, top, top depth, bottom depth, wrap 0..1], the right silhouette right of the left one	un cilindro necesita `values`: siete números [izquierda, abajo, derecha, arriba, profundidad superior, profundidad inferior, envoltura 0..1], con la silueta derecha a la derecha de la izquierda
+nothing to warp	no hay nada que deformar
+pass the warp being edited (`warp`), or select a warped smart object	pase la deformación que se está editando (`warp`) o seleccione un objeto inteligente deformado
+pass `size` (1, 3, 4, 5 or "default")	pase `size` (1, 3, 4, 5 o "default")
+pass `size` as a number or "default", "3", "4" or "5"	pase `size` como número o como "default", "3", "4" o "5"
+pass the warp being edited (`warp`), or select a smart object	pase la deformación que se está editando (`warp`) o seleccione un objeto inteligente
+asset folder {}: {e}	carpeta de recursos {}: {e}
+asset path {relative:?}: {e}	ruta de recurso {relative:?}: {e}
+empty colour table	tabla de colores vacía
+the export would replace the document's own file {target}; give a `path`	la exportación reemplazaría el propio archivo del documento {target}; indique un `path`
+unknown slices `{}` (all|user|selected)	sectores desconocidos `{}` (all|user|selected)
+no slices are selected: Selected Slices needs `numbers`	no hay sectores seleccionados: Sectores seleccionados necesita `numbers`
+`path` writes the whole image as one file: to export the slices in `numbers`, use `dir`	`path` escribe toda la imagen en un solo archivo: para exportar los sectores de `numbers`, use `dir`
+`folder` writes the whole image as one file: to export the slices in `numbers`, use `dir`	`folder` escribe toda la imagen en un solo archivo: para exportar los sectores de `numbers`, use `dir`
+unknown preset `{preset}`	ajuste preestablecido desconocido `{preset}`
+unknown format `{f}` (gif|png8|png24|jpeg|wbmp|webp)	formato desconocido `{f}` (gif|png8|png24|jpeg|wbmp|webp)
+unknown palette `{k}` (perceptual|selective|adaptive|restrictive|exact|systemMac|systemWindows|uniform)	paleta desconocida `{k}` (perceptual|selective|adaptive|restrictive|exact|systemMac|systemWindows|uniform)
+unknown dither `{d}` (none|diffusion|pattern|noise)	tramado desconocido `{d}` (none|diffusion|pattern|noise)
+matte is "none" or "#rrggbb"	el mate es "none" o "#rrggbb"
+invalid colour component	componente de color no válido
+unknown method `{method}`{}	método desconocido `{method}`{}
+`{}` is a {:?} profile, not RGB	`{}` es un perfil {:?}, no RGB
+`{}` can't be used as a display profile: {e}	`{}` no se puede usar como perfil de pantalla: {e}
+colour management: {e}	gestión del color: {e}
+different command tables are already installed: table {at} is `{installed}`, not `{requested}`	ya hay instaladas otras tablas de comandos: la tabla {at} es `{installed}`, no `{requested}`
+invalid parameters for `{cmd}`: {msg}	parámetros no válidos para `{cmd}`: {msg}
+no active document	no hay ningún documento activo
+no such layer {0:?}	no existe la capa {0:?}
+no such layer {}; {known}	no existe la capa {}; {known}
+a number	un número
+a nonempty string	un texto no vacío
+unknown filter {id}	filtro desconocido {id}
+unknown saved filter	filtro guardado desconocido
+Lens Blur: `depthMap` channel needs `depthChannel` (an alpha channel's index or name)	Desenfoque de lente: el canal `depthMap` necesita `depthChannel` (el índice o el nombre de un canal alfa)
+Displace needs a displacement map: pass `mapPath` or `mapDocument`	Desplazar necesita un mapa de desplazamiento: indique `mapPath` o `mapDocument`
+cannot read displacement map `{path}`: {e}	no se puede leer el mapa de desplazamiento `{path}`: {e}
+cannot open displacement map `{path}`: {e}	no se puede abrir el mapa de desplazamiento `{path}`: {e}
+the displacement map	el mapa de desplazamiento
+give "columns", "rows" or a "margin"	indique "columns", "rows" o un "margin"
+class is any|input|display|output|deviceLink|colorSpace|abstract|namedColor, not {v}	class debe ser any|input|display|output|deviceLink|colorSpace|abstract|namedColor, no {v}
+colorSpace is any|rgb|cmyk|gray, not {v}	colorSpace debe ser any|rgb|cmyk|gray, no {v}
+`{}` has nothing to run	`{}` no tiene nada que ejecutar
+`{label_w}` failed with an internal error (logged); the document is unchanged	`{label_w}` falló por un error interno (registrado); el documento no ha cambiado
+`{label}` started a second background job in one command	`{label}` inició una segunda tarea en segundo plano en un mismo comando
+missing source identity	falta la identidad del origen
+the job failed	la tarea falló
+no job {}	no existe la tarea {}
+`{id}` failed with an internal error (logged); the document is unchanged	`{id}` falló por un error interno (registrado); el documento no ha cambiado
+`{label}`: the document was closed	`{label}`: el documento se cerró
+`{label}`: the document changed while it ran; the result was discarded	`{label}`: el documento cambió mientras se ejecutaba; se descartó el resultado
+`{label}` failed with an internal error (logged); the document is unchanged	`{label}` falló por un error interno (registrado); el documento no ha cambiado
+no running job {id}	no hay ninguna tarea en curso {id}
+at most {MAX_EFFECTS} effects	como máximo {MAX_EFFECTS} efectos
+each effect needs a `kind` string	cada efecto necesita un texto `kind`
+effect snapshot is a {}, not `{kind}`	la instantánea del efecto es de {}, no de `{kind}`
+unknown effect {kind}	efecto desconocido {kind}
+no parameters	sin parámetros
+a number in {min}..{max}	un número entre {min} y {max}
+one of {}	uno de {}
+a boolean	un valor verdadero o falso
+a finite number	un número finito
+an integer	un número entero
+an integer in 0..{}	un número entero entre 0 y {}
+blending pixels	la fusión de píxeles
+unknown preference `{path}`	preferencia desconocida `{path}`
+give `path` and `value`, or `values: {path: value, …}`	indique `path` y `value`, o `values: {path: value, …}`
+`{k}` needs a list of tool groups	`{k}` necesita una lista de grupos de herramientas
+unknown platform `{other}` (mac|windows|linux)	plataforma desconocida `{other}` (mac|windows|linux)
+`importKys.path` is a .kys file	`importKys.path` debe ser un archivo .kys
+`alternates` maps command ids to lists of shortcuts	`alternates` asocia identificadores de comando con listas de métodos abreviados
+`{k}` (for `{id}`) is reserved by the system and can't be assigned	`{k}` (para `{id}`) está reservado por el sistema y no se puede asignar
+unknown colour `{c}` ({})	color desconocido `{c}` ({})
+`{id}` can't be hidden	`{id}` no se puede ocultar
+is a folder	es una carpeta
+is read-only	es de solo lectura
+paths can't be written on the web; omit `path` to get the text back	en la web no se pueden escribir rutas; omita `path` para recibir el texto
+unreadable value {}	valor ilegible {}
+invalid value for `{path}`: {e}	valor no válido para `{path}`: {e}
+`{path}` needs an object	`{path}` necesita un objeto
+`{s}` is not a valid shortcut (e.g. Cmd+Shift+N, F7)	`{s}` no es un método abreviado válido (p. ej., Cmd+Shift+N, F7)
+`{k}` for `{id}` is not a valid shortcut (e.g. Cmd+Shift+N, F7)	`{k}` para `{id}` no es un método abreviado válido (p. ej., Cmd+Shift+N, F7)
+`{map}` is not a map	`{map}` no es un mapa
+empty path	ruta vacía
+`{path}` is not inside a section	`{path}` no está dentro de una sección
+`interface.favoriteThemes` contains too many themes	`interface.favoriteThemes` contiene demasiados temas
+unknown favorite theme `{item}`	tema favorito desconocido `{item}`
+duplicate favorite theme `{}`	tema favorito duplicado `{}`
+`tools.pressureCurve` points are [input, output] pairs within 0..1 (got {p})	los puntos de `tools.pressureCurve` son pares [entrada, salida] entre 0 y 1 (se recibió {p})
+unknown theme `{value}`	tema desconocido `{value}`
+set a `source` before an offset	defina un `source` antes de un desplazamiento
+unknown overlay mode `{m}` (normal|darken|lighten|difference)	modo de superposición desconocido `{m}` (normal|darken|lighten|difference)
+curve preset	ajuste preestablecido de curvas
+`curves` holds the curves, not a whole preset file	`curves` contiene las curvas, no un archivo de ajuste preestablecido completo
+`curves` must name at least one curve	`curves` debe nombrar al menos una curva
+`channel` must name channels, not {entry}	`channel` debe nombrar canales, no {entry}
+`channel` must name a channel the Curves command knows, not "{first}"	`channel` debe nombrar un canal que conozca el comando Curvas, no «{first}»
+`channel` must name a channel the Curves command knows, not "{name}"	`channel` debe nombrar un canal que conozca el comando Curvas, no «{name}»
+`channel` names channels of {} and {}, which is more than one colour mode	`channel` nombra canales de {} y de {}, es decir, de más de un modo de color
+`channel` "{first}" belongs to {}, not to "{want}"	`channel` «{first}» pertenece a {}, no a «{want}»
+curve preset file	archivo de ajuste preestablecido de curvas
+stops are [location, "#rrggbb"|"foreground"|"background"]	las paradas son [posición, "#rrggbb"|"foreground"|"background"]
+bad stop colour `{o}`	color de parada incorrecto `{o}`
+no gradient preset "{name}"	no existe el ajuste preestablecido de degradado «{name}»
+unknown action `{o}` (add|move|delete|color)	acción desconocida `{o}` (add|move|delete|color)
+`preset` must contain only pattern ids or names	`preset` solo debe contener identificadores o nombres de motivos
+no library pattern "{k}"	no existe el motivo de biblioteca «{k}»
+no group "{g}"	no existe el grupo «{g}»
+no pattern "{key}"	no existe el motivo «{key}»
+no target layers	no hay capas de destino
+a colour needs `model` (rgb|hsb|cmyk|lab|gray) and `values`	un color necesita `model` (rgb|hsb|cmyk|lab|gray) y `values`
+a colour needs `values`	un color necesita `values`
+unknown colour model `{m}` (rgb|hsb|cmyk|lab|gray)	modelo de color desconocido `{m}` (rgb|hsb|cmyk|lab|gray)
+invalid store file name `{name}`	nombre de archivo de almacén no válido `{name}`
+brush presets: {e}	ajustes preestablecidos de pincel: {e}
+brush presets: {INDEX_FILE} skipped: {e}	ajustes preestablecidos de pincel: se omitió {INDEX_FILE}: {e}
+unknown format `{}`	formato desconocido `{}`
+unsupported version {}	versión no compatible {}
+brush presets: {name} skipped: {e}	ajustes preestablecidos de pincel: se omitió {name}: {e}
+actions: {ACTIONS_FILE} skipped: {e}	acciones: se omitió {ACTIONS_FILE}: {e}
+not found	no encontrado
+no such file	no existe el archivo
+brush tip {}: {e}	punta de pincel {}: {e}
+Couldn't save brush presets `{}`: {file} could not be read, so it was left unchanged	No se pudieron guardar los ajustes preestablecidos de pincel `{}`: no se pudo leer {file}, así que se dejó sin cambios
+Couldn't save brush presets `{}`: {e}	No se pudieron guardar los ajustes preestablecidos de pincel `{}`: {e}
+the tip of `{name}` is too large to save	la punta de `{name}` es demasiado grande para guardarla
+preset `{}` has an invalid tip	el ajuste preestablecido `{}` tiene una punta no válida
+the tip of `{}` is missing from the preset store	falta la punta de `{}` en el almacén de ajustes preestablecidos
+no open document	no hay ningún documento abierto
+object needs "rect": [x,y,w,h] or "point": [x,y]	object necesita "rect": [x,y,w,h] o "point": [x,y]
+unknown edit tool `{other}`: quick|brush|lasso|object|subject|clear|invert	herramienta de edición desconocida `{other}`: quick|brush|lasso|object|subject|clear|invert
+no layer {}	no existe la capa {}
+`{DEFAULTS_NAME}` is the built-in set	`{DEFAULTS_NAME}` es el conjunto integrado
+`useSet` is a set name	`useSet` debe ser el nombre de un conjunto
+no shortcut set named `{name}`	no hay ningún conjunto de métodos abreviados llamado `{name}`
+`sets` maps set names to {shortcuts, alternateShortcuts}	`sets` asocia nombres de conjuntos con {shortcuts, alternateShortcuts}
+`deleteSet` is a set name	`deleteSet` debe ser el nombre de un conjunto
+`saveSet` is a set name	`saveSet` debe ser el nombre de un conjunto
+`activeSet` is a set name	`activeSet` debe ser el nombre de un conjunto
+`{kind}` is not available yet	`{kind}` aún no está disponible
+unknown adjustment `{k}`	ajuste desconocido `{k}`
+`{kind}` is not available in this document's color mode or bit depth	`{kind}` no está disponible en el modo de color o la profundidad de bits de este documento
+face detection failed	falló la detección de caras
+face detection	detección de caras
+missing from	falta from
+missing to	falta to
+mode `behind` paints only a layer's pixels, not a mask or channel	el modo `behind` solo pinta los píxeles de una capa, no una máscara ni un canal
+no stroke points	no hay puntos de trazo
+too many points	demasiados puntos
+stroke too large	trazo demasiado grande
+invalid preview mapping	correspondencia de vista previa no válida
+no pixel surface	no hay superficie de píxeles
+unknown mode `{o}` (move|extend)	modo desconocido `{o}` (move|extend)
+unknown range `{o}` (shadows|midtones|highlights)	rango desconocido `{o}` (shadows|midtones|highlights)
+unknown mode `{given}` (normal|darken|lighten|hue|saturation|color|luminosity)	modo desconocido `{given}` (normal|darken|lighten|hue|saturation|color|luminosity)
+unknown mode `{o}` (desaturate|saturate)	modo desconocido `{o}` (desaturate|saturate)
+unknown type `{o}` (contentAware|createTexture|proximityMatch)	tipo desconocido `{o}` (contentAware|createTexture|proximityMatch)
+unknown mode `{o}` (source|destination)	modo desconocido `{o}` (source|destination)
+no pattern selected	no hay ningún motivo seleccionado
+no layers selected	no hay capas seleccionadas
+unknown projection `{projection}` (auto|perspective|cylindrical|spherical|collage|reposition)	proyección desconocida `{projection}` (auto|perspective|cylindrical|spherical|collage|reposition)
+comp id	identificador de composición
+give "visibility", "position", "appearance", "name" or "comment"	indique "visibility", "position", "appearance", "name" o "comment"
+`rawData` is {} bytes; the most a layer holds is {MAX_LAYER_XMP}	`rawData` ocupa {} bytes; una capa admite como máximo {MAX_LAYER_XMP}
+`rawData` can't contain NUL characters	`rawData` no puede contener caracteres NUL
+`rawData` isn't well-formed XML: {e}	`rawData` no es XML bien formado: {e}
+importing document	la importación del documento
+`duplicate` takes all the anchors of one subpath	`duplicate` toma todos los puntos de anclaje de un subtrazado
+`duplicate` and `curvature` can't be combined	`duplicate` y `curvature` no se pueden combinar
+`subpaths` must list component starts	`subpaths` debe enumerar los inicios de los componentes
+`name` must identify a saved path or layer	`name` debe identificar un trazado guardado o una capa
+no such layer	no existe la capa
+`subpaths` must list subpath indices	`subpaths` debe enumerar índices de subtrazados
+`{key}` is out of range	`{key}` está fuera de rango
+unknown style attributes: {}	atributos de estilo desconocidos: {}
+no such style	no existe el estilo
+cannot save {}	no se puede guardar {}
+bad hex `{s}`	valor hexadecimal incorrecto `{s}`
+bad 4-byte key `{s}`	clave de 4 bytes incorrecta `{s}`
+duplicate tile ({}, {})	bloque duplicado ({}, {})
+pattern `{}` is {}×{} px	el motivo `{}` mide {}×{} px
+pattern `{}` is {}×{} px (max {max} per side)	el motivo `{}` mide {}×{} px (máximo {max} por lado)
+`{path}` is NaN or infinite	`{path}` es NaN o infinito
+import conversion record	registro de conversión de importación
+limit exceeded: {0}	límite superado: {0}
+`{path}` is NaN or infinite, which a .pcraft manifest cannot hold; reset that value and save again	`{path}` es NaN o infinito, lo que un manifiesto .pcraft no puede guardar; restablezca ese valor y guarde de nuevo
+file published; completion unconfirmed: {}	archivo publicado; no se confirmó que terminara: {}
+missing publication directory	falta la carpeta de publicación
+missing publication filename	falta el nombre del archivo de publicación
+exact original bytes	los bytes originales exactos
+existing backup	la copia de seguridad existente
+existing ATN	el ATN existente
+complete ATN	el ATN completo
+short GPU readback	lectura incompleta desde la GPU
+no Dehaze textures	no hay texturas de Eliminar neblina
+pattern `{}` could not be expanded within the upload scratch budget	el motivo `{}` no se pudo expandir dentro del espacio temporal de carga
+pattern band test	prueba de franja del motivo
+pattern band readback	lectura de franja del motivo
+device destroyed	dispositivo destruido
+wgpu poll: {e}	sondeo de wgpu: {e}
+couldn't build the compositor's `{}` pipeline: {e}	no se pudo crear la canalización `{}` del compositor: {e}
+Advanced Blending on `{}` (composited on the CPU)	Fusión avanzada en `{}` (compuesta en la CPU)
+Stroke Emboss on `{}` (composited on the CPU)	Relieve de trazo en `{}` (compuesto en la CPU)
+rendering was cancelled	se canceló el renderizado
+readback failed: {0}	falló la lectura: {0}
+sink error: {0}	error de destino: {0}
+coordinate calculation overflow	desbordamiento en el cálculo de coordenadas
+coordinate overflow	desbordamiento de coordenadas
+chunk width underflow	subdesbordamiento del ancho del fragmento
+dimension overflow	desbordamiento de dimensiones
+staging bytes overflow	desbordamiento de bytes intermedios
+coordinate underflow	subdesbordamiento de coordenadas
+offset overflow	desbordamiento del desplazamiento
+slice bounds	límites del fragmento fuera de rango
+coord underflow	subdesbordamiento de coordenada
+coord overflow	desbordamiento de coordenada
+dst index overflow	desbordamiento del índice de destino
+effects of `{}` reach too far to build per page	los efectos de `{}` llegan demasiado lejos para generarlos por página
+effect noise on `{}` uses the CPU path	el ruido de efecto en `{}` usa la ruta de la CPU
+effect blur on `{}` too wide for the GPU path	el desenfoque de efecto en `{}` es demasiado ancho para la ruta de la GPU
+pattern `{}` larger than the GPU texture limit	el motivo `{}` supera el límite de textura de la GPU
+pattern `{}` too large for a GPU texture; the CPU path paints it	el motivo `{}` es demasiado grande para una textura de GPU; lo pinta la ruta de la CPU
+unknown version {v}	versión desconocida {v}
+unreadable settings ({e})	ajustes ilegibles ({e})
+annotation text	texto de anotación
+annotation count	número de anotaciones
+annotation records	registros de anotaciones
+annotation bytes	bytes de anotaciones
+effects scale {scale:.0} %	escala de efectos {scale:.0} %
+blending option {}	opción de fusión {}
+Camera Raw setting `{key}` has no verified PSD mapping	el ajuste de Camera Raw `{key}` no tiene una correspondencia verificada en PSD
+Camera Raw `{wheel}` contains an unknown wheel setting	`{wheel}` de Camera Raw contiene un ajuste de rueda desconocido
+nothing imported	no se importó nada
+Hue/Saturation range setting `{k}` has no PSD equivalent	el ajuste de rango de Tono/saturación `{k}` no tiene equivalente en PSD
+Hue/Saturation setting `{k}` has no PSD equivalent	el ajuste de Tono/saturación `{k}` no tiene equivalente en PSD
+unknown file format: {0}	formato de archivo desconocido: {0}
+renderer error: {0}	error del renderizador: {0}
+truncated PSD header	encabezado PSD truncado
+not valid UTF-8	no es UTF-8 válido
+invalid dimensions	dimensiones no válidas
+too many objects	demasiados objetos
+stroked text	texto con trazo
+text positioning	posicionamiento del texto
+page cache budget	límite de caché de páginas
+blend modes	modos de fusión
+soft masks	máscaras suaves
+non-uniform stroke transform	transformación de trazo no uniforme
+stroke properties	propiedades del trazo
+clipping paths	trazados de recorte
+transparency groups	grupos de transparencia
+too many glyphs	demasiados glifos
+stroked text geometry	geometría de texto con trazo
+glyph memory budget	límite de memoria para glifos
+Perspective Warp setting `{k}` has no PSD equivalent	el ajuste de Deformación de perspectiva `{k}` no tiene equivalente en PSD
+unknown straighten `{s}`	enderezado desconocido `{s}`
+more than 2^64	más de 2^64
+interleave size overflow	desbordamiento del tamaño entrelazado
+layer "{name}" channel {id}: {e}	capa «{name}», canal {id}: {e}
+layer "{name}" mask: {error}	capa «{name}», máscara: {error}
+group `{}` nests deeper than {} groups; its contents were not imported	el grupo `{}` está anidado a más de {} grupos de profundidad; no se importó su contenido
+no merged image	no hay imagen combinada
+plane size overflow	desbordamiento del tamaño del plano
+channel size mismatch	el tamaño del canal no coincide
+merged image: {error}	imagen combinada: {error}
+flattened image: {error}	imagen acoplada: {error}
+extra channel {idx}: {error}	canal adicional {idx}: {error}
+the Puppet Warp `{k}` set in PhotoCraft is not written to PSD	el ajuste `{k}` de Deformación de posición libre definido en PhotoCraft no se escribe en PSD
+estimated white balance	balance de blancos estimado
+rendering failed: {0}	falló el renderizado: {0}
+setting `{k}` has no PSD equivalent	el ajuste `{k}` no tiene equivalente en PSD
+`{key}` is not a string	`{key}` no es un texto
+a kernel value	un valor de núcleo
+lens `{lens}` has no PSD equivalent	el objetivo `{lens}` no tiene equivalente en PSD
+setting `{key}` is not text	el ajuste `{key}` no es texto
+an effect has no `filter`	un efecto no tiene `filter`
+gallery effect `{key}` has no PSD equivalent	el efecto de galería `{key}` no tiene equivalente en PSD
+gallery setting `{key}.{k}` has no PSD equivalent	el ajuste de galería `{key}.{k}` no tiene equivalente en PSD
+layer data: {w}	datos de capa: {w}
+image resources: {w}	recursos de imagen: {w}
+too many channels	demasiados canales
+image size overflows	el tamaño de la imagen se desborda
+per-tip texture	textura por punta
+wet edges	bordes húmedos
+rotated ellipse	elipse girada
+dual tip	punta dual
+the runtime panicked	el motor de ejecución falló de forma inesperada
+plug-in ABI: {0}	ABI del plugin: {0}
+plug-in manifest: {0}	manifiesto del plugin: {0}
+plug-in trapped: {0}	el plugin se detuvo por un error: {0}
+plug-in exceeded its {0}	el plugin superó su {0}
+plug-in parameters: {0}	parámetros del plugin: {0}
+plug-in failed: {0}	el plugin falló: {0}
+manifest is {} bytes (limit {MAX_MANIFEST_BYTES})	el manifiesto ocupa {} bytes (límite {MAX_MANIFEST_BYTES})
+`version`, `description` or `author` is too long	`version`, `description` o `author` es demasiado largo
+invalid parameter name {k:?}	nombre de parámetro no válido {k:?}
+parameter `{k}`: bad range	parámetro `{k}`: rango incorrecto
+parameter `{k}`: default is not one of the options	parámetro `{k}`: el valor predeterminado no es una de las opciones
+time budget	límite de tiempo
+instruction budget	límite de instrucciones
+a zip archive	un archivo zip
+module is {} bytes (limit {})	el módulo ocupa {} bytes (límite {})
+the module imports `{}.{}`, but plug-ins get no host imports (no WASI, files or network)	el módulo importa `{}.{}`, pero los plugins no reciben importaciones del anfitrión (ni WASI, ni archivos, ni red)
+manifest is {len} bytes (limit {})	el manifiesto ocupa {len} bytes (límite {})
+the module must export its linear memory as `memory`	el módulo debe exportar su memoria lineal como `memory`
+interleaved length mismatch	la longitud entrelazada no coincide
+zero-sized image {width}x{height}	imagen de tamaño cero {width}x{height}
+dimensions {width}x{height} exceed {}x{}	las dimensiones {width}x{height} superan {}x{}
+jpeg segment	segmento JPEG
+no window handle	no hay identificador de ventana
+no Wintab digitizer	no hay digitalizador Wintab
+tablet: XInput2 reader stopped: {error}	tableta: se detuvo el lector XInput2: {error}
+nothing new yet	aún no hay nada nuevo
+the catalog changed	el catálogo cambió
+no importer configured	no hay ningún importador configurado
+Save As needs a `path`, or a `folder` and an `extension`	Guardar como necesita `path`, o `folder` y `extension`
+Save a Copy needs a `path`	Guardar una copia necesita `path`
+no exporter configured	no hay ningún exportador configurado
+no writer configured	no hay ningún escritor configurado
+an asset	un recurso
+the export failed	la exportación falló
+pass `path`: a save without one writes back only to the document's own PSD, PSB, .pcraft or OpenRaster file, and to OpenRaster only when it holds everything (adjustment layers, styles and masks don't fit)	indique `path`: sin él, guardar solo escribe de vuelta en el propio archivo PSD, PSB, .pcraft u OpenRaster del documento, y en OpenRaster solo cuando lo contiene todo (las capas de ajuste, los estilos y las máscaras no caben)
+the menu has no row `{label}`	el menú no tiene la opción `{label}`
+a preset	un ajuste preestablecido
+a pan	un desplazamiento de la vista
+a tool option	una opción de herramienta
+the brush texture	la textura del pincel
+a tool	una herramienta
+the selected slice	el sector seleccionado
+the slice lock	el bloqueo de sectores
+a new layer	una capa nueva
+a mask target	un destino de máscara
+a new workspace	un espacio de trabajo nuevo
+a pending crop	un recorte pendiente
+command dialogs need `command`	los cuadros de diálogo de comandos necesitan `command`
+formatOptions needs `format` and `path`	formatOptions necesita `format` y `path`
+unknown About tab `{other}` (about, contributors, models)	pestaña Acerca de desconocida `{other}` (about, contributors, models)
+need the Layer Style dialog's id as `parent` and string `effect` and `field`	se necesita el id del cuadro de diálogo Estilo de capa como `parent` y los textos `effect` y `field`
+Layer Style color pickers need `parent`	los selectores de color de Estilo de capa necesitan `parent`
+unknown dialog kind `{kind}`	tipo de cuadro de diálogo desconocido `{kind}`
+need `dialog` and `field`	se necesitan `dialog` y `field`
+the dialog refused `{field}`	el cuadro de diálogo rechazó `{field}`
+`ui.dialog.apply` is for Preferences; use `ui.dialog.confirm`	`ui.dialog.apply` es para Preferencias; use `ui.dialog.confirm`
+`{key}` is not open	`{key}` no está abierto
+no running job {j}	no hay ninguna tarea en curso {j}
+no document {d}	no existe el documento {d}
+no window {id}	no existe la ventana {id}
+no open window `{id}`	no hay ninguna ventana abierta `{id}`
+unknown tone `{name}`	tono desconocido `{name}`
+unknown theme `{name}`	tema desconocido `{name}`
+unknown gradient blend mode `{name}`	modo de fusión de degradado desconocido `{name}`
+unknown shapeStroke field `{key}`	campo de shapeStroke desconocido `{key}`
+unknown tool `{t}`	herramienta desconocida `{t}`
+unknown panels field `{key}`	campo de panels desconocido `{key}`
+unknown preset panel `{panel}`	panel de ajustes preestablecidos desconocido `{panel}`
+unknown {field} field `{key}` (fields: view, zoom)	campo de {field} desconocido `{key}` (campos: view, zoom)
+no editor for adjustment `{other}`	no hay editor para el ajuste `{other}`
+no preview layer	no hay capa de vista previa
+unknown colour target: {other}	destino de color desconocido: {other}
+no preview document	no hay documento de vista previa
+across first	primero en horizontal
+down first	primero en vertical
+automation command `file.save` is refused: no automation policy is available to judge it	se rechazó el comando de automatización `file.save`: no hay ninguna política de automatización disponible para evaluarlo
+no download service	no hay servicio de descarga
+invalid web settings	ajustes web no válidos
+unknown format options `{other}`	opciones de formato desconocidas `{other}`
+no preview guide	no hay guía de vista previa
+no guide draft	no hay borrador de guía
+no guide parameters	no hay parámetros de guía
+invalid colour key	clave de color no válida
+invalid gradient stop	parada de degradado no válida
+no such contour	no existe el contorno
+the preview failed	la vista previa falló
+missing shape layer	falta la capa de forma
+no dialog {}	no existe el cuadro de diálogo {}
+no crash-recovery autosave	no hay autoguardado de recuperación
+missing background pixels	faltan píxeles de fondo
+active layer	capa activa
+interface catalogs: {problem}	catálogos de la interfaz: {problem}
+a document	un documento
+no layer named {name:?}	no hay ninguna capa llamada {name:?}
+no menu row {label}	no hay ninguna fila de menú {label}
+document {document}; status: {}	documento {document}; estado: {}
+a desktop workspace	un espacio de trabajo de escritorio
+no document view	no hay vista de documento
+unknown arrangement {k}	disposición desconocida {k}
+unknown Show item	elemento de Mostrar desconocido
+no saved workspace "{name}"	no existe el espacio de trabajo guardado «{name}»
+no workspace "{name}"	no existe el espacio de trabajo «{name}»
+unknown Show item `{k}` ({})	elemento de Mostrar desconocido `{k}` ({})
+a recent file	un archivo reciente
+a copy	una copia
+recursive action call to `{name}`	llamada recursiva a la acción `{name}`
+field `index` takes a row of the {} data sets, got {value}	el campo `index` admite una fila de los {} conjuntos de datos; se recibió {value}
+field `preview` takes true or false, got {value}	el campo `preview` admite true o false; se recibió {value}
+the Apply Data Set dialog has no field `{field}`	el cuadro de diálogo Aplicar conjunto de datos no tiene el campo `{field}`
+layerFilter.{field}: unknown {what} `{name}` (one of: {})	layerFilter.{field}: valor de {what} desconocido `{name}` (opciones: {})
+layerFilter.{field}: unknown toggle {k} (toggles: {names})	layerFilter.{field}: interruptor desconocido {k} (interruptores: {names})
+unknown layerFilter field `{k}` (fields: {})	campo de layerFilter desconocido `{k}` (campos: {})
+layerFilter.mode: `{name}` is not a layer blend mode the filter lists (modes: {})	layerFilter.mode: `{name}` no es un modo de fusión de capa que el filtro incluya (modos: {})
+`{id}` is not a registered panel	`{id}` no es un panel registrado
+`{unknown}` is not a registered panel	`{unknown}` no es un panel registrado
+`{field}` is not valid: {e}	`{field}` no es válido: {e}
+the Variables dialog has no field `{field}`	el cuadro de diálogo Variables no tiene el campo `{field}`
+nothing to import	no hay nada que importar
+the Customize Toolbar dialog has no field `{field}`	el cuadro de diálogo Personalizar barra de herramientas no tiene el campo `{field}`
+contents changed	el contenido cambió
+conflicting contents	contenido en conflicto
+not a colour	no es un color
+the Delete Crop Preset dialog has no field `{field}`	el cuadro de diálogo Eliminar ajuste preestablecido de recorte no tiene el campo `{field}`
+field `selected` takes a list of preset names, got {value}	el campo `selected` admite una lista de nombres de ajustes preestablecidos; se recibió {value}
+bad planes: {e}	planos incorrectos: {e}
+no preset symmetry	no hay simetría preestablecida
+not warping	no se está deformando
+type transform	transformación de texto
+type transform preview	vista previa de transformación de texto
+Preferences: ignoring the remembered `{key}` colour	Preferencias: se ignora el color `{key}` recordado
+Preferences: ignoring the remembered brush of `{k}`	Preferencias: se ignora el pincel recordado de `{k}`
+Preferences: ignoring the remembered brush of `{k}`: it doesn't read back	Preferencias: se ignora el pincel recordado de `{k}`: no se puede volver a leer
+Preferences: ignoring the remembered tool option `{k}`: {v}	Preferencias: se ignora la opción de herramienta recordada `{k}`: {v}
+no subpath {s}	no existe el subtrazado {s}
+no subpath after {s}	no hay ningún subtrazado después de {s}
+path exceeds 4096 knots/subpaths	el trazado supera los 4096 nodos/subtrazados
