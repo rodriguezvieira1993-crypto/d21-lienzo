@@ -57,6 +57,8 @@ pub mod menus;
 mod modifier_keys;
 // D21 Lienzo: el panel ATLAS (fichas de ATLAS por el canal del D21 Launcher).
 mod d21_atlas;
+// D21 Lienzo: los avisos que arma el motor, en español al mostrarlos.
+pub(crate) mod d21_es;
 pub mod monitor_status;
 pub mod notices;
 pub mod os_window;

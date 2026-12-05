@@ -80,8 +80,10 @@ pub fn status_bar(app: &mut PhotocraftApp, ui: &mut egui::Ui) {
     let item = chrome_ui::status_item(&app.ui.chrome);
     let document = app.session.active().map(|st| Size::new(st.doc.size.width as f64, st.doc.size.height as f64));
     let zoom = crate::canvas::active_view(app).map(|view| view.zoom);
-    let message =
-        (!app.ui.status.is_empty()).then(|| StatusMessage::new(app.ui.status.clone()).tone(if app.ui.status_error { Tone::Warn } else { Tone::Neutral }));
+    // D21 Lienzo: lo que arma el motor, en español.
+    let message = (!app.ui.status.is_empty()).then(|| {
+        StatusMessage::new(crate::d21_es::traducir(&app.ui.status).into_owned()).tone(if app.ui.status_error { Tone::Warn } else { Tone::Neutral })
+    });
     let render_path = chrome_ui::render_path_label(app)
         .map(|(label, tip, command)| StatusMessage::new(label).tone(Tone::Warn).command(CommandRef::new(command)).tooltip(tip));
     let redraw = crate::background_redraw::progress(app);

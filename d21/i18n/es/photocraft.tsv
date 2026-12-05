@@ -1,0 +1,2911 @@
+# D21 Lienzo · textos de la interfaz que craft-i18n aún no traduce (contexto TAB inglés TAB español)
+# Traducciones propias de D21, escritas desde el significado llano del inglés (sala limpia: sin
+# consultar la traducción de otros programas). Columnas separadas por TAB.
+
+	Commit or cancel the transform first	Confirme o cancele primero la transformación
+	the document has only the Background layer	el documento solo tiene la capa Fondo
+	the layer is locked	la capa está bloqueada
+	{ok} written to {dir}	{ok} escritos en {dir}
+	Rendering	Procesando
+	Delete Anchor Point	Eliminar punto de ancla
+	Add Anchor Point	Añadir punto de ancla
+	Free Transform Points	Transformación libre de puntos
+	Fill Subpath…	Rellenar subtrazado…
+	Fill Subpaths…	Rellenar subtrazados…
+	Stroke Subpath…	Contornear subtrazado…
+	Stroke Subpaths…	Contornear subtrazados…
+	Rasterize Vector Mask	Rasterizar máscara vectorial
+	Hide Contextual Task Bar	Ocultar barra de tareas contextual
+	Show Contextual Task Bar	Mostrar barra de tareas contextual
+	There is no color to sample at this point in this tile.	No hay ningún color que muestrear en este punto de este mosaico.
+	Canvas menu	Menú del lienzo
+	Document Tab	Pestaña del documento
+	Crop Preview	Vista previa del recorte
+	Drop files to open them	Suelte los archivos para abrirlos
+	Preview on	Vista previa activada
+	Preview off	Vista previa desactivada
+	Preview (Alt+P)	Vista previa (Alt+P)
+	The adjustment target is missing or unavailable.	El destino del ajuste no existe o no está disponible.
+	Darker	Más oscuro
+	Lighter	Más claro
+	Deep Shadows	Sombras profundas
+	Bright Highlights	Iluminaciones brillantes
+	Even Color Weights	Pesos de color uniformes
+	Red Filter	Filtro rojo
+	Yellow Filter	Filtro amarillo
+	Green Filter	Filtro verde
+	Blue Filter	Filtro azul
+	Strong Red Filter	Filtro rojo intenso
+	Strong Blue Filter	Filtro azul intenso
+	Infrared Foliage	Follaje infrarrojo
+	Show previously dismissed warning dialogs again?	¿Volver a mostrar los cuadros de diálogo de advertencia descartados anteriormente?
+	The preference could not be saved: {error}	No se pudo guardar la preferencia: {error}
+	Projection	Proyección
+	Vignette Removal	Eliminación de viñeta
+	Geometric Distortion	Distorsión geométrica
+	Blur Pins	Chinchetas de desenfoque
+	Tip	Consejo
+	RAW Develop is already open	Revelado RAW ya está abierto
+	Click and drag to adjust the satin effect.	Haga clic y arrastre para ajustar el efecto satinado.
+	Channel Options	Opciones de canal
+	Quick Mask Options	Opciones de máscara rápida
+	Layer Mask Display Options	Opciones de visualización de la máscara de capa
+	New Spot Channel	Nuevo canal de tinta plana
+	Mask Color	Color de la máscara
+	Palette	Paleta
+	Source Mode	Modo de origen
+	Target Mode	Modo de destino
+	not a Contact Sheet II settings file	no es un archivo de ajustes de Hoja de contactos II
+	pixels/inch	píxeles/pulgada
+	pixels/cm	píxeles/cm
+	Source Images	Imágenes de origen
+	[Select Image Folder]	[Seleccionar carpeta de imágenes]
+	Include Subfolders	Incluir subcarpetas
+	Group Images by Folder	Agrupar imágenes por carpeta
+	Images in subfolders will start on a new Contact Sheet	Las imágenes de las subcarpetas comenzarán en una nueva hoja de contactos
+	Flatten All Layers	Acoplar todas las capas
+	Bit Depth	Profundidad de bits
+	Place	Colocar
+	Rotate For Best Fit	Rotar para un mejor ajuste
+	Use Auto-Spacing	Usar espaciado automático
+	Use Filename as Caption	Usar el nombre de archivo como pie de foto
+	too large	demasiado grande
+	Restore default settings?	¿Restaurar los ajustes predeterminados?
+	Script Alert	Alerta del script
+	Count Group	Grupo de recuento
+	Count Group Name:	Nombre del grupo de recuento:
+	Count Group Name	Nombre del grupo de recuento
+	The document changed. Open Count Group Name again.	El documento ha cambiado. Vuelva a abrir Nombre del grupo de recuento.
+	Report a problem	Informar de un problema
+	Pattern preview	Vista previa del motivo
+	Delete the group “{group}” and its contents or delete only the group?	¿Eliminar el grupo «{group}» y su contenido, o eliminar solo el grupo?
+	Group and Contents	Grupo y contenido
+	Group Only	Solo el grupo
+	Answer the open question first, then delete the group again.	Responda primero a la pregunta abierta y luego vuelva a eliminar el grupo.
+	no destination document	no hay documento de destino
+	The destination document is no longer open. Choose another one.	El documento de destino ya no está abierto. Elija otro.
+	Duplicate Group	Duplicar grupo
+	As:	Como:
+	The document or selected layers changed. Choose Duplicate Layer again.	El documento o las capas seleccionadas han cambiado. Vuelva a elegir Duplicar capa.
+	Override Action "Open" Commands	Omitir comandos «Abrir» de la acción
+	Suppress File Open Options Dialogs	Suprimir los cuadros de diálogo de opciones de apertura de archivos
+	Suppress Color Profile Warnings	Suprimir las advertencias de perfil de color
+	Save and Close	Guardar y cerrar
+	Override Action "Save As" Commands	Omitir comandos «Guardar como» de la acción
+	Event	Evento
+	Export Paths to File	Exportar trazados a archivo
+	All Paths	Todos los trazados
+	Remember to enable the printer's color management in the print settings dialog box.	Recuerde activar la gestión del color de la impresora en el cuadro de diálogo de ajustes de impresión.
+	Remember to disable the printer's color management in the print settings dialog box.	Recuerde desactivar la gestión del color de la impresora en el cuadro de diálogo de ajustes de impresión.
+	Color Handling	Gestión del color
+	Printer Profile	Perfil de la impresora
+	Rendering Intent	Propósito de interpretación
+	Scale (%)	Escala (%)
+	No slices are selected. Click a slice in the preview to select it.	No hay sectores seleccionados. Haga clic en un sector de la vista previa para seleccionarlo.
+	{count} stored slices past the first {max} were ignored	Se ignoraron {count} sectores guardados más allá de los primeros {max}
+	Pattern Scale	Escala del motivo
+	Offset between rows	Desplazamiento entre filas
+	Color randomness	Aleatoriedad del color
+	Brightness randomness	Aleatoriedad del brillo
+	Pattern rotate angle	Ángulo de rotación del motivo
+	Minimum scale factor	Factor de escala mínimo
+	Maximum scale factor	Factor de escala máximo
+	Max distance from path	Distancia máxima al trazado
+	Rotate pattern	Rotar motivo
+	Ring spacing	Espaciado entre anillos
+	Pattern spacing	Espaciado del motivo
+	Keep pattern upright	Mantener el motivo vertical
+	Adjust spacing to fit	Ajustar el espaciado para encajar
+	Angle from path	Ángulo respecto al trazado
+	Distance from path	Distancia al trazado
+	Alternate patterns	Alternar motivos
+	Scale progression	Progresión de escala
+	Skip symbol rotation	Omitir la rotación del símbolo
+	Symmetry type	Tipo de simetría
+	Pattern translation along width	Traslación del motivo a lo ancho
+	Pattern translation along height	Traslación del motivo a lo alto
+	% of width	% del ancho
+	% of height	% del alto
+	Brick Fill	Relleno de ladrillos
+	Cross Weave	Tejido cruzado
+	Place Along Path	Colocar a lo largo del trazado
+	Random Fill	Relleno aleatorio
+	Spiral	Espiral
+	Symmetry Fill	Relleno de simetría
+	No pattern to preview	No hay ningún motivo que previsualizar
+	The document or active layer changed. Open Fill again.	El documento o la capa activa han cambiado. Vuelva a abrir Rellenar.
+	Europe General Purpose 3	Europa, uso general 3
+	Europe Prepress 3	Europa, preimpresión 3
+	Europe Web/Internet 2	Europa, web/Internet 2
+	Monitor Color	Color del monitor
+	Japan Color for Newspaper	Japan Color para periódicos
+	Japan General Purpose 2	Japón, uso general 2
+	Japan Magazine Advertisement Color	Japón, color para publicidad en revistas
+	Japan Prepress 2	Japón, preimpresión 2
+	Japan Web/Internet	Japón, web/Internet
+	North America General Purpose 2	Norteamérica, uso general 2
+	North America Newspaper	Norteamérica, periódicos
+	North America Prepress 2	Norteamérica, preimpresión 2
+	North America Web/Internet	Norteamérica, web/Internet
+	Blend Text Colors Using Gamma	Fusionar colores de texto con gamma
+	Matte Color	Color mate
+	Data Order	Orden de los datos
+	Table Order	Orden de la tabla
+	Merged	Combinado
+	Eyedroppers	Cuentagotas
+	Pick Color From Image	Tomar color de la imagen
+	History Options	Opciones de historial
+	Invalid Image Processor setting: {setting}	Ajuste no válido del Procesador de imágenes: {setting}
+	The Image Processor settings file is too large.	El archivo de ajustes del Procesador de imágenes es demasiado grande.
+	Image Processor settings must be UTF-8.	Los ajustes del Procesador de imágenes deben estar en UTF-8.
+	This file does not contain Image Processor settings.	Este archivo no contiene ajustes del Procesador de imágenes.
+	Could not read Image Processor settings: {error}	No se pudieron leer los ajustes del Procesador de imágenes: {error}
+	Image Processor settings contain an unescaped ampersand.	Los ajustes del Procesador de imágenes contienen un signo & sin escapar.
+	You must save to at least one file type.	Debe guardar en al menos un tipo de archivo.
+	Run	Ejecutar
+	Load a settings file from disk	Cargar un archivo de ajustes desde el disco
+	Save the current dialog settings to disk	Guardar en el disco los ajustes actuales del cuadro de diálogo
+	Pick an XML file to load	Elija un archivo XML para cargar
+	Pick an XML file to save	Elija un archivo XML para guardar
+	XML Files (*.xml)	Archivos XML (*.xml)
+	Could not open the Image Processor settings file.	No se pudo abrir el archivo de ajustes del Procesador de imágenes.
+	The settings file name is not valid text.	El nombre del archivo de ajustes no es un texto válido.
+	Saving Image Processor settings is unavailable.	No está disponible guardar los ajustes del Procesador de imágenes.
+	Layer from Background was cancelled	Se canceló Capa a partir del fondo
+	Destination Folder	Carpeta de destino
+	File Type	Tipo de archivo
+	Lens Correction Profile	Perfil de corrección de lente
+	Match Best Profile	Buscar el perfil más adecuado
+	Correction Options	Opciones de corrección
+	Chromatic Aberration	Aberración cromática
+	Vignette	Viñeta
+	Auto Scale Image	Escalar imagen automáticamente
+	No anchor to delete	No hay ningún punto de ancla que eliminar
+	Merge Channels	Combinar canales
+	Changing modes will discard an adjustment layer; change mode anyway?	Cambiar de modo descartará una capa de ajuste; ¿cambiar de modo de todos modos?
+	Close the current confirmation before changing modes.	Cierre la confirmación actual antes de cambiar de modo.
+	The document changed. Choose the image mode again.	El documento ha cambiado. Vuelva a elegir el modo de imagen.
+	New Group from Layers	Nuevo grupo a partir de capas
+	High Memory Photoshop Document	Documento de Photoshop con alto consumo de memoria
+	Opening “{name}” requires an estimated {est} GiB of memory ({avail} GiB available).	Abrir «{name}» requiere aproximadamente {est} GiB de memoria ({avail} GiB disponibles).
+	Opening “{name}” requires an estimated {est} GiB of memory. The available memory could not be measured.	Abrir «{name}» requiere aproximadamente {est} GiB de memoria. No se pudo medir la memoria disponible.
+	Opening this document uses more memory and may slow down your computer or other running applications.	Abrir este documento consume más memoria y puede ralentizar el equipo u otras aplicaciones en ejecución.
+	Little memory would be left after opening this file. Close other apps first, or PhotoCraft may run out of memory.	Quedaría poca memoria libre tras abrir este archivo. Cierre primero otras aplicaciones o PhotoCraft podría quedarse sin memoria.
+	The estimate is above 8 GiB and the available memory is unknown, so this process or browser tab may run out of memory. You can still try to open it.	La estimación supera los 8 GiB y se desconoce la memoria disponible, por lo que este proceso o esta pestaña del navegador podrían quedarse sin memoria. Aun así, puede intentar abrirlo.
+	Command Palette	Paleta de comandos
+	Paragraph Text Size	Tamaño del texto de párrafo
+	Import Gradients	Importar degradados
+	Import as New Group keeps “{group}” and adds the file as a new group beside it.	Importar como grupo nuevo conserva «{group}» y añade el archivo como un grupo nuevo junto a él.
+	Replace deletes everything in “{group}” first, including presets you edited or moved there. This can't be undone.	Reemplazar elimina primero todo lo que hay en «{group}», incluidos los ajustes preestablecidos que haya editado o movido allí. No se puede deshacer.
+	Import as New Group	Importar como grupo nuevo
+	Answer the open import question first, then import this file again.	Responda primero a la pregunta de importación abierta y luego vuelva a importar este archivo.
+	Describe "{name}": ({bytes} bytes)	Describir «{name}»: ({bytes} bytes)
+	Raw Options is already open	Opciones de Raw ya está abierto
+	Raw Options	Opciones de Raw
+	Width (pixels)	Anchura (píxeles)
+	Height (pixels)	Altura (píxeles)
+	Interleaved	Intercalado
+	Last Channel is Transparency	El último canal es la transparencia
+	8 Bits	8 bits
+	16 Bits	16 bits
+	32 Bits	32 bits
+	Only 8 bits can be read so far	Por ahora solo se pueden leer 8 bits
+	Byte Order	Orden de bytes
+	Header	Encabezado
+	Size (bytes)	Tamaño (bytes)
+	Retain When Saving	Conservar al guardar
+	Replace Layer Mask?	¿Reemplazar la máscara de capa?
+	The document changed. Drag the mask again to replace it.	El documento ha cambiado. Vuelva a arrastrar la máscara para reemplazarla.
+	Rotate Canvas	Rotar lienzo
+	Clockwise	En sentido horario
+	Counter clockwise	En sentido antihorario
+	Image Statistics	Estadísticas de imagen
+	Add the files to load	Añada los archivos que desea cargar
+	The document or active layer changed. Open Stroke again.	El documento o la capa activa han cambiado. Vuelva a abrir Contornear.
+	Transforming a video layer requires converting it to a smart object layer.	Para transformar una capa de vídeo hay que convertirla en una capa de objeto inteligente.
+	The video layer changed before it could be converted.	La capa de vídeo cambió antes de que se pudiera convertir.
+	Batch finished, but the error log could not be saved.	El lote terminó, pero no se pudo guardar el registro de errores.
+	Batch finished with errors. Check the error log.	El lote terminó con errores. Revise el registro de errores.
+	Batch finished with errors.	El lote terminó con errores.
+	Check the error log for details.	Consulte el registro de errores para ver los detalles.
+	Choose a file type that supports this document's colour mode and bit depth.	Elija un tipo de archivo compatible con el modo de color y la profundidad de bits de este documento.
+	Author Title	Cargo del autor
+	Template Folder	Carpeta de plantillas
+	File Info Categories	Categorías de Información del archivo
+	File Info Page	Página de Información del archivo
+	it is a folder, not a file; drop the files inside it instead	es una carpeta, no un archivo; suelte en su lugar los archivos que contiene
+	Could not open "{name}" because PhotoCraft does not recognize this type of file.	No se pudo abrir «{name}» porque PhotoCraft no reconoce este tipo de archivo.
+	couldn't read the file	no se pudo leer el archivo
+	Dropped files weren't placed: too many are waiting for their document.	No se colocaron los archivos soltados: hay demasiados esperando a su documento.
+	Dropped files weren't placed: their document was closed.	No se colocaron los archivos soltados: su documento se cerró.
+	PhotoCraft could not save your unsaved work for recovery after a graphics error; save it yourself.	PhotoCraft no pudo guardar su trabajo sin guardar para recuperarlo tras un error gráfico; guárdelo usted mismo.
+	A file is still being placed; try again when it has finished.	Todavía se está colocando un archivo; inténtelo de nuevo cuando termine.
+	Cancelled placing {name}	Se canceló la colocación de {name}
+	Flame can't draw on this layer because the layer is locked.	Llama no puede dibujar en esta capa porque la capa está bloqueada.
+	Picture Frame can't draw on this layer because the layer is locked.	Marco no puede dibujar en esta capa porque la capa está bloqueada.
+	Tree can't draw on this layer because the layer is locked.	Árbol no puede dibujar en esta capa porque la capa está bloqueada.
+	Free Transform is unavailable for an artboard. Select a layer inside it to transform its contents.	Transformación libre no está disponible para una mesa de trabajo. Seleccione una capa de su interior para transformar su contenido.
+	This command is unavailable while a Perspective Crop is pending.	Este comando no está disponible mientras haya un recorte con perspectiva pendiente.
+	Add Frame to Layer	Añadir marco a la capa
+	Align Layers to Selection	Alinear capas con la selección
+	Actual Size uses Screen Resolution because the display's physical size is unavailable	Tamaño real usa la resolución de pantalla porque no se conoce el tamaño físico de la pantalla
+	Actual Size uses the display's physical resolution	Tamaño real usa la resolución física de la pantalla
+	16bit	16 bits
+	24bit	24 bits
+	32bit	32 bits
+	Maximize Compatibility	Maximizar compatibilidad
+	Preserve Artboard	Conservar mesa de trabajo
+	Other...	Otro...
+	Include Artboard Name	Incluir nombre de la mesa de trabajo
+	Name Options	Opciones de nombre
+	Select the font style	Seleccione el estilo de fuente
+	Size (pt)	Tamaño (pt)
+	Canvas Extension	Extensión del lienzo
+	Canvas Extension Color	Color de extensión del lienzo
+	Export Data Sets as Files	Exportar conjuntos de datos como archivos
+	Export Selected Artboards	Exportar mesas de trabajo seleccionadas
+	Frame Rate	Velocidad de fotogramas
+	Don't Enlarge	No ampliar
+	File Name Prefix	Prefijo del nombre de archivo
+	Visible Layers Only	Solo capas visibles
+	Trim Layers	Cortar capas
+	Selected Layer Comp Only	Solo la composición de capa seleccionada
+	Include Overlapping Areas	Incluir áreas superpuestas
+	Artboard Content Only	Solo el contenido de la mesa de trabajo
+	Include Background in Export	Incluir el fondo en la exportación
+	Encoding	Codificación
+	Multi-Page Document	Documento de varias páginas
+	Document Per Artboard	Un documento por mesa de trabajo
+	Reverse Page Order	Invertir el orden de las páginas
+	File Extension	Extensión de archivo
+	Grid Size	Tamaño de la cuadrícula
+	All Visible Layers	Todas las capas visibles
+	Selected Adjustments	Ajustes seleccionados
+	Source Folder	Carpeta de origen
+	Use Open Documents	Usar los documentos abiertos
+	Cylindrical	Cilíndrico
+	Spherical	Esférico
+	Reposition	Reposicionar
+	Blend Images Together	Fusionar imágenes
+	Geometric Distortion Correction	Corrección de la distorsión geométrica
+	Content-Aware Fill Transparent Areas	Rellenar áreas transparentes según el contenido
+	Remove Ghosts	Eliminar fantasmas
+	32 Bit	32 bits
+	16 Bit	16 bits
+	8 Bit	8 bits
+	Local Adaptation	Adaptación local
+	Equalize Histogram	Ecualizar histograma
+	Current document	Documento actual
+	All open documents	Todos los documentos abiertos
+	Input Folder	Carpeta de entrada
+	Output Folder	Carpeta de salida
+	Save as JPEG	Guardar como JPEG
+	Convert Profile to sRGB	Convertir el perfil a sRGB
+	Resize to Fit	Redimensionar para encajar
+	Save as PSD	Guardar como PSD
+	Save as TIFF	Guardar como TIFF
+	LZW Compression	Compresión LZW
+	Opened Files	Archivos abiertos
+	Same as Source	Igual que el origen
+	Starting Serial Number	Número de serie inicial
+	Stop for Errors	Detener si hay errores
+	Log Errors to File	Registrar errores en un archivo
+	Log (*.TXT)	Registro (*.TXT)
+	Source 1 Channel	Canal del origen 1
+	Invert Source 1	Invertir origen 1
+	Source 2 Channel	Canal del origen 2
+	Invert Source 2	Invertir origen 2
+	Reset {}	Restablecer {}
+	New Set	Nuevo conjunto
+	Insert Stop	Insertar detención
+	The dialog names no action	El cuadro de diálogo no indica ninguna acción
+	Stop recording or playback before changing the Actions library.	Detenga la grabación o la reproducción antes de modificar la biblioteca de acciones.
+	Wait for the Actions library to load.	Espere a que se cargue la biblioteca de acciones.
+	The actions changed. Request Replace Actions again.	Las acciones han cambiado. Vuelva a solicitar Reemplazar acciones.
+	The Actions file is too large.	El archivo de acciones es demasiado grande.
+	Answer the open question first.	Responda primero a la pregunta abierta.
+	The Actions library changed. Choose the command again.	La biblioteca de acciones ha cambiado. Vuelva a elegir el comando.
+	The command permissions changed. Choose the command again.	Los permisos del comando han cambiado. Vuelva a elegir el comando.
+	Confirm or cancel the pending menu item first.	Confirme o cancele primero el elemento de menú pendiente.
+	Select an action first.	Seleccione primero una acción.
+	Insert Menu Item	Insertar elemento de menú
+	No menu item belongs to this chooser.	Ningún elemento de menú pertenece a este selector.
+	The action or insertion command changed. Request Insert Menu Item again.	La acción o el comando de inserción han cambiado. Vuelva a solicitar Insertar elemento de menú.
+	The command permissions changed. Request Insert Menu Item again.	Los permisos del comando han cambiado. Vuelva a solicitar Insertar elemento de menú.
+	Pause For takes a whole number of seconds	«Pausa de» requiere un número entero de segundos
+	The actions changed. Request Record Again again.	Las acciones han cambiado. Vuelva a solicitar Volver a grabar.
+	The document changed. Request Record Again again.	El documento ha cambiado. Vuelva a solicitar Volver a grabar.
+	Confirm or cancel the pending Record Again editor first.	Confirme o cancele primero el editor pendiente de Volver a grabar.
+	The Record Again command changed.	El comando Volver a grabar ha cambiado.
+	No recorded step belongs to this editor.	Ningún paso grabado pertenece a este editor.
+	No step is waiting.	No hay ningún paso en espera.
+	The command permissions changed. Request Record Again again.	Los permisos del comando han cambiado. Vuelva a solicitar Volver a grabar.
+	No document.	No hay ningún documento.
+	The command 'Select' is not currently available	El comando «Seleccionar» no está disponible en este momento
+	The object 'Layer "{name}"' is not currently available	El objeto «Capa "{name}"» no está disponible en este momento
+	This step plays with the remembered Content-Aware Fill settings, and their Custom sampling area isn't remembered. Fill once with Auto or Rectangular sampling in Content-Aware Fill, then play it again.	Este paso se reproduce con los ajustes recordados de Relleno según el contenido, y su área de muestreo personalizada no se recuerda. Rellene una vez con muestreo Automático o Rectangular en Relleno según el contenido y vuelva a reproducirlo.
+	Abstract	Abstracto
+	Abstract Profile	Perfil abstracto
+	Load Abstract Profile…	Cargar perfil abstracto…
+	Device Link	Vínculo de dispositivos
+	Device Link Profile	Perfil de vínculo de dispositivos
+	Load DeviceLink Profile…	Cargar perfil de vínculo de dispositivos…
+	Applying abstract profiles is not supported yet: {name} was not applied, the layer keeps its LUT.	Todavía no se admite aplicar perfiles abstractos: no se aplicó {name}; la capa conserva su LUT.
+	Applying device link profiles is not supported yet: {name} was not applied, the layer keeps its LUT.	Todavía no se admite aplicar perfiles de vínculo de dispositivos: no se aplicó {name}; la capa conserva su LUT.
+	{name} is not an abstract profile.	{name} no es un perfil abstracto.
+	{name} is not a device link profile.	{name} no es un perfil de vínculo de dispositivos.
+	{name} could not be read as an ICC profile: {error}	No se pudo leer {name} como perfil ICC: {error}
+	ICC Profile	Perfil ICC
+	Lookup	Consulta
+	3DLUT File	Archivo 3DLUT
+	Data Set:	Conjunto de datos:
+	Select a data set to apply.	Seleccione un conjunto de datos para aplicar.
+	Brush tips	Puntas de pincel
+	Angle and roundness	Ángulo y redondez
+	Stroke preview	Vista previa del trazo
+	Invalid Zoom	Zoom no válido
+	Drawn on the CPU: {reason}. Click for System Info.	Dibujado en la CPU: {reason}. Haga clic para ver la información del sistema.
+	CPU Rendering	Renderizado por CPU
+	{dpi} pixels/inch	{dpi} píxeles/pulgada
+	Calculating…	Calculando…
+	Entire Image	Toda la imagen
+	Selected Layer	Capa seleccionada
+	Adjustment Composite	Compuesto de ajustes
+	Content-Aware Move Selection	Selección de Mover con detección de contenido
+	Tab Group	Grupo de pestañas
+	Disable Vector Mask	Desactivar máscara vectorial
+	Text Orientation	Orientación del texto
+	Text Anti-aliasing	Suavizado del texto
+	Edit Adjustment…	Editar ajuste…
+	Select Pixels	Seleccionar píxeles
+	Add Transparency Mask	Añadir máscara de transparencia
+	Subtract Transparency Mask	Restar máscara de transparencia
+	Intersect Transparency Mask	Intersecar máscara de transparencia
+	Enhance edge	Mejorar borde
+	Merge Clipping Mask	Combinar máscara de recorte
+	New Artboard	Nueva mesa de trabajo
+	Set source for fill area	Establecer el origen del área de relleno
+	Fill Mode	Modo de relleno
+	Set opacity for fill	Establecer la opacidad del relleno
+	Range of colors to fill	Rango de colores que se rellenan
+	Smoothes edge transition	Suaviza la transición de los bordes
+	Fill only contiguous pixels	Rellenar solo píxeles contiguos
+	Fill composite image	Rellenar la imagen compuesta
+	Enter a pixel value between {low} and {high}. The previous value was kept.	Introduzca un valor en píxeles entre {low} y {high}. Se ha mantenido el valor anterior.
+	Commit	Confirmar
+	Commit current crop operation	Confirmar la operación de recorte actual
+	Cancel current crop operation	Cancelar la operación de recorte actual
+	Commit any current edits	Confirmar las ediciones actuales
+	Cancel any current edits	Cancelar las ediciones actuales
+	Search for tools, help, and more	Buscar herramientas, ayuda y más
+	Choose a Workspace	Elegir un espacio de trabajo
+	Painting Mode	Modo de pintura
+	Set opacity for stroke	Establecer la opacidad del trazo
+	Set flow rate for stroke	Establecer el flujo del trazo
+	Always use Pressure for Opacity. When off, Brush Preset controls pressure	Usar siempre la presión para la opacidad. Si está desactivado, el ajuste preestablecido de pincel controla la presión
+	Style Library	Biblioteca de estilos
+	No tool presets are defined for the current tool.	No hay ajustes preestablecidos definidos para la herramienta actual.
+	Delete the tool preset "{name}"?	¿Eliminar el ajuste preestablecido de herramienta «{name}»?
+	Answer the open question first, then delete the tool preset again.	Responda primero a la pregunta abierta y luego vuelva a eliminar el ajuste preestablecido de herramienta.
+	The tool preset changed. Select it again to delete it.	El ajuste preestablecido de herramienta ha cambiado. Vuelva a seleccionarlo para eliminarlo.
+	New Gradient…	Nuevo degradado…
+	Grid View	Vista de cuadrícula
+	Load Gradients…	Cargar degradados…
+	{file} is not a gradient library (.grd)	{file} no es una biblioteca de degradados (.grd)
+	Source: document closed	Origen: documento cerrado
+	Exported to {file}	Exportado a {file}
+	Swatch color	Color de la muestra
+	Color Swatch Name	Nombre de la muestra de color
+	Enter a name for the swatch.	Introduzca un nombre para la muestra.
+	Remove Variable	Quitar variable
+	Add Variable	Añadir variable
+	Previous Data Set	Conjunto de datos anterior
+	Next Data Set	Conjunto de datos siguiente
+	Clear Tools	Borrar herramientas
+	Customize Toolbar	Personalizar barra de herramientas
+	Show Inactive Artboard Guides	Mostrar guías de mesas de trabajo inactivas
+	Whether to show inactive Artboard guides	Indica si se muestran las guías de las mesas de trabajo inactivas
+	Dashed Lines	Líneas discontinuas
+	Reset All Warning Dialogs	Restablecer todos los cuadros de diálogo de advertencia
+	Always use sidecar XMP files	Usar siempre archivos XMP sidecar
+	Ignore sidecar XMP files	Ignorar los archivos XMP sidecar
+	Use sidecars, write only on Done	Usar archivos sidecar y escribir solo al pulsar Hecho
+	Sidecars	Archivos sidecar
+	Glossy Paper	Papel satinado
+	Matte Paper	Papel mate
+	Sharpen For	Enfocar para
+	Output Medium	Medio de salida
+	Memory Usage Percent	Porcentaje de uso de memoria
+	The current scratch directory ({path}) doesn't report its free space, so PhotoCraft can't stop before it fills up, and large files get no extra room from it without a Scratch Size Limit. This warning applies to the current configuration; changes above take effect on Apply or OK. Set a limit or use a local disk.	El directorio de memoria virtual actual ({path}) no informa de su espacio libre, por lo que PhotoCraft no puede detenerse antes de que se llene, y los archivos grandes no obtienen espacio adicional de él sin un límite de tamaño del disco de memoria virtual. Esta advertencia se refiere a la configuración actual; los cambios de arriba se aplican al pulsar Aplicar o Aceptar. Establezca un límite o use un disco local.
+	Pressure Curve	Curva de presión
+	Tablet Input	Entrada de la tableta
+	WinTab reads pressure, tilt, rotation and the eraser end from the tablet driver. Turn off Windows Ink in your tablet's software utility (for example Wacom Center) before using it.	WinTab lee la presión, la inclinación, la rotación y el extremo borrador desde el controlador de la tableta. Desactive Windows Ink en la utilidad de software de su tableta (por ejemplo, Wacom Center) antes de usarlo.
+	Painting Cursors	Cursores de pintura
+	Painting Cursor	Cursor de pintura
+	Painting tools show their tool icon as the pointer.	Las herramientas de pintura muestran su icono como puntero.
+	Painting tools show a crosshair as the pointer.	Las herramientas de pintura muestran una retícula como puntero.
+	Normal Brush Tip	Punta de pincel normal
+	The brush outline marks where the brush paints at half strength.	El contorno del pincel marca dónde pinta el pincel a media intensidad.
+	Full Size Brush Tip	Punta de pincel a tamaño real
+	The brush outline marks the whole area the brush covers.	El contorno del pincel marca toda el área que cubre el pincel.
+	Show Crosshair in Brush Tip	Mostrar la retícula en la punta del pincel
+	Draws a crosshair at the center of the brush outline.	Dibuja una retícula en el centro del contorno del pincel.
+	Show Only Crosshair While Painting	Mostrar solo la retícula al pintar
+	Shows just a crosshair during a stroke, which keeps large brushes responsive.	Muestra solo una retícula durante el trazo, lo que mantiene ágiles los pinceles grandes.
+	No Cursor While Painting	Sin cursor al pintar
+	Hides the cursor during a stroke, which keeps large brushes responsive.	Oculta el cursor durante el trazo, lo que mantiene ágiles los pinceles grandes.
+	Other Cursors	Otros cursores
+	Other Cursor	Otro cursor
+	Other tools show their tool icon as the pointer.	Las demás herramientas muestran su icono como puntero.
+	Other tools show a crosshair as the pointer.	Las demás herramientas muestran una retícula como puntero.
+	Brush Preview Color	Color de la vista previa del pincel
+	The color of the preview shown while you edit a brush.	El color de la vista previa que se muestra mientras edita un pincel.
+	Brush Tip Outline	Contorno de la punta del pincel
+	How thick the brush outline is drawn on the canvas.	Grosor con el que se dibuja el contorno del pincel en el lienzo.
+	To change a shortcut: choose the set to change, or make a copy with New Set. Click the command's shortcut, press the keys, then press Accept or Enter. OK saves the set.	Para cambiar un método abreviado: elija el conjunto que desea cambiar o haga una copia con Nuevo conjunto. Haga clic en el método abreviado del comando, pulse las teclas y luego pulse Aceptar o Intro. El botón Aceptar del cuadro de diálogo guarda el conjunto.
+	This key is free, but an action can be given it too, and then the action runs instead of this command.	Esta tecla está libre, pero también se le puede asignar a una acción, y entonces se ejecutará la acción en lugar de este comando.
+	The keyboard shortcuts were not saved: {error}	No se guardaron los métodos abreviados de teclado: {error}
+	Use Legacy Undo Shortcuts	Usar los métodos abreviados heredados para deshacer
+	Use Legacy Channel Shortcuts	Usar los métodos abreviados heredados para canales
+	{message} into “{group}”	{message} en «{group}»
+	Save Dialog File Format Options	Opciones de formato de archivo del cuadro de diálogo Guardar
+	Disabled File Formats	Formatos de archivo desactivados
+	Customize Save Dialog File Formats	Personalizar los formatos de archivo del cuadro de diálogo Guardar
+	Some file formats cannot be disabled	Algunos formatos de archivo no se pueden desactivar
+	Clear Formats	Borrar formatos
+	Drag and drop file formats to customize the saved lists. Save As and Save a Copy still use their standard lists.	Arrastre y suelte los formatos de archivo para personalizar las listas guardadas. Guardar como y Guardar una copia siguen usando sus listas estándar.
+	{name} moved to {list}, position {position}.	{name} se movió a {list}, posición {position}.
+	Disable Format	Desactivar formato
+	Enable Format	Activar formato
+	Could not complete your request because the tool does not work with Indexed Color images. Please convert the image to RGB or another supported mode before using.	No se pudo completar la solicitud porque la herramienta no funciona con imágenes en color indexado. Convierta la imagen a RGB u otro modo compatible antes de usarla.
+	Adjustment:	Ajuste:
+	Subtract from mask areas to remove adjustment from areas of the image	Restar de las áreas de la máscara para quitar el ajuste de zonas de la imagen
+	Add to mask areas to apply adjustment to more of the image	Añadir a las áreas de la máscara para aplicar el ajuste a más partes de la imagen
+	Mask mode	Modo de máscara
+	Choose an object and have the adjustment applied to it	Elija un objeto para aplicarle el ajuste
+	Show or hide the painted mask areas	Mostrar u ocultar las áreas pintadas de la máscara
+	Flow:	Flujo:
+	Toggle visibility of count group	Alternar visibilidad del grupo de recuento
+	Hide count group	Ocultar grupo de recuento
+	Show count group	Mostrar grupo de recuento
+	Delete the currently selected count group	Eliminar el grupo de recuento seleccionado
+	Count group color	Color del grupo de recuento
+	Count Color	Color del recuento
+	Common	Común
+	No document is open.	No hay ningún documento abierto.
+	The Ruler tool has been activated while this dialog is open. You may use it to measure the pixel length for use in your scale.	Se ha activado la herramienta Regla mientras este cuadro de diálogo está abierto. Puede usarla para medir la longitud en píxeles que usará en su escala.
+	Data Points	Puntos de datos
+	Data Points:	Puntos de datos:
+	Click a note to view or edit	Haga clic en una nota para verla o editarla
+	Are you sure you want to delete all notes?	¿Seguro que desea eliminar todas las notas?
+	Delete this note?	¿Eliminar esta nota?
+	Delete Note	Eliminar nota
+	The document or its notes changed. Please delete the note again.	El documento o sus notas han cambiado. Vuelva a eliminar la nota.
+	Note deleted, but the preference could not be saved: {error}	Nota eliminada, pero no se pudo guardar la preferencia: {error}
+	The document changed. Please choose Clear All again.	El documento ha cambiado. Vuelva a elegir Borrar todo.
+	Add artboard	Añadir mesa de trabajo
+	Clone source	Origen de clonado
+	Clone source overlay	Superposición del origen de clonado
+	Brush Preset	Ajuste preestablecido de pincel
+	Open the Brush Preset picker	Abrir el selector de ajustes preestablecidos de pincel
+	dodge tool	herramienta Sobreexponer
+	burn tool	herramienta Subexponer
+	sponge tool	herramienta Esponja
+	blur tool	herramienta Desenfocar
+	sharpen tool	herramienta Enfocar
+	smudge tool	herramienta Dedo
+	brush tool	herramienta Pincel
+	magic eraser	borrador mágico
+	spot healing brush	pincel corrector puntual
+	healing brush	pincel corrector
+	art history brush	pincel histórico artístico
+	clone stamp tool	herramienta Tampón de clonar
+	paint bucket	bote de pintura
+	Color Replacement tool	herramienta Sustitución de color
+	gradient tool	herramienta Degradado
+	Could not use the brush tool because the target channel is hidden.	No se pudo usar la herramienta Pincel porque el canal de destino está oculto.
+	New Crop Preset	Nuevo ajuste preestablecido de recorte
+	Delete Crop Preset	Eliminar ajuste preestablecido de recorte
+	Crop presets	Ajustes preestablecidos de recorte
+	Could not use the magic eraser because it does not work with Indexed Color images (convert image to RGB Color mode to edit).	No se pudo usar el borrador mágico porque no funciona con imágenes en color indexado (convierta la imagen al modo Color RGB para editarla).
+	Could not use the magic eraser because it does not work with Bitmap images (convert image to Grayscale mode to edit).	No se pudo usar el borrador mágico porque no funciona con imágenes de mapa de bits (convierta la imagen al modo Escala de grises para editarla).
+	Sampling	Muestreo
+	How far to let the erasing spread	Hasta dónde se extiende el borrado
+	Erase range of similar colors	Borrar el rango de colores similares
+	Set the brush angle	Establecer el ángulo del pincel
+	Do not erase the foreground swatch color	No borrar el color frontal
+	Always use Pressure for Size. When off, Brush Preset controls pressure	Usar siempre la presión para el tamaño. Si está desactivado, el ajuste preestablecido de pincel controla la presión
+	Classic gradient	Degradado clásico
+	Gradient mode	Modo de degradado
+	Gradient style	Estilo de degradado
+	Snapped to 45°	Ajustado a 45°
+	Layer marquee	Marco de capa
+	Layer rollover	Resaltado de capa al pasar el cursor
+	Nudge	Desplazar
+	Could not use the perspective crop tool because the image contains unsupported layers types.	No se pudo usar la herramienta Recortar con perspectiva porque la imagen contiene tipos de capas no compatibles.
+	Could not use the perspective crop tool because it does not work with Bitmap images (convert image to Grayscale mode to edit).	No se pudo usar la herramienta Recortar con perspectiva porque no funciona con imágenes de mapa de bits (convierta la imagen al modo Escala de grises para editarla).
+	Add from device	Añadir desde el dispositivo
+	Remove background	Quitar el fondo
+	Add image	Añadir imagen
+	Delete Pin	Eliminar chincheta
+	Set Auto Rotation	Establecer rotación automática
+	Reset Depth	Restablecer profundidad
+	Add Pin	Añadir chincheta
+	Select All Pins	Seleccionar todas las chinchetas
+	Hide Mesh	Ocultar malla
+	Pin menu	Menú de chinchetas
+	Add to brushed area	Añadir al área pintada
+	Subtract from brushed area	Restar del área pintada
+	Brushed area	Área pintada
+	Sample all layers	Muestrear todas las capas
+	Sample content from all visible layers	Muestrear el contenido de todas las capas visibles
+	Remove area after a single stroke	Quitar el área tras un solo trazo
+	Create new layer with results	Crear una capa nueva con los resultados
+	Structure	Estructura
+	Use transparency when blending patch	Usar transparencia al fusionar el parche
+	Adjust the degree of diffusion	Ajustar el grado de difusión
+	Choose a remix mode	Elegir un modo de remezcla
+	Enable to remix all layers	Activar para remezclar todas las capas
+	Allows rotation and scaling of selection	Permite rotar y escalar la selección
+	Keep the same source offset between strokes	Mantener el mismo desplazamiento del origen entre trazos
+	Sample	Muestra
+	Choose which layers to sample	Elegir qué capas se muestrean
+	Painting area diameter	Diámetro del área de pintura
+	Painting tolerance	Tolerancia de pintura
+	Click to refresh object finder.	Haga clic para actualizar el buscador de objetos.
+	Set additional options	Establecer opciones adicionales
+	Object Subtract	Restar objeto
+	Auto Refresh	Actualización automática
+	Manual Refresh	Actualización manual
+	Hard Edge	Borde duro
+	Set exposure for stroke	Establecer la exposición del trazo
+	Minimizes clipping in shadows and highlights, and keeps colors from shifting hue	Minimiza el recorte en sombras e iluminaciones y evita que los colores cambien de tono
+	Invalid numeric entry. An integer between {low} and {high} is required. Restored last valid value.	Entrada numérica no válida. Se requiere un número entero entre {low} y {high}. Se ha restaurado el último valor válido.
+	Limits	Límites
+	Determines the spread of replaced color	Determina la extensión del color sustituido
+	Tolerance for choosing related colors	Tolerancia para elegir colores relacionados
+	Anti-alias brush application	Suavizar la aplicación del pincel
+	Could not use the clone stamp tool because the area to clone has not been defined (Option-click to define a source point).	No se pudo usar la herramienta Tampón de clonar porque no se ha definido el área que se va a clonar (haga clic con Opción para definir un punto de origen).
+	Could not use the clone stamp tool because the area to clone has not been defined (Alt-click to define a source point).	No se pudo usar la herramienta Tampón de clonar porque no se ha definido el área que se va a clonar (haga Alt+clic para definir un punto de origen).
+	No brushed area to subtract from. Turn off Remove after each stroke to brush one first.	No hay ningún área pintada de la que restar. Desactive Quitar tras cada trazo para pintar una primero.
+	No pixels are selected.	No hay píxeles seleccionados.
+	The Spot Healing Brush Tool automatically samples pixels to correct a spot with one step. To manually set the source, use the Healing Brush Tool.	La herramienta Pincel corrector puntual muestrea píxeles automáticamente para corregir una mancha en un solo paso. Para definir el origen manualmente, use la herramienta Pincel corrector.
+	Couldn't find an object to select. There might not be enough edge contrast, or the object might be too small.	No se encontró ningún objeto que seleccionar. Puede que no haya suficiente contraste en los bordes o que el objeto sea demasiado pequeño.
+	Could not set the clone source because it does not work with Indexed Color images (convert image to RGB Color mode to edit).	No se pudo establecer el origen de clonado porque no funciona con imágenes en color indexado (convierta la imagen al modo Color RGB para editarla).
+	H:	Al:
+	Duplicate layer	Duplicar capa
+	More properties	Más propiedades
+	Line preview	Vista previa de la línea
+	Stroke footprint	Huella del trazo
+	Waiting removals	Eliminaciones en espera
+	Restore the defaults for every tool?	¿Restaurar los valores predeterminados de todas las herramientas?
+	Text on path	Texto en trazado
+	Type mask	Máscara de texto
+	Text outline	Contorno del texto
+	Type editor	Editor de texto
+	Could not use the type tool because the layer is locked.	No se pudo usar la herramienta Texto porque la capa está bloqueada.
+	Set text color	Establecer el color del texto
+	Top align text	Alinear texto arriba
+	Bottom align text	Alinear texto abajo
+	As Typed	Tal como se escribió
+	Western	Occidental
+	Bengali	Bengalí
+	Gujarati	Guyaratí
+	Kannada	Canarés
+	Arabic	Árabe
+	Bulgarian	Búlgaro
+	Catalan	Catalán
+	Czech	Checo
+	Danish	Danés
+	German (Switzerland)	Alemán (Suiza)
+	Greek	Griego
+	English (US)	Inglés (EE. UU.)
+	English (UK)	Inglés (Reino Unido)
+	Estonian	Estonio
+	Persian	Persa
+	Finnish	Finés
+	French (Canada)	Francés (Canadá)
+	Hebrew	Hebreo
+	Croatian	Croata
+	Hungarian	Húngaro
+	Indonesian	Indonesio
+	Georgian	Georgiano
+	Lithuanian	Lituano
+	Latvian	Letón
+	Marathi	Maratí
+	Norwegian (Bokmål)	Noruego (bokmål)
+	Norwegian (Nynorsk)	Noruego (nynorsk)
+	Punjabi	Panyabí
+	Polish	Polaco
+	Portuguese (Brazil)	Portugués (Brasil)
+	Portuguese (Portugal)	Portugués (Portugal)
+	Romanian	Rumano
+	Slovak	Eslovaco
+	Slovenian	Esloveno
+	Serbian	Serbio
+	Swedish	Sueco
+	Thai	Tailandés
+	Turkish	Turco
+	Ukrainian	Ucraniano
+	Vietnamese	Vietnamita
+	Chinese (Simplified)	Chino (simplificado)
+	Chinese (Traditional)	Chino (tradicional)
+	Type transform	Transformación de texto
+	Align Edges	Alinear bordes
+	No options for the Add Anchor Point Tool.	No hay opciones para la herramienta Añadir punto de ancla.
+	No options for the Delete Anchor Point Tool.	No hay opciones para la herramienta Eliminar punto de ancla.
+	Set additional pen and path options	Establecer opciones adicionales de pluma y trazado
+	Make:	Crear:
+	Selection…	Selección…
+	No path to make a mask from: draw one with the Pen tool or select one in the Paths panel.	No hay ningún trazado a partir del cual crear una máscara: dibuje uno con la herramienta Pluma o seleccione uno en el panel Trazados.
+	Path alignment	Alineación de trazados
+	Align:	Alinear:
+	Distribute:	Distribuir:
+	Distribute Spacing:	Distribuir espaciado:
+	Align To:	Alinear con:
+	Path arrangement	Disposición de trazados
+	pen tool	herramienta Pluma
+	No path to make a shape from: draw one with the Pen tool or select one in the Paths panel.	No hay ningún trazado a partir del cual crear una forma: dibuje uno con la herramienta Pluma o seleccione uno en el panel Trazados.
+	This shape can't be created	No se puede crear esta forma
+	A custom shape is placed from its preset	Una forma personalizada se coloca a partir de su ajuste preestablecido
+	Open as Smart Object…	Abrir como objeto inteligente…
+	Customize Save Dialog File Formats…	Personalizar los formatos de archivo del cuadro de diálogo Guardar…
+	Convert to Frame	Convertir en marco
+	Copy CSS	Copiar CSS
+	Numerals	Números
+	Lining	De caja alta
+	Proportional	Proporcionales
+	Tabular	Tabulares
+	Proportional Lining	Proporcionales de caja alta
+	Tabular Lining	Tabulares de caja alta
+	Proportional Oldstyle	Estilo antiguo proporcional
+	Tabular Oldstyle	Tabulares de estilo antiguo
+	Stylistic Sets	Conjuntos estilísticos
+	Set 1	Conjunto 1
+	Set 2	Conjunto 2
+	Set 3	Conjunto 3
+	Set 4	Conjunto 4
+	Set 5	Conjunto 5
+	Set 6	Conjunto 6
+	Set 7	Conjunto 7
+	Set 8	Conjunto 8
+	Set 9	Conjunto 9
+	Set 10	Conjunto 10
+	Set 11	Conjunto 11
+	Set 12	Conjunto 12
+	Set 13	Conjunto 13
+	Set 14	Conjunto 14
+	Set 15	Conjunto 15
+	Set 16	Conjunto 16
+	Set 17	Conjunto 17
+	Set 18	Conjunto 18
+	Set 19	Conjunto 19
+	Set 20	Conjunto 20
+	Artboard Names	Nombres de las mesas de trabajo
+	Record a sequence of edits, then play it on any document.	Grabe una secuencia de ediciones y reprodúzcala en cualquier documento.
+	{name}, recording	{name}, grabando
+	Recording	Grabando
+	Include in playback: {row}	Incluir en la reproducción: {row}
+	Show dialog during playback: {row}	Mostrar el cuadro de diálogo durante la reproducción: {row}
+	{n} step	{n} paso
+	{n} action	{n} acción
+	Duplicate Set	Duplicar conjunto
+	Delete Set	Eliminar conjunto
+	Set Options…	Opciones de conjunto…
+	Record	Grabar
+	Action Options…	Opciones de acción…
+	Clear All Actions	Borrar todas las acciones
+	Clear all actions?	¿Borrar todas las acciones?
+	Reset Actions	Restablecer acciones
+	Replace the current actions?	¿Reemplazar las acciones actuales?
+	Append	Añadir
+	Replace Actions	Reemplazar acciones
+	Replace all actions with {count} actions from {file}?	¿Reemplazar todas las acciones por las {count} acciones de {file}?
+	AI apps such as Claude can open, edit and save documents in this window while ArtCraft Launcher › Settings › AI agents › Let AI agents use Craft apps is on. Only programs on this computer can connect.	Las aplicaciones de IA, como Claude, pueden abrir, editar y guardar documentos en esta ventana mientras esté activada la opción ArtCraft Launcher › Ajustes › Agentes de IA › Permitir que los agentes de IA usen las apps Craft. Solo pueden conectarse los programas de este equipo.
+	Managed by the launch options (--control).	Gestionado por las opciones de inicio (--control).
+	Agents can connect on 127.0.0.1:{port}.	Los agentes pueden conectarse en 127.0.0.1:{port}.
+	Off: turn on AI agents in ArtCraft Launcher › Settings › AI agents.	Desactivado: active los agentes de IA en ArtCraft Launcher › Ajustes › Agentes de IA.
+	Control Port	Puerto de control
+	0 picks a free port; AI apps find it by themselves	0 elige un puerto libre; las aplicaciones de IA lo encuentran por sí mismas
+	Folder agents can open from	Carpeta desde la que los agentes pueden abrir
+	Folder agents can save to	Carpeta en la que los agentes pueden guardar
+	When {app} is closed	Cuando {app} está cerrado
+	Open {app}	Abrir {app}
+	Work without a window	Trabajar sin ventana
+	Ask to open {app}	Preguntar antes de abrir {app}
+	Allow Agent Control	Permitir el control por parte de agentes
+	Agents can't connect: Allow Agent Control is off in the preferences file.	Los agentes no pueden conectarse: Permitir el control por parte de agentes está desactivado en el archivo de preferencias.
+	Agents can't connect: {app} has no settings folder (no home folder).	Los agentes no pueden conectarse: {app} no tiene carpeta de ajustes (no hay carpeta de inicio).
+	Agents can't connect: the token file could not be written: {error}	Los agentes no pueden conectarse: no se pudo escribir el archivo de token: {error}
+	Couldn't listen on 127.0.0.1:{port}: {error}	No se pudo escuchar en 127.0.0.1:{port}: {error}
+	Agents can't connect: the control port {port} is outside 0 to 65535.	Los agentes no pueden conectarse: el puerto de control {port} está fuera del rango de 0 a 65535.
+	Couldn't publish the agent connection: {error}	No se pudo publicar la conexión de agentes: {error}
+	Up One Level	Subir un nivel
+	Project	Proyecto
+	Bin path	Ruta de la bandeja
+	{selected} of {total} items selected	{selected} de {total} elementos seleccionados
+	{n} item	{n} elemento
+	Icon View	Vista de iconos
+	Freeform View	Vista de forma libre
+	New Bin	Nueva bandeja
+	Sort Icons	Ordenar iconos
+	User Order	Orden del usuario
+	No items match the search	Ningún elemento coincide con la búsqueda
+	This bin is empty	Esta bandeja está vacía
+	Render failed	Error al renderizar
+	picked	elegido
+	rejected	rechazado
+	{n} star	{n} estrella
+	Places	Lugares
+	Volumes	Volúmenes
+	Network	Red
+	Recent Folders	Carpetas recientes
+	Desktop	Escritorio
+	Downloads	Descargas
+	Pictures	Imágenes
+	Movies	Películas
+	Music	Música
+	Keep in Places	Mantener en Lugares
+	Remove from Places	Quitar de Lugares
+	Show in Finder	Mostrar en Finder
+	Show in File Manager	Mostrar en el gestor de archivos
+	Clear Recent Folders	Borrar carpetas recientes
+	Show {n} hidden place	Mostrar {n} lugar oculto
+	Link Media	Vincular medios
+	Find the missing files, or leave them offline.	Busque los archivos que faltan o déjelos sin conexión.
+	Clip Name	Nombre del clip
+	File Path	Ruta del archivo
+	Match file properties	Coincidir con las propiedades del archivo
+	Same File	Mismo archivo
+	Relink others automatically	Volver a vincular los demás automáticamente
+	Search in:	Buscar en:
+	Exact name matches only	Solo coincidencias exactas de nombre
+	Searching…	Buscando…
+	Search finished	Búsqueda terminada
+	Searching… {n} file	Buscando… {n} archivo
+	same file	mismo archivo
+	matches	coincide
+	different file	archivo distinto
+	No candidates found	No se encontraron candidatos
+	File name differs ({found} vs {wanted})	El nombre del archivo es distinto ({found} frente a {wanted})
+	Extension differs (.{found} vs .{wanted})	La extensión es distinta (.{found} frente a .{wanted})
+	Not the same file: {found} bytes, the original had {wanted}	No es el mismo archivo: {found} bytes, el original tenía {wanted}
+	Not the same file: the contents differ	No es el mismo archivo: el contenido es distinto
+	Can't read the file: {reason}	No se puede leer el archivo: {reason}
+	Candidates	Candidatos
+	No preview	Sin vista previa
+	Locate…	Localizar…
+	Link Anyway	Vincular de todos modos
+	Leave Offline	Dejar sin conexión
+	Leave All Offline	Dejar todos sin conexión
+	Show Missing	Mostrar los que faltan
+	Show Modified	Mostrar los modificados
+	Show Embedded	Mostrar los incrustados
+	Sort by Name	Ordenar por nombre
+	Sort by Kind	Ordenar por tipo
+	Sort by Status	Ordenar por estado
+	Relink…	Volver a vincular…
+	Relink to Folder…	Volver a vincular a una carpeta…
+	Find Missing Links…	Buscar vínculos que faltan…
+	Update Link	Actualizar vínculo
+	Reveal in File Manager	Mostrar en el gestor de archivos
+	Go to Link	Ir al vínculo
+	Link Info	Información del vínculo
+	Page {n}	Página {n}
+	Unreadable	Ilegible
+	Not followed: {reason}	No se siguió: {reason}
+	the path is on another computer	la ruta está en otro equipo
+	the path names a device, not a file	la ruta designa un dispositivo, no un archivo
+	the link is not a file path	el vínculo no es una ruta de archivo
+	the path is not valid	la ruta no es válida
+	Embedded	Incrustado
+	Links Menu	Menú de vínculos
+	No links	No hay vínculos
+	Media missing	Faltan medios
+	Path: {path}	Ruta: {path}
+	No link selected	Ningún vínculo seleccionado
+	Hue {hue} degrees, saturation {saturation} %	Tono {hue} grados, saturación {saturation} %
+	Hue {hue} degrees, brightness {brightness} %	Tono {hue} grados, brillo {brightness} %
+	{n} by {n} Average	Promedio de {n} por {n}
+	Double-click a color stop, or press Enter on it, to edit its color	Haga doble clic en una parada de color, o pulse Enter sobre ella, para editar su color
+	Color requested for stop {number}	Color solicitado para la parada {number}
+	Color stop {i} of {n}	Parada de color {i} de {n}
+	{location}, {hex}, opacity {opacity}	{location}, {hex}, opacidad {opacity}
+	Opacity stop {i} of {n}	Parada de opacidad {i} de {n}
+	{location}, opacity {opacity}	{location}, opacidad {opacity}
+	Midpoint {i}	Punto medio {i}
+	Opacity midpoint {i}	Punto medio de opacidad {i}
+	{n} color stop	{n} parada de color
+	{n} opacity stop	{n} parada de opacidad
+	{n} stop	{n} parada
+	Delete stop	Eliminar parada
+	Selected stop	Parada seleccionada
+	Stop color	Color de la parada
+	Rule	Regla
+	Set base color to the current color	Usar el color actual como color base
+	Harmony colors	Colores armónicos
+	Variations	Variaciones
+	Shades	Tonos oscuros
+	Tints	Tonos claros
+	Muted	Apagados
+	Vivid	Vivos
+	Complementary	Complementario
+	Complementary 2	Complementario 2
+	Split Complementary	Complementario dividido
+	Left Complement	Complemento izquierdo
+	Right Complement	Complemento derecho
+	Analogous	Análogo
+	Analogous 2	Análogo 2
+	Triad	Tríada
+	Triad 2	Tríada 2
+	Triad 3	Tríada 3
+	Tetrad	Tétrada
+	Tetrad 2	Tétrada 2
+	Tetrad 3	Tétrada 3
+	Compound	Compuesto
+	Compound 2	Compuesto 2
+	High Contrast	Alto contraste
+	High Contrast 2	Alto contraste 2
+	High Contrast 3	Alto contraste 3
+	Pentagram	Pentagrama
+	Doc: {width} x {height}	Doc.: {width} x {height}
+	Warm Filter	Filtro cálido
+	Cool Filter	Filtro frío
+	Teal & Orange	Verde azulado y naranja
+	Day for Night	Noche americana
+	Mono High Contrast	Monocromo de alto contraste
+	Picture	Imagen
+	Pattern: {name}	Motivo: {name}
+	Picture: {name}	Imagen: {name}
+	Edit color	Editar color
+	Invalid color	Color no válido
+	Detach style	Desvincular estilo
+	Detach variable	Desvincular variable
+	Color styles	Estilos de color
+	Select layers with {name}	Seleccionar las capas con {name}
+	Remove {name}	Quitar {name}
+	Color Picker…	Selector de color…
+	Color Ramp	Rampa de color
+	Foreground color	Color frontal
+	Background color	Color de fondo
+	Hex color	Color hexadecimal
+	Swap fill and stroke	Intercambiar relleno y trazo
+	Default fill and stroke	Relleno y trazo predeterminados
+	Color model: {model}	Modelo de color: {model}
+	Field shows	El campo muestra
+	New color	Color nuevo
+	Restore current color	Restaurar el color actual
+	Sample color from the screen	Tomar una muestra de color de la pantalla
+	Color Models	Modelos de color
+	Swatch library	Biblioteca de muestras
+	Standard colors	Colores estándar
+	Shades of gray	Tonos de gris
+	Missing Profile	Falta el perfil
+	The document “{name}” has an embedded color profile that does not match the current {mode} working space.	El documento “{name}” tiene un perfil de color incrustado que no coincide con el espacio de trabajo {mode} actual.
+	The document “{name}” does not have an embedded {mode} profile.	El documento “{name}” no tiene un perfil {mode} incrustado.
+	Assign profile:	Asignar perfil:
+	Turn the prompt back on with Ask On Mismatch in Edit › Color Settings.	Vuelva a activar el aviso con Preguntar si no coinciden en Edición › Ajustes de color.
+	“{profile}” is a {space} profile, not an RGB profile.	“{profile}” es un perfil {space}, no un perfil RGB.
+	“{profile}” can't be used as a display profile: {reason}	“{profile}” no se puede usar como perfil de pantalla: {reason}
+	The display profile can't be read: {reason}	No se puede leer el perfil de pantalla: {reason}
+	Color Sampler limit reached: at most {max} points per document	Se alcanzó el límite del muestreador de color: como máximo {max} puntos por documento
+	{app} — Screen Color Picker	{app}: selector de color de pantalla
+	Screen capture was not allowed. Allow screen recording for this app in the system settings.	No se permitió la captura de pantalla. Permita la grabación de pantalla para esta aplicación en los ajustes del sistema.
+	Screen capture is not available here.	La captura de pantalla no está disponible aquí.
+	The screen capture is not valid.	La captura de pantalla no es válida.
+	This display is larger than the graphics card can show.	Esta pantalla es más grande de lo que la tarjeta gráfica puede mostrar.
+	The screen profile must describe RGB pixels.	El perfil de pantalla debe describir píxeles RGB.
+	No screen was captured.	No se capturó ninguna pantalla.
+	Screen capture failed: {reason}	Falló la captura de pantalla: {reason}
+	Color Swatch {n}	Muestra de color {n}
+	Swatches imported with changes	Muestras importadas con cambios
+	Swatches exported with changes	Muestras exportadas con cambios
+	Swatches could not be imported: {reason}	No se pudieron importar las muestras: {reason}
+	Swatches could not be exported: {reason}	No se pudieron exportar las muestras: {reason}
+	The format has no groups; the swatches were written as one list.	El formato no admite grupos; las muestras se escribieron como una sola lista.
+	{n} color-book color was read as black.	{n} color de libro de colores se leyó como negro.
+	{n} color-book color was left out.	{n} color de libro de colores se omitió.
+	{n} color in a model that cannot be read was skipped.	Se omitió {n} color en un modelo que no se puede leer.
+	{n} color was converted to RGB.	{n} color se convirtió a RGB.
+	{n} spot or global color was written as a process color.	{n} color plano o global se escribió como color de cuatricromía.
+	{n} gradient, pattern or None swatch was not written.	No se escribió {n} muestra de degradado, motivo o ninguno.
+	{n} color past the 256 the format holds was left out.	Se omitió {n} color que superaba los 256 que admite el formato.
+	{n} color was kept transparent.	{n} color se mantuvo transparente.
+	{n} name was cut to the length the format holds.	{n} nombre se recortó a la longitud que admite el formato.
+	Color book color	Color de libro de colores
+	Theme Colors	Colores del tema
+	Standard Colors	Colores estándar
+	More Colors…	Más colores…
+	Click the slide to take the colour under the pointer	Haga clic en la diapositiva para tomar el color que hay bajo el puntero
+	{label} theme colours	Colores del tema de {label}
+	{label} standard colours	Colores estándar de {label}
+	Saturation and brightness	Saturación y brillo
+	Choose a Folder	Elegir una carpeta
+	Choose	Elegir
+	Folder path	Ruta de la carpeta
+	Files and folders	Archivos y carpetas
+	File name	Nombre del archivo
+	File type	Tipo de archivo
+	Reading the folder…	Leyendo la carpeta…
+	No items to show.	No hay elementos que mostrar.
+	This folder can't be read: {error}	No se puede leer esta carpeta: {error}
+	{name} wasn't found.	No se encontró {name}.
+	Showing the first {count} items.	Se muestran los primeros {count} elementos.
+	No file dialog can open: {cause}. Install xdg-desktop-portal with a backend (xdg-desktop-portal-gtk, -kde or -gnome) and libdbus, or zenity. Meanwhile, drop a file onto the window or paste a copied image.	No se puede abrir ningún cuadro de diálogo de archivos: {cause}. Instale xdg-desktop-portal con un backend (xdg-desktop-portal-gtk, -kde o -gnome) y libdbus, o zenity. Mientras tanto, suelte un archivo sobre la ventana o pegue una imagen copiada.
+	The file was not found.	No se encontró el archivo.
+	Clicked: {side}	Clic en: {side}
+	Clicked: {side}, with a copy	Clic en: {side}, con una copia
+	Pointing at: {side}	Apuntando a: {side}
+	No button pressed	Ningún botón pulsado
+	Add beside	Añadir al lado
+	Add above	Añadir encima
+	Add right	Añadir a la derecha
+	Add below	Añadir debajo
+	Add left	Añadir a la izquierda
+	Add a connected shape	Añadir una forma conectada
+	Artboard {number}	Mesa de trabajo {number}
+	Selected: {names}	Seleccionado: {names}
+	No artboard selected	Ninguna mesa de trabajo seleccionada
+	Draw, move or resize a board	Dibuje, mueva o cambie el tamaño de una mesa de trabajo
+	Added {name}	Se añadió {name}
+	Options of {name}	Opciones de {name}
+	Fit to the object at {x}, {y}	Ajustar al objeto en {x}, {y}
+	Left the Artboard tool	Se salió de la herramienta Mesa de trabajo
+	Size {width} × {height}	Tamaño {width} × {height}
+	Artboard {index}, {width} by {height} at {x}, {y}	Mesa de trabajo {index}, {width} por {height} en {x}, {y}
+	Top left handle	Manejador superior izquierdo
+	Top handle	Manejador superior
+	Top right handle	Manejador superior derecho
+	Right handle	Manejador derecho
+	Bottom right handle	Manejador inferior derecho
+	Bottom handle	Manejador inferior
+	Bottom left handle	Manejador inferior izquierdo
+	Left handle	Manejador izquierdo
+	Move Artboard	Mover mesa de trabajo
+	Resize Artboard	Cambiar tamaño de la mesa de trabajo
+	Artboard commands	Comandos de mesa de trabajo
+	Tip angle and roundness	Ángulo y redondez de la punta
+	Brush Settings…	Ajustes de pincel…
+	Delete Brush…	Eliminar pincel…
+	No brush preset is selected	No hay ningún ajuste preestablecido de pincel seleccionado
+	Show Search Bar	Mostrar barra de búsqueda
+	Show Recent Brushes	Mostrar pinceles recientes
+	Recent brushes	Pinceles recientes
+	Selected: {name}	Seleccionado: {name}
+	This section has no sample settings.	Esta sección no tiene ajustes de muestra.
+	Response curve open	Curva de respuesta abierta
+	Brush settings sections	Secciones de ajustes de pincel
+	Lock: {name}	Bloquear: {name}
+	{count} connectors · {event}	{count} conectores · {event}
+	No event yet	Aún no hay eventos
+	drawing a connector	dibujando un conector
+	drew a connector	se dibujó un conector
+	drawing cancelled	dibujo cancelado
+	moved the start	se movió el inicio
+	moved the end	se movió el final
+	reshaped the connector	se cambió la forma del conector
+	Connector	Conector
+	Start, attached to {target}	Inicio, unido a {target}
+	Start, free	Inicio, libre
+	End, attached to {target}	Final, unido a {target}
+	End, free	Final, libre
+	Bend {index} of {count}	Curva {index} de {count}
+	Draw connector	Dibujar conector
+	Connector type	Tipo de conector
+	Straight	Recto
+	Elbow	Angular
+	Curved	Curvo
+	Start point	Punto inicial
+	End point	Punto final
+	Stroke style	Estilo de trazo
+	Stroke weight {weight}	Grosor del trazo {weight}
+	Last event: {event}	Último evento: {event}
+	Begin	Inicio
+	Kind changed	Tipo cambiado
+	Activated	Activado
+	Corner {i} of {n}	Esquina {i} de {n}
+	radius {radius}	radio {radius}
+	Crop ratio	Proporción de recorte
+	1 : 1 (Square)	1 : 1 (cuadrado)
+	ppi	ppp
+	px/in	px/pulg.
+	Resolution unit	Unidad de resolución
+	Apply {w} × {h} px at {angle}°	Aplicar {w} × {h} px a {angle}°
+	Apply {w} × {h} px at {angle}° to {target_w} × {target_h} px	Aplicar {w} × {h} px a {angle}° en {target_w} × {target_h} px
+	Straighten {angle}°	Enderezar {angle}°
+	Left the tool	Se salió de la herramienta
+	Target {w} × {h} px	Destino {w} × {h} px
+	Target {w} × {h} px at {ppi} ppi	Destino {w} × {h} px a {ppi} ppp
+	Free crop	Recorte libre
+	Frame hidden	Marco oculto
+	Crop To…	Recortar a…
+	Whole perspective crop	Recorte con perspectiva completo
+	Perspective crop	Recorte con perspectiva
+	Top left corner	Esquina superior izquierda
+	Top right corner	Esquina superior derecha
+	Bottom right corner	Esquina inferior derecha
+	Bottom left corner	Esquina inferior izquierda
+	Perspective Crop To…	Recortar con perspectiva a…
+	Gradient Fill	Relleno de degradado
+	Gradient line	Línea de degradado
+	Click below the ramp to add a stop.	Haga clic debajo de la rampa para añadir una parada.
+	Clicked {count} times	Clics: {count}
+	Protractor point	Punto del transportador
+	Length {length}, angle {angle}°	Longitud {length}, ángulo {angle}°
+	Smoothing options	Opciones de suavizado
+	Pressure controls opacity	La presión controla la opacidad
+	Pressure controls size	La presión controla el tamaño
+	Erase to History	Borrar a historia
+	Draws background color over foreground colors	Pinta el color de fondo sobre los colores frontales
+	Current brush load	Carga actual del pincel
+	Load Solid Colors Only	Cargar solo colores sólidos
+	Useful mixer brush combinations	Combinaciones útiles del pincel mezclador
+	Dry	Seco
+	Dry, Light Load	Seco, carga ligera
+	Dry, Heavy Load	Seco, carga intensa
+	Moist	Humedecido
+	Moist, Light Mix	Humedecido, mezcla ligera
+	Moist, Heavy Mix	Humedecido, mezcla intensa
+	Wet, Light Mix	Húmedo, mezcla ligera
+	Wet, Heavy Mix	Húmedo, mezcla intensa
+	Very Wet	Muy húmedo
+	Very Wet, Light Mix	Muy húmedo, mezcla ligera
+	Very Wet, Heavy Mix	Muy húmedo, mezcla intensa
+	Path list	Lista de trazados
+	Delete current path	Eliminar el trazado actual
+	Save Path…	Guardar trazado…
+	Duplicate Path…	Duplicar trazado…
+	Pattern Fill	Relleno de motivo
+	In handle	Manejador de entrada
+	Out handle	Manejador de salida
+	Anchor {i} of {n}	Punto de ancla {i} de {n}
+	Path Options	Opciones de trazado
+	Rubber Band	Banda elástica
+	Path being drawn	Trazado en curso
+	Open path. Enter or Escape ends it; Direct Selection moves its anchors with the arrow keys.	Trazado abierto. Enter o Esc lo terminan; Selección directa mueve sus puntos de ancla con las teclas de flecha.
+	Picture source	Origen de la imagen
+	Insert…	Insertar…
+	Tile picture as texture	Disponer la imagen en mosaico como textura
+	Offset X	Desplazamiento X
+	Offset Y	Desplazamiento Y
+	Scale X	Escala X
+	Scale Y	Escala Y
+	Top left	Superior izquierda
+	Top right	Superior derecha
+	Bottom left	Inferior izquierda
+	Bottom right	Inferior derecha
+	Mirror type	Tipo de reflejo
+	Offset left	Desplazamiento izquierdo
+	Offset right	Desplazamiento derecho
+	Offset top	Desplazamiento superior
+	Offset bottom	Desplazamiento inferior
+	Rotate with shape	Girar con la forma
+	Shape properties	Propiedades de la forma
+	Stroke width	Anchura del trazo
+	Arrowheads	Puntas de flecha
+	Start	Inicio
+	End	Final
+	Concavity	Concavidad
+	Set as default	Establecer como predeterminado
+	Use these settings for new arrows	Usar estos ajustes para las flechas nuevas
+	Set additional shape and path options	Establecer opciones adicionales de forma y trazado
+	Unconstrained	Sin restricciones
+	Fixed Size W	Tamaño fijo An
+	Fixed Size H	Tamaño fijo Al
+	Proportional W	Proporcional An
+	Proportional H	Proporcional Al
+	Draw shape	Dibujar forma
+	Custom Shape	Forma personalizada
+	Create Rounded Rectangle	Crear rectángulo redondeado
+	Create Star	Crear estrella
+	Star Ratio	Relación de la estrella
+	The shape's position is out of range	La posición de la forma está fuera del intervalo
+	{field} must be between 1 and {max} pixels	{field} debe estar entre 1 y {max} píxeles
+	Text Box	Cuadro de texto
+	Straight Connector	Conector recto
+	Straight Arrow Connector	Conector recto de flecha
+	Elbow Connector	Conector angular
+	Elbow Arrow Connector	Conector angular de flecha
+	Curved Connector	Conector curvo
+	Curved Arrow Connector	Conector curvo de flecha
+	Selected: slice {number}	Seleccionado: sector {number}
+	No slice selected	Ningún sector seleccionado
+	Draw, move or resize a slice	Dibuje, mueva o cambie el tamaño de un sector
+	Command: {command}	Comando: {command}
+	Slice {number}, {origin}, {width} by {height} at {x}, {y}	Sector {number}, {origin}, {width} por {height} en {x}, {y}
+	user slice	sector de usuario
+	auto slice	sector automático
+	layer slice	sector basado en capa
+	New Slice	Sector nuevo
+	Move Slice	Mover sector
+	Resize Slice	Cambiar tamaño del sector
+	Slice commands	Comandos de sector
+	Slice Type	Tipo de sector
+	HTML Text	Texto HTML
+	Message Text	Texto del mensaje
+	Alt Tag	Etiqueta Alt
+	Slice Background Color	Color de fondo del sector
+	The cell's text is the slice's HTML text.	El texto de la celda es el texto HTML del sector.
+	Divide Slice	Dividir sector
+	Divide Horizontally Into	Dividir horizontalmente en
+	Divide Vertically Into	Dividir verticalmente en
+	Divide By	Dividir por
+	slices, evenly spaced	sectores, espaciados uniformemente
+	per slice	por sector
+	Round Cap	Extremo redondeado
+	Round Join	Unión redondeada
+	Dash / gap lengths in document units	Longitudes de guion / espacio en unidades del documento
+	Dash {n}	Guion {n}
+	Gap {n}	Espacio {n}
+	Align dashes	Alinear guiones
+	Exact dash and gap lengths	Longitudes exactas de guion y espacio
+	Align dashes to corners and path ends	Alinear guiones con las esquinas y los extremos del trazado
+	Symmetry	Simetría
+	Rotation handle	Manejador de rotación
+	Center {x}, {y} · {angle}°	Centro {x}, {y} · {angle}°
+	Stored	Guardado
+	Cancelled	Cancelado
+	Show Reference Point	Mostrar punto de referencia
+	Commit warp	Confirmar deformación
+	Cancel warp	Cancelar deformación
+	Reset warp	Restablecer deformación
+	Box	Cuadro
+	Applied	Aplicado
+	Closed without changes	Cerrado sin cambios
+	Discarded	Descartado
+	Whole box	Cuadro completo
+	Top edge	Borde superior
+	Right edge	Borde derecho
+	Bottom edge	Borde inferior
+	Left edge	Borde izquierdo
+	Reference point	Punto de referencia
+	X position	Posición X
+	Use relative positioning for reference point	Usar posición relativa para el punto de referencia
+	Y position	Posición Y
+	Horizontal skew	Sesgado horizontal
+	Vertical skew	Sesgado vertical
+	Optical size	Tamaño óptico
+	Edit text to insert glyphs	Edite el texto para insertar glifos
+	{n} glyph	{n} glifo
+	U+{code}  glyph {gid}  ·  {count}	U+{code}  glifo {gid}  ·  {count}
+	glyph {gid}  ·  {count}	glifo {gid}  ·  {count}
+	{name}, glyph {gid}	{name}, glifo {gid}
+	Alternates for Selection	Alternativas para la selección
+	Numbers	Números
+	Currency	Moneda
+	Math Symbols	Símbolos matemáticos
+	Latin	Latino
+	Cyrillic	Cirílico
+	Letterlike Symbols	Símbolos de tipo letra
+	Superscripts and Subscripts	Superíndices y subíndices
+	Missing Fonts	Fuentes que faltan
+	{n} font used in this document is not installed.	{n} fuente usada en este documento no está instalada.
+	Replace With	Reemplazar por
+	Default font	Fuente predeterminada
+	Replace Fonts	Reemplazar fuentes
+	Don't Replace	No reemplazar
+	Document Fonts	Fuentes del documento
+	Installed	Instaladas
+	font '{family}' is not installed; text may render using a fallback face	la fuente '{family}' no está instalada; el texto puede mostrarse con una fuente alternativa
+	{family} isn't installed on this computer, so its text is shown in {face}. Line breaks and page count can differ from where the document was made.	{family} no está instalada en este equipo, así que su texto se muestra en {face}. Los saltos de línea y el número de páginas pueden diferir de los del equipo donde se creó el documento.
+	If you have the font file, add it with Add Font… at the end of this list.	Si tiene el archivo de la fuente, añádalo con Añadir fuente… al final de esta lista.
+	Handwriting	Manuscrita
+	Font store	Tienda de fuentes
+	{n} style	{n} estilo
+	{n} family	{n} familia
+	The download setting couldn't be saved: {error}	No se pudo guardar el ajuste de descarga: {error}
+	The Craft apps only setting couldn't be applied: {error}	No se pudo aplicar el ajuste Solo en apps Craft: {error}
+	Your system's fonts folder couldn't be updated: {error}	No se pudo actualizar la carpeta de fuentes del sistema: {error}
+	Download from {source}?	¿Descargar de {source}?
+	Craft Font Manager downloads {family} ({size}) from {source}, and checks every file before using it.	Craft Font Manager descarga {family} ({size}) de {source} y comprueba cada archivo antes de usarlo.
+	Craft Font Manager downloads {family} ({size}) from {host}, the server of {source}, a source you added, and checks every file before using it.	Craft Font Manager descarga {family} ({size}) de {host}, el servidor de {source}, un origen que usted añadió, y comprueba cada archivo antes de usarlo.
+	Downloads stay allowed until you turn them off.	Las descargas seguirán permitidas hasta que las desactive.
+	Search fonts by name	Buscar fuentes por nombre
+	Search installed fonts	Buscar fuentes instaladas
+	Filters	Filtros
+	Allow downloads	Permitir descargas
+	From each font's source, only when you install or preview a font.	Desde el origen de cada fuente, solo cuando instale o previsualice una fuente.
+	System fonts	Fuentes del sistema
+	Keep fonts in Craft apps only	Mantener las fuentes solo en las apps Craft
+	Off: Install also copies fonts to your system's fonts folder, for all apps. Fonts already installed keep their own setting.	Desactivado: Instalar también copia las fuentes a la carpeta de fuentes del sistema, para todas las aplicaciones. Las fuentes ya instaladas conservan su propio ajuste.
+	All categories	Todas las categorías
+	Any language	Cualquier idioma
+	Name in English or in the language	Nombre en inglés o en el idioma
+	Find a language	Buscar un idioma
+	Any script	Cualquier escritura
+	All sources	Todos los orígenes
+	All fonts	Todas las fuentes
+	Not installed	No instaladas
+	Clear filters	Borrar filtros
+	Every Craft app uses the fonts in the font store. System fonts are added and removed with your system's own font tools.	Todas las apps Craft usan las fuentes de la tienda de fuentes. Las fuentes del sistema se añaden y se quitan con las herramientas de fuentes del propio sistema.
+	Sentence	Frase
+	Alphabet	Alfabeto
+	Sample text	Texto de muestra
+	Downloads are off	Las descargas están desactivadas
+	Nothing is installed until you allow downloads.	No se instala nada hasta que permita las descargas.
+	Font previews are unavailable	Las vistas previas de fuentes no están disponibles
+	Can't reach the preview server {server}: {error}. Check the address in Settings → Advanced.	No se puede conectar con el servidor de vistas previas {server}: {error}. Compruebe la dirección en Ajustes → Avanzado.
+	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	Las fuentes que no están instaladas muestran una muestra cuando las previsualiza. No se descarga nada hasta que usted lo permita.
+	Families	Familias
+	No fonts match	Ninguna fuente coincide
+	Try another name, or fewer filters.	Pruebe con otro nombre o con menos filtros.
+	Clear search and filters	Borrar búsqueda y filtros
+	The font indexes can't be read: {error}	No se pueden leer los índices de fuentes: {error}
+	{n} font source couldn't be loaded	No se pudo cargar {n} origen de fuentes
+	Try again	Reintentar
+	Looking for installed fonts…	Buscando fuentes instaladas…
+	No installed fonts match	Ninguna fuente instalada coincide
+	Fonts you install from Browse go here, for every Craft app.	Las fuentes que instale desde Explorar aparecen aquí, para todas las apps Craft.
+	Try another name.	Pruebe con otro nombre.
+	Installing	Instalando
+	Removing	Quitando
+	Downloading	Descargando
+	Updating system fonts	Actualizando las fuentes del sistema
+	Couldn't install	No se pudo instalar
+	Couldn't remove	No se pudo quitar
+	Couldn't download	No se pudo descargar
+	Couldn't update system fonts	No se pudieron actualizar las fuentes del sistema
+	Install	Instalar
+	Install {family}	Instalar {family}
+	More install options	Más opciones de instalación
+	Install for all apps	Instalar para todas las aplicaciones
+	Install for Craft apps only	Instalar solo para las apps Craft
+	Preview {family}	Previsualizar {family}
+	Remove {family}	Quitar {family}
+	Not curated	Sin revisar
+	This family comes from a source you added. Craft doesn't review it.	Esta familia procede de un origen que usted añadió. Craft no la revisa.
+	Designed by {designer}	Diseñada por {designer}
+	Installed on this system	Instalada en este sistema
+	Install all	Instalar todo
+	More install all options	Más opciones para instalar todo
+	Only in Craft apps: {reason}	Solo en las apps Craft: {reason}
+	Available to all apps	Disponible para todas las aplicaciones
+	Kept in Craft apps only	Solo en las apps Craft
+	Make available to all apps	Poner a disposición de todas las aplicaciones
+	Keep in Craft apps only	Mantener solo en las apps Craft
+	Couldn't copy to your system's fonts folder: {error}	No se pudo copiar a la carpeta de fuentes del sistema: {error}
+	Not copied to your system's fonts folder: {file} already has the font name {name}	No se copió a la carpeta de fuentes del sistema: {file} ya tiene el nombre de fuente {name}
+	Not copied to your system's fonts folder: {file} is in the way	No se copió a la carpeta de fuentes del sistema: {file} lo impide
+	Remove all	Quitar todo
+	Upstream: {url}	Origen: {url}
+	Show licence text	Mostrar el texto de la licencia
+	Show notice	Mostrar el aviso
+	Licence text	Texto de la licencia
+	Notice	Aviso
+	Install {style}	Instalar {style}
+	Remove {style}	Quitar {style}
+	{size} download	Descarga de {size}
+	Preview downloads this font ({size}) for this session without installing it.	Previsualizar descarga esta fuente ({size}) para esta sesión sin instalarla.
+	This family comes from a source you added ({url}). Craft doesn't review its fonts or their licences.	Esta familia procede de un origen que usted añadió ({url}). Craft no revisa sus fuentes ni sus licencias.
+	System fonts are removed with your system's own font tools.	Las fuentes del sistema se quitan con las herramientas de fuentes del propio sistema.
+	Removed with your system's font tools	Se quita con las herramientas de fuentes del sistema
+	Designer	Diseñador
+	Licence	Licencia
+	Download size	Tamaño de descarga
+	{n} style installed	{n} estilo instalado
+	No styles	Sin estilos
+	Languages · {n}	Idiomas · {n}
+	{list} and {n} more	{list} y {n} más
+	Font sources	Orígenes de fuentes
+	Remove {source}	Quitar {source}
+	Changed since added	Cambiado desde que se añadió
+	The index at this address isn't the one first downloaded from it. Check the source before installing from it.	El índice de esta dirección no es el que se descargó la primera vez. Compruebe el origen antes de instalar desde él.
+	Add a source	Añadir un origen
+	Index address	Dirección del índice
+	A source you add isn't reviewed: add only indexes you trust. Every font is still checked against its index before it is used.	Los orígenes que añada no se revisan: añada solo índices de confianza. Cada fuente se sigue comprobando con su índice antes de usarla.
+	Downloading the sources…	Descargando los orígenes…
+	Update sources	Actualizar orígenes
+	Allow downloads to update	Permita las descargas para actualizar
+	Added. It downloads once downloads are allowed.	Añadido. Se descargará cuando se permitan las descargas.
+	The source couldn't be added: {error}	No se pudo añadir el origen: {error}
+	The source couldn't be removed: {error}	No se pudo quitar el origen: {error}
+	Recently Used Fonts	Fuentes usadas recientemente
+	All Fonts	Todas las fuentes
+	Show favorite fonts	Mostrar fuentes favoritas
+	Show similar fonts	Mostrar fuentes similares
+	Show variable fonts	Mostrar fuentes variables
+	Filter by class	Filtrar por clase
+	Font preview: {family}	Vista previa de la fuente: {family}
+	Favorite {row}	Favorita {row}
+	Show styles	Mostrar estilos
+	Hide styles	Ocultar estilos
+	All Scripts	Todas las escrituras
+	East Asian	Asia oriental
+	Any Kind	Cualquier tipo
+	Font Technology	Tecnología de fuente
+	Sample Text	Texto de muestra
+	Clear Similar Fonts	Borrar fuentes similares
+	Show fonts similar to {row}	Mostrar fuentes similares a {row}
+	Tone	Tono
+	Cyan · Red	Cian · Rojo
+	Magenta · Green	Magenta · Verde
+	Yellow · Blue	Amarillo · Azul
+	Hue spectrum, before	Espectro de tonos, antes
+	Hue spectrum, after	Espectro de tonos, después
+	Range start	Inicio del rango
+	Fully affected start	Inicio del efecto completo
+	Fully affected end	Fin del efecto completo
+	Range end	Fin del rango
+	Colorize Color	Color de coloreado
+	Filter Color	Color del filtro
+	Warming Filter (85)	Filtro de calentamiento (85)
+	Warming Filter (LBA)	Filtro de calentamiento (LBA)
+	Warming Filter (81)	Filtro de calentamiento (81)
+	Cooling Filter (80)	Filtro de enfriamiento (80)
+	Cooling Filter (LBB)	Filtro de enfriamiento (LBB)
+	Cooling Filter (82)	Filtro de enfriamiento (82)
+	Output Channel	Canal de salida
+	{value}, over 100 percent	{value}, más del 100 por ciento
+	Relative / Absolute	Relativo / Absoluto
+	Input black	Negro de entrada
+	Input white	Blanco de entrada
+	Output black	Negro de salida
+	Output white	Blanco de salida
+	Blur pins	Chinchetas de desenfoque
+	Pin {n}, Blur {amount}	Chincheta {n}, desenfoque {amount}
+	Pin {n}, Blur Angle {amount}	Chincheta {n}, ángulo de desenfoque {amount}
+	Visibility {row}	Visibilidad {row}
+	Quick Mask Options…	Opciones de máscara rápida…
+	Shadows up to	Sombras hasta
+	Highlights from	Iluminaciones desde
+	Midtones from	Medios tonos desde
+	Midtones to	Medios tonos hasta
+	Sample tools	Herramientas de muestra
+	{n} sample	{n} muestra
+	{n} samples	{n} muestras
+	Selection Preview	Vista previa de la selección
+	Skin Tones	Tonos de piel
+	Point {i} of {n}	Punto {i} de {n}
+	Input {x}, Output {y}	Entrada {x}, salida {y}
+	Input {x}, Output {y}, corner	Entrada {x}, salida {y}, esquina
+	{n} point	{n} punto
+	{channel}, drawn	{channel}, dibujada
+	Drawn	Dibujada
+	By	Por
+	Fill area	Área de relleno
+	at most {n} sampling stroke: undo some, or reset the sampling area	como máximo {n} trazo de muestreo: deshaga algunos o restablezca el área de muestreo
+	at most {n} lasso edit: undo some, or reset the fill area	como máximo {n} edición con lazo: deshaga algunas o restablezca el área de relleno
+	at most {n} point in all sampling strokes and lasso edits: undo some, or reset	como máximo {n} punto en total entre trazos de muestreo y ediciones con lazo: deshaga algunos o restablezca
+	Categories	Categorías
+	Effect Layers	Capas de efecto
+	Preview {n} ms	Vista previa {n} ms
+	Selection start	Inicio de la selección
+	Selection end	Fin de la selección
+	Cached data	Datos en caché
+	Black low	Negro bajo
+	Black high	Negro alto
+	White low	Blanco bajo
+	White high	Blanco alto
+	Contour presets	Ajustes preestablecidos de contorno
+	Add another {effect}	Añadir otro {effect}
+	Remove this {effect}	Quitar este {effect}
+	{field} has a value this page can't show. It is kept as it is.	{field} tiene un valor que esta página no puede mostrar. Se conserva tal como está.
+	Softer	Más suave
+	Stroke Emboss	Relieve de trazo
+	This Layer	Esta capa
+	Underlying Layer	Capa subyacente
+	Basics	Básicos
+	Bubbles	Burbujas
+	Wood	Madera
+	Sunset	Atardecer
+	Load Settings	Cargar ajustes
+	Raw files	Archivos raw
+	Edited	Editados
+	Clipping	Recorte
+	Color samplers	Muestreadores de color
+	Preview {n} ms, {backend}	Vista previa {n} ms, {backend}
+	Float	Flotante
+	Dock	Acoplar
+	Shadow Split	División de sombras
+	Midtone Split	División de medios tonos
+	Highlight Split	División de iluminaciones
+	Oranges	Naranjas
+	Aquas	Aguamarinas
+	Purples	Púrpuras
+	Shadows Tint	Matiz de sombras
+	{primary} Primary Hue	Tono del primario {primary}
+	{primary} Primary Saturation	Saturación del primario {primary}
+	{channel} channel, {source}	Canal {channel}, {source}
+	Source:	Origen:
+	Uncached Refresh	Actualizar sin caché
+	Click to refresh histogram with uncached data	Haga clic para actualizar el histograma con datos sin caché
+	Level:	Nivel:
+	Count:	Recuento:
+	Percentile:	Percentil:
+	Tone zones	Zonas tonales
+	Vectorscope	Vectorscopio
+	Peak saturation {saturation} %, mean hue {hue} degrees	Saturación máxima {saturation} %, tono medio {hue} grados
+	Selection outline	Contorno de la selección
+	Move Selection	Mover selección
+	Add to selection	Añadir a la selección
+	Subtract from selection	Restar de la selección
+	Intersect with selection	Intersecar con la selección
+	{phase}. Last event: {event}.	{phase}. Último evento: {event}.
+	Idle	Inactivo
+	Dragging a marquee	Arrastrando un marco
+	Drawing an outline	Dibujando un contorno
+	Dragging the selection	Arrastrando la selección
+	none yet	ninguno todavía
+	Deselected	Deseleccionado
+	Dragged the selection	Selección arrastrada
+	Selection preview	Vista previa de la selección
+	{width} × {height} at {x}, {y}	{width} × {height} en {x}, {y}
+	New Layer with Layer Mask	Nueva capa con máscara de capa
+	New Document with Layer Mask	Nuevo documento con máscara de capa
+	at most {n} edit: undo some, or reset	como máximo {n} edición: deshaga algunas o restablezca
+	at most {n} point in all edits: undo some, or reset	como máximo {n} punto en total entre las ediciones: deshaga algunos o restablezca
+	at most {n} Refine Edge Brush stroke: undo some, or reset	como máximo {n} trazo del Pincel para perfeccionar bordes: deshaga algunos o restablezca
+	at most {n} point in all Refine Edge Brush strokes: undo some, or reset	como máximo {n} punto en total entre los trazos del Pincel para perfeccionar bordes: deshaga algunos o restablezca
+	Vanishing Point options	Opciones de Punto de fuga
+	Plane {n}, {corner}	Plano {n}, {corner}
+	top-left corner	esquina superior izquierda
+	top-right corner	esquina superior derecha
+	bottom-right corner	esquina inferior derecha
+	bottom-left corner	esquina inferior izquierda
+	This plane's perspective is questionable	La perspectiva de este plano es dudosa
+	This plane's perspective is invalid	La perspectiva de este plano no es válida
+	Plane corners	Esquinas del plano
+	Edit Planes	Editar planos
+	Move Paste	Mover lo pegado
+	Paste Width	Anchura del pegado
+	Set Clone Source	Definir origen de clonación
+	New Plane	Plano nuevo
+	Corner {n}	Esquina {n}
+	Bend	Curvatura
+	Change warp orientation	Cambiar la orientación de la deformación
+	Horizontal distortion	Distorsión horizontal
+	Vertical distortion	Distorsión vertical
+	Row {row}, column {column}	Fila {row}, columna {column}
+	Row {row}, column {column}, up handle	Fila {row}, columna {column}, manejador superior
+	Row {row}, column {column}, left handle	Fila {row}, columna {column}, manejador izquierdo
+	Row {row}, column {column}, right handle	Fila {row}, columna {column}, manejador derecho
+	Row {row}, column {column}, down handle	Fila {row}, columna {column}, manejador inferior
+	Perspective Warp options	Opciones de deformación de perspectiva
+	{n} plane	{n} plano
+	Commit Perspective Warp	Confirmar deformación de perspectiva
+	Cancel Perspective Warp	Cancelar deformación de perspectiva
+	Plane {plane}, corner {corner}	Plano {plane}, esquina {corner}
+	linked	vinculado
+	Puppet Warp options	Opciones de deformación de posición libre
+	Expansion	Expansión
+	Pin Depth	Profundidad de la chincheta
+	Commit Puppet Warp	Confirmar deformación de posición libre
+	Cancel Puppet Warp	Cancelar deformación de posición libre
+	Pin {n} of {count}	Chincheta {n} de {count}
+	turn {degrees}°	giro de {degrees}°
+	Constraint lines	Líneas de restricción
+	Orientation of constraint {n}	Orientación de la restricción {n}
+	Delete constraint {n}	Eliminar la restricción {n}
+	Constraint {n}, {orientation}	Restricción {n}, {orientation}
+	Add Constraint…	Añadir restricción…
+	Apply {row}	Aplicar {row}
+	Visibility of {row}	Visibilidad de {row}
+	Position of {row}	Posición de {row}
+	Appearance of {row}	Apariencia de {row}
+	{n} layer recorded by this comp was deleted. Update the comp, or clear the warning.	Se eliminó {n} capa registrada por esta composición. Actualice la composición o borre la advertencia.
+	Filter type	Tipo de filtro
+	Attribute	Atributo
+	Objects	Objetos
+	Search layers	Buscar capas
+	Filter effect	Filtrar por efecto
+	Filter blend mode	Filtrar por modo de fusión
+	Filter attribute	Filtrar por atributo
+	Empty	Vacía
+	Linked	Vinculada
+	Layer Effects	Efectos de capa
+	Not Visible	No visible
+	Not Locked	No bloqueada
+	Not Empty	No vacía
+	Not Linked	No vinculada
+	Not Clipped	No recortada
+	No Layer Mask	Sin máscara de capa
+	No Vector Mask	Sin máscara vectorial
+	No Layer Effects	Sin efectos de capa
+	No Adv. Blending	Sin fusión avanzada
+	Filter color	Filtrar por color
+	Filter for smart objects linked locally	Filtrar por objetos inteligentes vinculados localmente
+	Filter for linked smart objects that are missing	Filtrar por objetos inteligentes vinculados que faltan
+	Filter for embedded smart objects	Filtrar por objetos inteligentes incrustados
+	By Object	Por objeto
+	By Layer	Por capa
+	Search All	Buscar en todo
+	Linked Files	Archivos vinculados
+	Sample thumbnail	Miniatura de muestra
+	Add “copy” to Copied Layers and Groups	Añadir “copia” a las capas y grupos duplicados
+	Lock {row}	Bloquear {row}
+	Unlock {row}	Desbloquear {row}
+	Unlock Layer	Desbloquear capa
+	Link {mask} of {layer}	Vincular {mask} de {layer}
+	Unlink {mask} of {layer}	Desvincular {mask} de {layer}
+	Expand effects {layer}	Expandir efectos de {layer}
+	Collapse effects {layer}	Contraer efectos de {layer}
+	effect of {layer}	efecto de {layer}
+	Smart Filter of {layer}	Filtro inteligente de {layer}
+	Blending Options ({row})	Opciones de fusión ({row})
+	pixel layer	capa de píxeles
+	group	grupo
+	adjustment layer	capa de ajuste
+	fill layer	capa de relleno
+	type layer	capa de texto
+	shape layer	capa de forma
+	smart object	objeto inteligente
+	artboard	mesa de trabajo
+	path	trazado
+	image	imagen
+	object	objeto
+	frame	marco
+	layer	capa
+	guide	guía
+	spine	eje
+	clipped	recortada
+	locked	bloqueada
+	disabled mask	máscara desactivada
+	effects	efectos
+	hidden	oculta
+	pixels targeted	píxeles como destino
+	layer mask targeted	máscara de capa como destino
+	vector mask targeted	máscara vectorial como destino
+	filter mask targeted	máscara de filtro como destino
+	frame targeted	marco como destino
+	frame content targeted	contenido del marco como destino
+	Add a mask	Añadir una máscara
+	Label Color	Color de etiqueta
+	Included in Lock image pixels	Incluido en Bloquear píxeles de la imagen
+	Included in Lock all	Incluido en Bloquear todo
+	No layer is selected	No hay ninguna capa seleccionada
+	The Background layer has no blend mode, opacity or fill	La capa Fondo no tiene modo de fusión, opacidad ni relleno
+	Main menu	Menú principal
+	{app} Help	Ayuda de {app}
+	File view	Vista de archivo
+	File navigation	Navegación de archivos
+	Previous row	Fila anterior
+	Next row	Fila siguiente
+	{title} settings	Ajustes de {title}
+	Scroll ribbon left	Desplazar la cinta a la izquierda
+	Scroll ribbon right	Desplazar la cinta a la derecha
+	Ribbon menu	Menú de la cinta
+	{app} found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from {app}'s. Import it?	{app} encontró en este equipo su conjunto de métodos abreviados de teclado {set} de otro editor de imágenes: {n} de sus métodos abreviados difieren de los de {app}. ¿Desea importarlo?
+	Reset All…	Restablecer todo…
+	Restore every default shortcut in this set?	¿Restaurar todos los métodos abreviados predeterminados de este conjunto?
+	Search:	Buscar:
+	Search by key	Buscar por tecla
+	All Commands	Todos los comandos
+	{menu} Menu	Menú {menu}
+	{panel} Panel	Panel {panel}
+	Fixed Keys	Teclas fijas
+	With Shortcut	Con método abreviado
+	Changed	Modificados
+	Conflicts	Conflictos
+	(cycles)	(alterna)
+	{label} (cycles)	{label} (alterna)
+	Shares a shortcut with another command	Comparte un método abreviado con otro comando
+	{label} (Changed)	{label} (modificado)
+	Hold Shortcuts	Métodos abreviados al mantener pulsado
+	Hold delay (seconds):	Retardo de pulsación (segundos):
+	Hold down a key that types a character to use its command while the key is down; releasing the key goes back.	Mantenga pulsada una tecla que escriba un carácter para usar su comando mientras la tecla esté pulsada; al soltarla, se vuelve a lo anterior.
+	Hold	Mantener
+	Add a hold shortcut to {label}	Añadir un método abreviado al mantener pulsado a {label}
+	{chord}: only a key that types a character, alone or with Shift, can be held	{chord}: solo se puede mantener pulsada una tecla que escriba un carácter, sola o con Mayús
+	Commands	Comandos
+	Detail pane size	Tamaño del panel de detalles
+	Select a command to see and change its shortcuts	Seleccione un comando para ver y cambiar sus métodos abreviados
+	{chord} (Default)	{chord} (predeterminado)
+	Current shortcuts:	Métodos abreviados actuales:
+	New shortcut:	Nuevo método abreviado:
+	New shortcut: {chord}	Nuevo método abreviado: {chord}
+	press keys	pulse las teclas
+	{chord} (press again for a double press)	{chord} (pulse de nuevo para una doble pulsación)
+	Context:	Contexto:
+	Default: {chord}	Predeterminado: {chord}
+	Currently assigned to:	Asignado actualmente a:
+	Not assigned	Sin asignar
+	{label} ({scope}, both work)	{label} ({scope}, funcionan ambos)
+	Add a shortcut to {label}	Añadir un método abreviado a {label}
+	Replace {chord} for {label}	Reemplazar {chord} de {label}
+	Remove {chord} from {label}	Quitar {chord} de {label}
+	Restore the default for {label}	Restaurar el valor predeterminado de {label}
+	{label}: press keys	{label}: pulse las teclas
+	Now used by {label}	Ahora lo usa {label}
+	Categories:	Categorías:
+	Now used by {command}	Ahora lo usa {command}
+	Not used by any command	Ningún comando lo usa
+	{label}: {chord} (Now used by {holder})	{label}: {chord} (ahora lo usa {holder})
+	the shortcut has no key	el método abreviado no tiene tecla
+	unknown modifier {key}	modificador desconocido {key}
+	modifier {key} given twice	modificador {key} indicado dos veces
+	key sequences are not supported	no se admiten secuencias de teclas
+	the scope name is not valid	el nombre del alcance no es válido
+	Keyboard: US	Teclado: EE. UU.
+	Keyboard: US (macOS)	Teclado: EE. UU. (macOS)
+	Option	Opción
+	Caps Lock	Bloq Mayús
+	Panel or context	Panel o contexto
+	Modifier on	Modificador activado
+	Click a key to see its shortcuts	Haga clic en una tecla para ver sus métodos abreviados
+	Key: {key}	Tecla: {key}
+	Assign to Selected	Asignar al seleccionado
+	Assign {chord} to {label}	Asignar {chord} a {label}
+	Select a command first	Seleccione primero un comando
+	Nothing uses this key	Ningún comando usa esta tecla
+	{chord} is used by {label}	{label} usa {chord}
+	{chord} was removed from {label}	Se quitó {chord} de {label}
+	Also used by {label}	También lo usa {label}
+	{chord} is reserved by the system	{chord} está reservado por el sistema
+	A command can have at most {n} shortcuts	Un comando puede tener como máximo {n} métodos abreviados
+	{chord} for {command} cannot be saved in its current scope	{chord} de {command} no se puede guardar en su alcance actual
+	The scope {scope} is unknown	El alcance {scope} es desconocido
+	Too many shortcuts are assigned	Hay demasiados métodos abreviados asignados
+	This command is unknown	Este comando es desconocido
+	Take It	Tomarlo
+	Keep Both	Conservar ambos
+	Go to Conflict	Ir al conflicto
+	Accept	Aceptar
+	Give this command the shortcut you pressed	Dar a este comando el método abreviado que pulsó
+	{chord} is used by {label}. Accept takes it from there.	{label} usa {chord}. Aceptar se lo quitará.
+	{chord} is used by {label}. Accept keeps both.	{label} usa {chord}. Aceptar conserva ambos.
+	Replace {old} for {command} with {chord}, which is used by {label}	Reemplazar {old} de {command} por {chord}, que usa {label}
+	The shortcuts changed. Try the replacement again.	Los métodos abreviados cambiaron. Vuelva a intentar el reemplazo.
+	{key}: no command has this name	{key}: ningún comando tiene este nombre
+	{key}: “{text}” is not a shortcut ({error})	{key}: «{text}» no es un método abreviado ({error})
+	{key}: {text} is reserved by the system	{key}: {text} está reservado por el sistema
+	{key}: the scope in “{text}” is unknown	{key}: el alcance de «{text}» es desconocido
+	{key}: listed more than once	{key}: aparece más de una vez
+	{key}: part of the entry was dropped	{key}: se descartó parte de la entrada
+	(modified)	(modificado)
+	Revert Set	Revertir conjunto
+	Based on:	Basado en:
+	Current shortcuts	Métodos abreviados actuales
+	Save changes to “{set}”?	¿Guardar los cambios en «{set}»?
+	Delete the set “{set}”?	¿Eliminar el conjunto «{set}»?
+	Keyboard Shortcuts (JSON)	Métodos abreviados de teclado (JSON)
+	The name is empty, too long or has control characters	El nombre está vacío, es demasiado largo o tiene caracteres de control
+	A set with this name exists	Ya existe un conjunto con este nombre
+	The set was not found	No se encontró el conjunto
+	Built-in sets cannot be changed	Los conjuntos integrados no se pueden cambiar
+	There are too many sets	Hay demasiados conjuntos
+	This is not a shortcut set file	Este no es un archivo de conjunto de métodos abreviados
+	This is not a craft-keymap file	Este no es un archivo craft-keymap
+	This file is from a newer version (format {n})	Este archivo es de una versión más reciente (formato {n})
+	The file is too large	El archivo es demasiado grande
+	Import “{set}”	Importar «{set}»
+	Set name:	Nombre del conjunto:
+	Cancel Import	Cancelar importación
+	line {n}	línea {n}
+	Will change	Cambiará
+	Not matched	Sin correspondencia
+	Approximated	Aproximado
+	Suggestions ({n})	Sugerencias ({n})
+	numeric keypad key read as main key	tecla del teclado numérico leída como tecla principal
+	Matched without change	Con correspondencia y sin cambios
+	Command for {item}	Comando para {item}
+	Choose a command…	Elija un comando…
+	no command has this name	ningún comando tiene este nombre
+	more than one command fits	encaja más de un comando
+	in a context that is not imported	en un contexto que no se importa
+	only a command of the other kind fits (tool or menu command)	solo encaja un comando del otro tipo (herramienta o comando de menú)
+	empty shortcut	método abreviado vacío
+	the shortcut is too long	el método abreviado es demasiado largo
+	unknown key {key}	tecla desconocida {key}
+	unsupported modifier {key}	modificador no admitido {key}
+	{label} keeps its shortcuts (matched by a panel menu name)	{label} conserva sus métodos abreviados (emparejado por el nombre de un menú de panel)
+	Import as New Set	Importar como conjunto nuevo
+	Imported as “{set}”	Importado como «{set}»
+	Skipped	Omitidos
+	Taken from other commands	Quitados a otros comandos
+	Not changed	Sin cambios
+	taken by {label}	tomado por {label}
+	taken by a later entry	tomado por una entrada posterior
+	reserved by the system	reservado por el sistema
+	the scope is unknown	el alcance es desconocido
+	the set's shortcuts could not be added	no se pudieron añadir los métodos abreviados del conjunto
+	the shortcuts could not be removed	no se pudieron quitar los métodos abreviados
+	Copy Report	Copiar informe
+	Include	Incluir
+	Search entries	Buscar entradas
+	No equivalent	Sin equivalente
+	Not read	No leído
+	Keys	Teclas
+	Record a key	Grabar una tecla
+	Press a key without modifiers	Pulse una tecla sin modificadores
+	key code {n} is not known	el código de tecla {n} es desconocido
+	modifier code {n} is not known	el código de modificador {n} es desconocido
+	No modifier	Sin modificador
+	The file is larger than a keyboard shortcut set can be.	El archivo es más grande de lo que puede ser un conjunto de métodos abreviados de teclado.
+	The file is not a Photoshop keyboard shortcut set: {message}	El archivo no es un conjunto de métodos abreviados de teclado de Photoshop: {message}
+	This saved text is not a shortcut and is not used.	Este texto guardado no es un método abreviado y no se usa.
+	{n} shortcut is assigned more than once	{n} método abreviado está asignado más de una vez
+	{n} shortcut also works in another scope	{n} método abreviado también funciona en otro alcance
+	{n} saved shortcut could not be used	{n} método abreviado guardado no se pudo usar
+	{n} entry was ignored: too many commands	{n} entrada se omitió: demasiados comandos
+	{n} command will change	{n} comando cambiará
+	{n} item not matched	{n} elemento sin correspondencia
+	{n} item without a shortcut	{n} elemento sin método abreviado
+	{n} item could not be read	{n} elemento no se pudo leer
+	{n} key read approximately	{n} tecla leída de forma aproximada
+	{n} entry cut at a limit	{n} entrada recortada por un límite
+	{n} command changed	{n} comando cambiado
+	Sync with System	Sincronizar con el sistema
+	Next Mode	Modo siguiente
+	Column {n} width	Ancho de la columna {n}
+	Column {letter}	Columna {letter}
+	Add header	Añadir encabezado
+	Add footer	Añadir pie de página
+	Footer	Pie de página
+	First Page Header	Encabezado de primera página
+	Even Page Header	Encabezado de página par
+	Odd Page Header	Encabezado de página impar
+	Delete Artboard	Eliminar mesa de trabajo
+	Artboard Options	Opciones de mesa de trabajo
+	Rearrange All Artboards	Reorganizar todas las mesas de trabajo
+	Left Margin	Margen izquierdo
+	Right Margin	Margen derecho
+	Top Margin	Margen superior
+	Bottom Margin	Margen inferior
+	Header Margin	Margen del encabezado
+	Footer Margin	Margen del pie de página
+	Table Row Border	Borde de fila de tabla
+	{name} margins	Márgenes de {name}
+	Preview unavailable	Vista previa no disponible
+	Select pages	Seleccionar páginas
+	"{page}" is not a page number or label	«{page}» no es un número ni una etiqueta de página
+	page {n} is out of range (1–{count})	la página {n} está fuera del intervalo (1–{count})
+	Too many pages	Demasiadas páginas
+	Page range	Intervalo de páginas
+	Current page ({page})	Página actual ({page})
+	Pages from	Páginas desde
+	to	hasta
+	of {count}	de {count}
+	Even and Odd Pages	Páginas pares e impares
+	All pages in range	Todas las páginas del intervalo
+	Previous Screen	Pantalla anterior
+	Next Screen	Pantalla siguiente
+	Page Setup	Configurar página
+	Document Setup	Configurar documento
+	Mirror margins	Márgenes simétricos
+	Facing Pages	Páginas enfrentadas
+	Number of Pages	Número de páginas
+	Paper size	Tamaño del papel
+	Custom size	Tamaño personalizado
+	More Paper Sizes…	Más tamaños de papel…
+	Vertical alignment	Alineación vertical
+	Justified	Justificada
+	Headers and footers	Encabezados y pies de página
+	Different Odd & Even Pages	Páginas pares e impares diferentes
+	Different First Page	Primera página diferente
+	Section direction	Dirección de la sección
+	Left-to-right	De izquierda a derecha
+	Right-to-left	De derecha a izquierda
+	Document Grid	Cuadrícula del documento
+	No grid	Sin cuadrícula
+	Lines only	Solo líneas
+	Lines and characters	Líneas y caracteres
+	Text snaps to characters	El texto se ajusta a los caracteres
+	Characters per line	Caracteres por línea
+	Lines per page	Líneas por página
+	The margins don't fit on a page this size; make the margins smaller first.	Los márgenes no caben en una página de este tamaño; reduzca primero los márgenes.
+	{name}  {size} all	{name}  {size} todos
+	Custom Margins…	Márgenes personalizados…
+	Executive	Ejecutivo
+	Envelope #10	Sobre n.º 10
+	Letter - Half	Carta - Media
+	Legal - Half	Legal - Media
+	US Business Card	Tarjeta de visita (EE. UU.)
+	Narrow	Estrechos
+	Moderate	Moderados
+	Wide	Anchos
+	Mirrored	Reflejados
+	Office 2003 Default	Predeterminados de Office 2003
+	Top Border	Borde superior
+	Bottom Border	Borde inferior
+	Left Border	Borde izquierdo
+	Right Border	Borde derecho
+	Inside Horizontal Border	Borde horizontal interior
+	Between	Entre
+	Inside Vertical Border	Borde vertical interior
+	All Borders	Todos los bordes
+	No Border	Sin borde
+	Outside Borders	Bordes exteriores
+	Inside Borders	Bordes interiores
+	Row Height	Alto de fila
+	At Least	Mínimo
+	Exactly	Exacto
+	Column Width	Ancho de columna
+	Distribute Rows Evenly	Distribuir filas uniformemente
+	Equal fixed heights for the selected rows; cell text may become overset.	Mismo alto fijo para las filas seleccionadas; el texto de las celdas puede desbordarse.
+	Cell Text	Texto de celda
+	Unmerge	Separar celdas
+	Insert Row	Insertar fila
+	Insert Column	Insertar columna
+	Delete Row	Eliminar fila
+	Delete Column	Eliminar columna
+	Right to Left	De derecha a izquierda
+	Alternating Row Fills	Rellenos de fila alternos
+	Repeat Header Rows	Repetir filas de encabezado
+	Header Rows	Filas de encabezado
+	Footer Rows	Filas de pie
+	{columns}x{rows} Table	Tabla de {columns}x{rows}
+	Thumbnail size	Tamaño de miniatura
+	Page {label}	Página {label}
+	Has animations	Tiene animaciones
+	New Slide	Nueva diapositiva
+	{n} page	{n} página
+	Pasteboard	Mesa de montaje
+	Scroll bars	Barras de desplazamiento
+	Change view	Cambiar vista
+	Page text	Texto de la página
+	Page {page} of {count}	Página {page} de {count}
+	Print Settings	Ajustes de impresión
+	Image box	Cuadro de imagen
+	Sections	Secciones
+	Print Preset	Ajuste preestablecido de impresión
+	[Custom]	[Personalizado]
+	Preset name	Nombre del ajuste preestablecido
+	Save Preset	Guardar ajuste preestablecido
+	{n} of {count}	{n} de {count}
+	Print settings	Ajustes de impresión
+	Select a printer	Seleccione una impresora
+	Printer default	Predeterminado de la impresora
+	Two-sided	Doble cara
+	One-sided	Una cara
+	Long edge	Borde largo
+	Short edge	Borde corto
+	Print in grayscale	Imprimir en escala de grises
+	Setup…	Configurar…
+	Properties…	Propiedades…
+	(default)	(predeterminado)
+	Finding printers…	Buscando impresoras…
+	Search printers	Buscar impresoras
+	No printers match.	Ninguna impresora coincide.
+	Annotation tools	Herramientas de anotación
+	Line width	Grosor de línea
+	Note	Nota
+	Text box	Cuadro de texto
+	Callout	Llamada
+	Attachment	Archivo adjunto
+	Freehand-Highlight	Resaltado a mano alzada
+	Squiggly	Subrayado ondulado
+	Insert text	Insertar texto
+	Replace text	Reemplazar texto
+	Drawing	Dibujo
+	Cloud	Nube
+	Light blue	Azul claro
+	Grey	Gris
+	Select Annotations	Seleccionar anotaciones
+	Move Annotations	Mover anotaciones
+	Resize Annotation	Cambiar el tamaño de la anotación
+	Reshape Annotation	Cambiar la forma de la anotación
+	Add Annotation	Añadir anotación
+	Delete Annotations	Eliminar anotaciones
+	Erase Ink	Borrar tinta
+	Open Annotation	Abrir anotación
+	New Annotation	Nueva anotación
+	X (points)	X (puntos)
+	Y (points)	Y (puntos)
+	Width (points)	Ancho (puntos)
+	Height (points)	Alto (puntos)
+	Cursor chat	Chat del cursor
+	Say something	Diga algo
+	Comments {n}	Comentarios {n}
+	{n} reply	{n} respuesta
+	Search comments	Buscar comentarios
+	Sort by: {sort}	Ordenar por: {sort}
+	Add a reply	Añadir una respuesta
+	Post	Publicar
+	Set status	Establecer estado
+	Resolve	Resolver
+	Reopen	Volver a abrir
+	Resolved	Resuelto
+	Copy text	Copiar texto
+	Mark with checkmark	Marcar con una marca de verificación
+	Remove checkmark	Quitar la marca de verificación
+	Marked	Marcado
+	Unknown author	Autor desconocido
+	Slide {label}	Diapositiva {label}
+	No color	Sin color
+	No comments match.	Ningún comentario coincide.
+	Filter comments	Filtrar comentarios
+	Checkmark	Marca de verificación
+	Checked	Marcado
+	Unchecked	Sin marcar
+	Show all	Mostrar todo
+	Collapse all pages	Contraer todas las páginas
+	Expand all pages	Expandir todas las páginas
+	Accepted	Aceptado
+	Rejected	Rechazado
+	Completed	Completado
+	No comments yet.	Todavía no hay comentarios.
+	Pick an annotation tool, or type above.	Elija una herramienta de anotación o escriba arriba.
+	Code or invite link	Código o enlace de invitación
+	Join code or invite link	Código para unirse o enlace de invitación
+	Joining…	Uniéndose…
+	Try Again	Reintentar
+	Follow {name}	Seguir a {name}
+	Stop following	Dejar de seguir
+	Spotlight me	Destacarme
+	Stop spotlight	Dejar de destacar
+	{name} (you)	{name} (usted)
+	Can view	Puede ver
+	Following {name} · {key} to stop	Siguiendo a {name} · {key} para dejar de seguir
+	Remove {name} from session	Quitar a {name} de la sesión
+	People in this file	Personas en este archivo
+	Nobody else is here yet	Todavía no hay nadie más aquí
+	Not in a live session	No está en una sesión en vivo
+	Compared with {name}	Comparado con {name}
+	Not a copy of this presentation: slides are matched by position.	No es una copia de esta presentación: las diapositivas se emparejan por posición.
+	Accept All ({n})	Aceptar todo ({n})
+	Reject All ({n})	Rechazar todo ({n})
+	Inserted	Insertado
+	Reject	Rechazar
+	No differences left.	No quedan diferencias.
+	End Review	Terminar revisión
+	Create {what}	Crear {what}
+	Change {what}	Cambiar {what}
+	signature	firma
+	initials	iniciales
+	Scan	Escanear
+	Type text	Escribir texto
+	Choose a PNG or JPEG image (up to 4 MiB). Transparency is preserved.	Elija una imagen PNG o JPEG (hasta 4 MiB). Se conserva la transparencia.
+	Choose an image	Elija una imagen
+	That image could not be read.	No se pudo leer esa imagen.
+	That image is too large: up to 4 MiB and 8192 × 8192 pixels.	Esa imagen es demasiado grande: el máximo es 4 MiB y 8192 × 8192 píxeles.
+	Drop an image here	Suelte una imagen aquí
+	Drop a photo of a signature here	Suelte aquí una foto de una firma
+	Delete thread	Eliminar conversación
+	Copy link	Copiar enlace
+	Mark as unread	Marcar como no leído
+	Add reaction	Añadir reacción
+	Comment by {author}	Comentario de {author}
+	Comment by {author}: {words}	Comentario de {author}: {words}
+	{n} comments	{n} comentarios
+	Version history	Historial de versiones
+	Current version	Versión actual
+	Save version	Guardar versión
+	{n} autosave version	{n} versión de autoguardado
+	No saved versions yet. Save a version to mark a point in your work you can come back to.	Todavía no hay versiones guardadas. Guarde una versión para marcar un punto de su trabajo al que pueda volver.
+	Restore this version	Restaurar esta versión
+	Edit description	Editar descripción
+	Delete “{title}”? This can't be undone.	¿Eliminar “{title}”? No se puede deshacer.
+	Branches	Ramas
+	Branch name	Nombre de la rama
+	No branches. A branch is a copy of the file to try changes in, then review and merge.	No hay ramas. Una rama es una copia del archivo en la que probar cambios para luego revisarlos y combinarlos.
+	Archived	Archivado
+	More ({branch})	Más ({branch})
+	Create branch	Crear rama
+	Review and merge	Revisar y combinar
+	Archive	Archivar
+	You're viewing {title}	Está viendo {title}
+	Back to current version	Volver a la versión actual
+	Voting session	Sesión de votación
+	Votes per person	Votos por persona
+	Vote on	Votar sobre
+	All objects	Todos los objetos
+	Sticky notes	Notas adhesivas
+	Start vote	Iniciar votación
+	{n} votes left	Quedan {n} votos
+	Click objects to vote; click your badge to take a vote back	Haga clic en los objetos para votar; haga clic en su insignia para retirar un voto
+	End vote	Terminar votación
+	Results	Resultados
+	Match	Coincidir con
+	of the following rules:	de las reglas siguientes:
+	all	todas
+	any	cualquiera
+	none	ninguna
+	Operator	Operador
+	and	y
+	And	Y
+	Or	O
+	+ Rule	+ Regla
+	+ Group	+ Grupo
+	Add a rule (⌥-click: a group)	Añadir una regla (⌥-clic: un grupo)
+	Remove this rule	Quitar esta regla
+	Remove this group	Quitar este grupo
+	Unit	Unidad
+	Is set	Está definido
+	Error checking options	Opciones de comprobación de errores
+	PivotTable Fields	Campos de tabla dinámica
+	Choose fields to add to report:	Elija los campos que se añadirán al informe:
+	Use a field's menu to move it between areas:	Use el menú de un campo para moverlo entre áreas:
+	Drag fields here	Arrastre los campos aquí
+	Values	Valores
+	Move to {area}	Mover a {area}
+	Remove Field	Quitar campo
+	Calculated Field…	Campo calculado…
+	Report Layout	Diseño del informe
+	Show in Compact Form	Mostrar en forma compacta
+	Show in Outline Form	Mostrar en forma de esquema
+	Show in Tabular Form	Mostrar en forma tabular
+	Σ Values	Σ Valores
+	Summarize by Sum	Resumir por suma
+	Summarize by Count	Resumir por recuento
+	Summarize by Average	Resumir por promedio
+	Summarize by Max	Resumir por máximo
+	Summarize by Min	Resumir por mínimo
+	Show as No Calculation	Mostrar sin cálculo
+	Show as % of Grand Total	Mostrar como % del total general
+	Show as Running Total	Mostrar como total acumulado
+	Show as Rank	Mostrar como clasificación
+	Sort A to Z	Ordenar de A a Z
+	Sort Z to A	Ordenar de Z a A
+	Group by Years	Agrupar por años
+	Group by Quarters	Agrupar por trimestres
+	Group by Months	Agrupar por meses
+	{column} (Showing All)	{column} (se muestra todo)
+	{column}: Filter applied	{column}: filtro aplicado
+	Select Cells	Seleccionar celdas
+	Resize Column	Cambiar el tamaño de la columna
+	Resize Row	Cambiar el tamaño de la fila
+	Move Cells	Mover celdas
+	Column {name}	Columna {name}
+	Row {n}	Fila {n}
+	Level {n}	Nivel {n}
+	Hide Detail, rows {first}–{last}	Ocultar detalle, filas {first}–{last}
+	Show Detail, rows {first}–{last}	Mostrar detalle, filas {first}–{last}
+	Hide Detail, columns {first}–{last}	Ocultar detalle, columnas {first}–{last}
+	Show Detail, columns {first}–{last}	Mostrar detalle, columnas {first}–{last}
+	Clear Filter	Borrar filtro
+	Average: {v}	Promedio: {v}
+	Count: {v}	Recuento: {v}
+	Numerical Count: {v}	Recuento numérico: {v}
+	Minimum: {v}	Mínimo: {v}
+	Maximum: {v}	Máximo: {v}
+	Sum: {v}	Suma: {v}
+	Numerical Count	Recuento numérico
+	Sum	Suma
+	Click to copy	Haga clic para copiar
+	Bulleted list	Lista con viñetas
+	Numbered list	Lista numerada
+	Paragraph spacing	Espaciado entre párrafos
+	Character spacing	Espaciado entre caracteres
+	Justification needs a text box; point text has none	La justificación necesita un cuadro de texto; el texto de punto no lo tiene
+	Align text to the top	Alinear el texto arriba
+	Center text vertically	Centrar el texto verticalmente
+	Align text to the bottom	Alinear el texto abajo
+	Justify low	Justificación baja
+	Distributed	Distribuido
+	Indentation	Sangría
+	Before text	Antes del texto
+	After text	Después del texto
+	First line	Primera línea
+	Hanging	Francesa
+	Spacing before	Espaciado anterior
+	Spacing after	Espaciado posterior
+	Single	Sencillo
+	1.5 lines	1,5 líneas
+	Double	Doble
+	Multiple	Múltiple
+	Tabs…	Tabulaciones…
+	At least	Mínimo
+	{field} must be from {min} to {max}	{field} debe estar entre {min} y {max}
+	Indents and Spacing	Sangría y espaciado
+	Line and Page Breaks	Saltos de línea y de página
+	Asian Typography	Tipografía asiática
+	Mirror indents	Sangrías simétricas
+	Don't add space between paragraphs of the same style	No añadir espacio entre párrafos del mismo estilo
+	Formatting exceptions	Excepciones de formato
+	Widow/Orphan control	Control de líneas viudas y huérfanas
+	Keep with next	Conservar con el siguiente
+	Keep lines together	Conservar líneas juntas
+	Page break before	Salto de página anterior
+	Suppress line numbers	Suprimir números de línea
+	Don't hyphenate	No separar con guiones
+	Line breaking	Salto de línea
+	Character Spacing	Espaciado entre caracteres
+	Apply Asian line-breaking rules (kinsoku)	Aplicar reglas asiáticas de salto de línea (kinsoku)
+	Allow Latin text to wrap in the middle of a word	Permitir que el texto latino se divida en mitad de una palabra
+	Allow hanging punctuation	Permitir puntuación colgante
+	Compress punctuation at the start of a line	Comprimir la puntuación al principio de una línea
+	Add space between Asian and Latin text	Añadir espacio entre texto asiático y latino
+	Add space between Asian text and numbers	Añadir espacio entre texto asiático y números
+	Style name	Nombre del estilo
+	Include {attribute}	Incluir {attribute}
+	Font family	Familia de fuentes
+	Kerning: Metrics, Optical or a value in 1/1000 em (Alt+←/→ at the caret)	Interletraje: Métricas, Óptico o un valor en 1/1000 em (Alt+←/→ en el punto de inserción)
+	Variable font axes	Ejes de fuente variable
+	Anti-aliasing	Suavizado
+	Set Font Height Reference	Definir referencia de altura de fuente
+	Em Box	Cuadro eme
+	Cap Height	Altura de mayúsculas
+	x-Height	Altura x
+	ICF Box	Cuadro ICF
+	Insert Aki Left	Insertar aki a la izquierda
+	Insert Aki Right	Insertar aki a la derecha
+	Horizontal Diacritic Position	Posición horizontal de diacríticos
+	Vertical Diacritic Position	Posición vertical de diacríticos
+	Variable Font	Fuente variable
+	Number:	Número:
+	Number must be a whole number from {min} to {max}	El número debe ser un entero entre {min} y {max}
+	Spacing must be from {min} to {max}	El espaciado debe estar entre {min} y {max}
+	One	Una
+	Two	Dos
+	Three	Tres
+	Width and spacing	Ancho y espaciado
+	Col {n}:	Col. {n}:
+	Equal column width	Columnas de igual ancho
+	Line between	Línea entre columnas
+	More Columns…	Más columnas…
+	This section	Esta sección
+	Whole document	Todo el documento
+	This point forward	De aquí en adelante
+	Selected text	Texto seleccionado
+	Find text	Buscar texto
+	Searching… {s}/{p}	Buscando… {s}/{p}
+	No matches	Sin coincidencias
+	{c} of {n}{more}	{c} de {n}{more}
+	Find options	Opciones de búsqueda
+	Whole words only	Solo palabras completas
+	Case-sensitive	Distinguir mayúsculas y minúsculas
+	Show replace	Mostrar reemplazar
+	Go To	Ir a
+	Find what:	Buscar:
+	Replace with:	Reemplazar con:
+	Match case	Coincidir mayúsculas y minúsculas
+	Whole words	Palabras completas
+	Find whole words only	Buscar solo palabras completas
+	Use wildcards	Usar caracteres comodín
+	Search Options	Opciones de búsqueda
+	Match prefix	Coincidir prefijo
+	Match suffix	Coincidir sufijo
+	Ignore punctuation characters	Omitir los signos de puntuación
+	Ignore white-space characters	Omitir los espacios en blanco
+	Regular expressions	Expresiones regulares
+	Replace & Find	Reemplazar y buscar
+	Replace…	Reemplazar…
+	Replace All	Reemplazar todo
+	All done. We made {n} replacements.	Listo. Se hicieron {n} reemplazos.
+	{app} can't find “{text}”.	{app} no encuentra «{text}».
+	Go to what:	Ir a:
+	Highlight All	Resaltar todo
+	Clear Highlighting	Quitar resaltado
+	Paragraph Mark	Marca de párrafo
+	Tab Character	Carácter de tabulación
+	Any Character	Cualquier carácter
+	Any Digit	Cualquier dígito
+	Any Letter	Cualquier letra
+	Caret Character	Carácter de intercalación
+	Section Character	Carácter de sección
+	Paragraph Character	Carácter de párrafo
+	Nonbreaking Hyphen	Guion de no separación
+	Optional Hyphen	Guion opcional
+	White Space	Espacio en blanco
+	Section Break	Salto de sección
+	Manual Line Break	Salto de línea manual
+	Find What Text	Texto buscado
+	Clipboard Contents	Contenido del portapapeles
+	Column Break	Salto de columna
+	Endnote Mark	Marca de nota al final
+	Footnote Mark	Marca de nota al pie
+	Manual Page Break	Salto de página manual
+	Beginning of Word	Principio de palabra
+	End of Word	Final de palabra
+	Character in Range	Carácter del intervalo
+	Not	No
+	Num Occurrences	Número de repeticiones
+	Previous 1 or More	1 o más del anterior
+	Any Single Character	Un solo carácter cualquiera
+	Any Number of Characters	Cualquier número de caracteres
+	Find What Expression	Expresión buscada
+	The Find what text is longer than {max} characters	El texto de Buscar tiene más de {max} caracteres
+	An opening brace needs a closing brace	Una llave de apertura necesita una llave de cierre
+	An opening bracket needs a closing bracket	Un corchete de apertura necesita un corchete de cierre
+	Back-references (\\1) work in Replace with, not in Find what	Las referencias inversas (\\1) funcionan en Reemplazar con, no en Buscar
+	{count} is not a valid count	{count} no es un recuento válido
+	Counts go up to {max}	Los recuentos llegan hasta {max}
+	[ ] needs at least one character	[ ] necesita al menos un carácter
+	[{from}-{to}] is not in ascending order	[{from}-{to}] no está en orden ascendente
+	This wildcard pattern can't be searched for	No se puede buscar este patrón de comodines
+	A ( needs a closing )	Un ( necesita un ) de cierre
+	A ) has no ( before it	Un ) no tiene un ( delante
+	A [ needs a closing ]	Un [ necesita un ] de cierre
+	Nothing before the repeat (*, +, ? or a count)	No hay nada antes de la repetición (*, +, ? o un recuento)
+	A repeat count is a number, a number and a comma, or two numbers with the first not above the second	Un recuento de repetición es un número, un número y una coma, o dos números en los que el primero no supera al segundo
+	A range of a [ ] class must go up, as in [a-z]	Un intervalo de una clase [ ] debe ser ascendente, como en [a-z]
+	A \\ must be followed by a character it can escape	Una \\ debe ir seguida de un carácter que pueda escapar
+	A group name must be a word, used once	El nombre de un grupo debe ser una palabra y usarse una sola vez
+	Back-references and look-around are not supported	No se admiten referencias inversas ni búsquedas alrededor (look-around)
+	This flag is not supported	No se admite este indicador
+	The expression is too big	La expresión es demasiado grande
+	This is not a valid regular expression	Esta no es una expresión regular válida
+	Insert Hyperlink	Insertar hipervínculo
+	Edit Hyperlink	Editar hipervínculo
+	Link to:	Vincular a:
+	Existing File or Web Page	Archivo o página web existente
+	Place in This Document	Lugar de este documento
+	E-mail Address	Dirección de correo electrónico
+	Text to display:	Texto que se mostrará:
+	Address:	Dirección:
+	E-mail address:	Dirección de correo electrónico:
+	Subject:	Asunto:
+	Select a place in this document:	Seleccione un lugar de este documento:
+	Top of the Document	Principio del documento
+	ScreenTip:	Información en pantalla:
+	Highlight click	Resaltar al hacer clic
+	Remove Link	Quitar vínculo
+	Click to add notes	Haga clic para añadir notas
+	No notes.	No hay notas.
+	Text start	Inicio del texto
+	Text end	Fin del texto
+	Left Tab	Tabulación izquierda
+	Center Tab	Tabulación centrada
+	Right Tab	Tabulación derecha
+	Decimal Tab	Tabulación decimal
+	Bar Tab	Tabulación de barra
+	Hanging Indent	Sangría francesa
+	Left Indent	Sangría izquierda
+	Right Indent	Sangría derecha
+	{kind} at {position}	{kind} en {position}
+	Tab Selector: {kind}	Selector de tabulación: {kind}
+	Table Column Width	Ancho de columna de tabla
+	Repeated Word:	Palabra repetida:
+	Delete Repeated Word	Eliminar palabra repetida
+	Duplicate Style	Duplicar estilo
+	Redefine Style	Redefinir estilo
+	{name}, overridden	{name}, modificado
+	Default tab stops:	Tabulaciones predeterminadas:
+	Tab stop position:	Posición de tabulación:
+	Leader	Carácter de relleno
+	Tab stops to be cleared:	Tabulaciones que se borrarán:
+	Set font style	Definir estilo de fuente
+	Set font size	Definir tamaño de fuente
+	Toggle Character and Paragraph panels	Mostrar u ocultar los paneles Carácter y Párrafo
+	Text orientation	Orientación del texto
+	Favorite	Favorito
+	Compact	Compacto
+	Comfortable	Cómodo
+	UI Font Size	Tamaño de fuente de la interfaz
+	Reduced	Reducido
+	Edit Value Graph	Editar gráfico de valores
+	Edit Speed Graph	Editar gráfico de velocidad
+	Show Selected Properties (else all animated properties)	Mostrar propiedades seleccionadas (si no, todas las propiedades animadas)
+	Show Reference Graph	Mostrar gráfico de referencia
+	Auto-zoom graph height	Ajustar automáticamente la altura del gráfico
+	Fit selection to view	Encajar la selección en la vista
+	Fit all graphs to view	Encajar todos los gráficos en la vista
+	Separate Dimensions	Separar dimensiones
+	Convert selected keyframes to Hold	Convertir los fotogramas clave seleccionados en Mantener
+	Convert selected keyframes to Linear	Convertir los fotogramas clave seleccionados en Lineal
+	Convert selected keyframes to Auto Bezier	Convertir los fotogramas clave seleccionados en Bézier automático
+	Easy Ease (F9)	Entrada y salida suaves (F9)
+	Easy Ease In (Shift+F9)	Entrada suave (Mayús+F9)
+	Easy Ease Out (Ctrl+Shift+F9)	Salida suave (Ctrl+Mayús+F9)
+	incoming handle	manejador de entrada
+	outgoing handle	manejador de salida
+	Go to previous keyframe	Ir al fotograma clave anterior
+	Go to next keyframe	Ir al fotograma clave siguiente
+	Add/Remove Keyframe	Añadir/quitar fotograma clave
+	Toggle animation	Activar/desactivar animación
+	Marker bin	Bandeja de marcadores
+	Marker bin: drag a marker to the time ruler	Bandeja de marcadores: arrastre un marcador a la regla de tiempo
+	Marker	Marcador
+	Comments:	Comentarios:
+	Time:	Tiempo:
+	Duration:	Duración:
+	Marker Color:	Color del marcador:
+	Destinations	Destinos
+	Send exports here with Send to Queue, then start the queue.	Envíe aquí las exportaciones con Enviar a la cola y luego inicie la cola.
+	Encoding {n}%	Codificando {n}%
+	Failed: {e}	Error: {e}
+	{time} left	Quedan {time}
+	Start Queue	Iniciar cola
+	Clear Finished	Borrar terminados
+	Work Area	Área de trabajo
+	Work Area Start	Inicio del área de trabajo
+	Work Area End	Fin del área de trabajo
+	Split V In	Entrada V dividida
+	Split V Out	Salida V dividida
+	Split A In	Entrada A dividida
+	Split A Out	Salida A dividida
+	Frames	Fotogramas
+	Feet + Frames 16mm	Pies + fotogramas 16 mm
+	Feet + Frames 35mm	Pies + fotogramas 35 mm
+	Audio Samples	Muestras de audio
+	Seconds	Segundos
+	Enter a time.	Introduzca un tiempo.
+	“{input}” is not a time.	“{input}” no es un tiempo.
+	Media Time	Tiempo del medio
+	In/Out Duration	Duración entrada/salida
+	Remaining	Restante
+	Program	Programa
+	Active Monitor	Monitor activo
+	Add a timecode row	Añadir una fila de código de tiempo
+	Remove Row	Quitar fila
+	Sequence Display	Visualización de secuencia
+	Row options	Opciones de fila
+	Add Marker (M)	Añadir marcador (M)
+	Mark In (I)	Marcar entrada (I)
+	Mark Out (O)	Marcar salida (O)
+	Go to In (Shift+I)	Ir a la entrada (Mayús+I)
+	Step Back 1 Frame (Left)	Retroceder 1 fotograma (Izquierda)
+	Play-Stop Toggle (Space)	Reproducir/detener (Espacio)
+	Step Forward 1 Frame (Right)	Avanzar 1 fotograma (Derecha)
+	Go to Out (Shift+O)	Ir a la salida (Mayús+O)
+	Insert (,)	Insertar (,)
+	Overwrite (.)	Sobrescribir (.)
+	Lift (;)	Levantar (;)
+	Extract (')	Extraer (')
+	Export Frame	Exportar fotograma
+	Button Editor	Editor de botones
+	Play or pause media	Reproducir o pausar el medio
+	Back 0.25 seconds	Retroceder 0,25 segundos
+	Forward 0.25 seconds	Avanzar 0,25 segundos
+	Seek	Buscar posición
+	Transport	Transporte
+	Media controls	Controles multimedia
+	Snap in Timeline (S)	Ajustar en la línea de tiempo (S)
+	Linked Selection	Selección vinculada
+	Timeline Display Settings	Ajustes de visualización de la línea de tiempo
+	Track Color	Color de pista
+	Toggle Track Lock	Activar/desactivar bloqueo de pista
+	Toggle track targeting	Activar/desactivar destino de pista
+	Toggle Sync Lock	Activar/desactivar bloqueo de sincronización
+	Toggle Track Output	Activar/desactivar salida de pista
+	Mute Track	Silenciar pista
+	Solo Track	Pista en solo
+	Drop media here to create sequence.	Suelte medios aquí para crear una secuencia.
+	Overview	Vista general
+	Time scroll bar	Barra de desplazamiento de tiempo
+	Move Playhead	Mover el cabezal de reproducción
+	Drag to change the height of {track}	Arrastre para cambiar la altura de {track}
+	Drag the top edge to change the height of {track}	Arrastre el borde superior para cambiar la altura de {track}
+	Toggle the height of {track}	Alternar la altura de {track}
+	Drag to change the width of the track headers	Arrastre para cambiar el ancho de los encabezados de pista
+	Video and audio tracks	Pistas de vídeo y audio
+	Drag to change how the room is shared between video and audio tracks	Arrastre para cambiar cómo se reparte el espacio entre las pistas de vídeo y de audio
+	Caribbean	Caribe
+	Lavender	Lavanda
+	Cerulean	Cerúleo
+	Forest	Bosque
+	Rose	Rosa
+	Teal	Verde azulado
+	Tan	Canela
+	Crop frame	Marco de recorte
+	Whole frame	Marco completo
+	Crop corner, top left	Esquina de recorte, superior izquierda
+	Crop corner, top right	Esquina de recorte, superior derecha
+	Crop corner, bottom right	Esquina de recorte, inferior derecha
+	Crop corner, bottom left	Esquina de recorte, inferior izquierda
+	Crop edge, top	Borde de recorte, superior
+	Crop edge, right	Borde de recorte, derecho
+	Crop edge, bottom	Borde de recorte, inferior
+	Crop edge, left	Borde de recorte, izquierdo
+	Rotation compass	Brújula de rotación
+	Horizontal ruler	Regla horizontal
+	Vertical ruler	Regla vertical
+	Ruler origin	Origen de la regla
+	Ruler units	Unidades de regla
+	Reset Zero Point	Restablecer el punto cero
+	Horizontal scroll bar	Barra de desplazamiento horizontal
+	Vertical scroll bar	Barra de desplazamiento vertical
+	Scroll left	Desplazar a la izquierda
+	Scroll right	Desplazar a la derecha
+	Scroll up	Desplazar hacia arriba
+	Scroll down	Desplazar hacia abajo
+	Zoom direction	Dirección del zoom
+	Zoom All Windows	Zoom en todas las ventanas
+	Zoom all open document windows when using the Zoom Tool	Aplicar zoom a todas las ventanas de documento abiertas al usar la herramienta Zoom
+	Visible area horizontal position	Posición horizontal del área visible
+	Visible area vertical position	Posición vertical del área visible
+	Document preview	Vista previa del documento
+	View {n}	Vista {n}
+	Resize views	Cambiar el tamaño de las vistas
+	Diameter {diameter} px, hardness {level} %	Diámetro {diameter} px, dureza {level} %
+	Vertical guide	Guía vertical
+	Horizontal guide	Guía horizontal
+	{distance} left of centre	{distance} a la izquierda del centro
+	{distance} right of centre	{distance} a la derecha del centro
+	{distance} above centre	{distance} por encima del centro
+	{distance} below centre	{distance} por debajo del centro
+	Centre	Centro
+	Open path	Trazado abierto
+	Outline edges	Bordes del contorno
+	The file is missing	Falta el archivo
+	The picture could not be read	No se pudo leer la imagen
+	The picture could not be made	No se pudo crear la imagen
+	Still rendering…	Todavía procesando…
+	The thumbnail could not be made	No se pudo crear la miniatura
+	{n} in	{n} pulg
+	{n} ft	{n} pies
+	{n} letters	{n} letras
+	{n} hyphens	{n} guiones
+	{n}/in	{n}/pulg
+	Times	Veces
+	Centimetres	Centímetros
+	Millimetres	Milímetros
+	Pixels/Centimetre	Píxeles/centímetro
+	Minutes	Minutos
+	Lines/Centimetre	Líneas/centímetro
+	Feet	Pies
+	Feet & Inches	Pies y pulgadas
+	Yards	Yardas
+	Metres	Metros
+	Letters	Letras
+	Hyphens	Guiones
+	Per Inch	Por pulgada
+	Milliseconds	Milisegundos
+	Reset to default	Restablecer valor predeterminado
+	Reset to default: {value}	Restablecer valor predeterminado: {value}
+	Click to sort.	Haga clic para ordenar.
+	Drag to move the column.	Arrastre para mover la columna.
+	Drag its edge to resize it.	Arrastre su borde para cambiar su tamaño.
+	English	Inglés
+	Delete {name}?	¿Eliminar {name}?
+	Delete {things}? {names}	¿Eliminar {things}? {names}
+	Damaged file	Archivo dañado
+	“{name}” has damaged data. Open it anyway?	«{name}» tiene datos dañados. ¿Abrirlo de todos modos?
+	Open Anyway	Abrir de todos modos
+	File changed	Archivo modificado
+	“{name}” was changed by another app after it was opened or saved here.	Otra aplicación modificó «{name}» después de abrirlo o guardarlo aquí.
+	Replace it with this document, or cancel and use Save As to keep both.	Reemplácelo con este documento, o cancele y use Guardar como para conservar ambos.
+	Replace file	Reemplazar archivo
+	The name in the save dialog was “{answered}”.	El nombre indicado en el cuadro de guardar era «{answered}».
+	Delete mask	Eliminar máscara
+	Apply the mask to the layer before removing it?	¿Aplicar la máscara a la capa antes de quitarla?
+	Recover Unsaved Work	Recuperar trabajo sin guardar
+	“{name}” has unsaved changes from an earlier run, autosaved {age}.	«{name}» tiene cambios sin guardar de una sesión anterior, guardados automáticamente {age}.
+	Password-protected	Protegido con contraseña
+	Continue in Background	Continuar en segundo plano
+	Updating preview	Actualizando vista previa
+	Preview failed: {error}	Error en la vista previa: {error}
+	Move tab group	Mover grupo de pestañas
+	Move panel column	Mover columna de paneles
+	Collapse column to icons	Contraer columna a iconos
+	Expand column	Expandir columna
+	Show in two columns	Mostrar en dos columnas
+	Show in one column	Mostrar en una columna
+	Move panel window	Mover ventana de panel
+	Close panel window	Cerrar ventana de panel
+	Panel Menu	Menú del panel
+	Close {name}	Cerrar {name}
+	Choose a workspace	Elija un espacio de trabajo
+	Pane options	Opciones del panel
+	Search Tools	Buscar herramientas
+	All Tools	Todas las herramientas
+	Drag tools to or from the toolbar.	Arrastre herramientas hacia la barra de herramientas o desde ella.
+	In toolbar	En la barra de herramientas
+	Tear Off Group	Desprender grupo
+	Drawer Menu	Menú del cajón
+	More actions	Más acciones
+	{title} moved to position {position} of {count}	{title} se movió a la posición {position} de {count}
+	A built-in workspace has this name.	Ya hay un espacio de trabajo integrado con este nombre.
+	A saved workspace has this name. OK replaces it.	Ya hay un espacio de trabajo guardado con este nombre. Aceptar lo reemplaza.
+	Panel locations are always saved in the workspace.	Las ubicaciones de los paneles siempre se guardan en el espacio de trabajo.
+	The current workspace can't be deleted.	No se puede eliminar el espacio de trabajo actual.
+	Licenses	Licencias
+	License	Licencia
+	Part of	Forma parte de
+	{n} contributor	{n} colaborador
+	@{login}: {prs}, {commits}, +{added} / −{deleted} lines (Δ {delta}), +{binAdded} / −{binDeleted} binary assets, {first} – {last}	@{login}: {prs}, {commits}, +{added} / −{deleted} líneas (Δ {delta}), +{binAdded} / −{binDeleted} archivos binarios, {first} – {last}
+	Template	Plantilla
+	Choose File…	Elegir archivo…
+	Alt-click to edit the template	Alt+clic para editar la plantilla
+	Constrain Proportions	Restringir proporciones
+	Bits/Pixel	Bits/píxel
+	Scale must be within 1–1000 percent	La escala debe estar entre el 1 y el 1000 por ciento
+	Export size must be within 1–300,000 pixels	El tamaño de exportación debe estar entre 1 y 300.000 píxeles
+	Scale All	Escalar todo
+	Add a size	Añadir un tamaño
+	Size {n}	Tamaño {n}
+	Suffix	Sufijo
+	Suffix {n}	Sufijo {n}
+	Remove size {n}	Quitar el tamaño {n}
+	Exporting several sizes at once needs a folder, which this build can't write to; export one size at a time	Exportar varios tamaños a la vez requiere una carpeta, y esta versión no puede escribir en ella; exporte un tamaño cada vez
+	Export Preset	Ajuste preestablecido de exportación
+	Choose a folder to load	Elija una carpeta para cargar
+	Color Picker (Guides)	Selector de color (guías)
+	The columns or rows, their size and gutter must fit inside the margins.	Las columnas o filas, su tamaño y su medianil deben caber dentro de los márgenes.
+	The margins must leave space inside the target.	Los márgenes deben dejar espacio dentro del destino.
+	Turn on Columns, Rows or Margin.	Active Columnas, Filas o Margen.
+	The layout would make too many guides.	La disposición generaría demasiadas guías.
+	Select an artboard or a layer inside one.	Seleccione una mesa de trabajo o una capa dentro de una.
+	Navigator Panel Options	Opciones del panel Navegador
+	Color Picker (Proxy Color)	Selector de color (color del recuadro de vista)
+	Landscape, 3 x 2	Horizontal, 3 x 2
+	Portrait, 2 x 3	Vertical, 2 x 3
+	Portrait, 8 x 10	Vertical, 8 x 10
+	1000 pixel grid	Cuadrícula de 1000 píxeles
+	2000 pixel grid	Cuadrícula de 2000 píxeles
+	Preset Categories	Categorías de ajustes preestablecidos
+	Blank Document Presets	Ajustes preestablecidos de documento en blanco
+	Saved Presets	Ajustes preestablecidos guardados
+	Width Unit	Unidad de anchura
+	Height Unit	Unidad de altura
+	Resolution Unit	Unidad de resolución
+	Working: {name}	De trabajo: {name}
+	Don't Color Manage	No gestionar el color
+	Advanced Options	Opciones avanzadas
+	Save Document Preset	Guardar ajuste preestablecido de documento
+	Saved {n}	Guardado {n}
+	At most 256 document presets can be saved	Se pueden guardar como máximo 256 ajustes preestablecidos de documento
+	Square Pixels	Píxeles cuadrados
+	Blank Document Presets ({n})	Ajustes preestablecidos de documento en blanco ({n})
+	Your Recent Items ({n})	Sus elementos recientes ({n})
+	Preset Details	Detalles del ajuste preestablecido
+	Default Size	Tamaño predeterminado
+	Default {app} Size	Tamaño predeterminado de {app}
+	Password required	Se requiere contraseña
+	“{name}” is protected. Enter a password to open it.	“{name}” está protegido. Introduzca una contraseña para abrirlo.
+	Permissions password	Contraseña de permisos
+	“{name}” has security restrictions. Enter its permissions password to lift them.	“{name}” tiene restricciones de seguridad. Introduzca su contraseña de permisos para levantarlas.
+	Set Password	Definir contraseña
+	Type Password	Escriba la contraseña
+	Re-type Password	Vuelva a escribir la contraseña
+	Show password	Mostrar contraseña
+	Hide password	Ocultar contraseña
+	Password strength	Seguridad de la contraseña
+	Strength: {strength}	Seguridad: {strength}
+	Weak	Débil
+	That password is not correct.	La contraseña no es correcta.
+	{n} file is protected. Enter a password to open it.	{n} archivo está protegido. Introduzca una contraseña para abrirlo.
+	{n} file has security restrictions. Enter its permissions password to lift them.	{n} archivo tiene restricciones de seguridad. Introduzca su contraseña de permisos para levantarlas.
+	Leave both fields empty to remove the password.	Deje ambos campos vacíos para quitar la contraseña.
+	{name} (modified)	{name} (modificado)
+	Differences from the preset	Diferencias con el ajuste preestablecido
+	Save PDF	Guardar PDF
+	New PDF Preset	Nuevo ajuste preestablecido de PDF
+	Marks and Bleeds	Marcas y sangrados
+	Preserve editing capabilities	Conservar las funciones de edición
+	Embed page thumbnails	Incrustar miniaturas de página
+	Optimize for fast web view	Optimizar para vista web rápida
+	View PDF after saving	Ver el PDF después de guardar
+	Create PDF layers from layers and sublayers	Crear capas PDF a partir de capas y subcapas
+	Include non-printing layers	Incluir capas no imprimibles
+	Color images	Imágenes en color
+	Grayscale images	Imágenes en escala de grises
+	Monochrome images	Imágenes monocromas
+	Downsampling	Reducción de resolución
+	above	por encima de
+	Compress text and line art	Comprimir texto y arte lineal
+	Marks	Marcas
+	All printer's marks	Todas las marcas de impresora
+	Trim marks	Marcas de corte
+	Registration marks	Marcas de registro
+	Color bars	Barras de color
+	Page information	Información de página
+	Printer mark type	Tipo de marca de impresora
+	Trim mark weight	Grosor de las marcas de corte
+	Bleeds	Sangrados
+	Use document bleed settings	Usar los ajustes de sangrado del documento
+	Color conversion	Conversión de color
+	Document profile	Perfil del documento
+	Profile inclusion	Inclusión de perfiles
+	Write long pages in points	Escribir las páginas largas en puntos
+	Save Summary…	Guardar resumen…
+	Colours are written as device CMYK, without profiles.	Los colores se escriben como CMYK de dispositivo, sin perfiles.
+	PDF/X-1a files are CMYK: every colour is converted to the destination (blank: the output intent's CMYK profile), untagged.	Los archivos PDF/X-1a son CMYK: todos los colores se convierten al destino (en blanco: el perfil CMYK de la intención de salida), sin etiquetar.
+	Files of this standard tag their colours with ICC profiles.	Los archivos de este estándar etiquetan sus colores con perfiles ICC.
+	Output Intent	Intención de salida
+	Output intent profile	Perfil de intención de salida
+	CMYK profile in effect	Perfil CMYK en uso
+	Output condition	Condición de salida
+	Condition identifier	Identificador de condición
+	Registry name	Nombre del registro
+	Mark as trapped	Marcar como reventado
+	PDF/A files carry their own output intent.	Los archivos PDF/A llevan su propia intención de salida.
+	Subset fonts below	Crear subconjuntos de fuentes por debajo del
+	of characters used	de los caracteres usados
+	Convert text to outlines	Convertir el texto en contornos
+	Overprint and Transparency Flattener	Sobreimpresión y acoplador de transparencia
+	Flattener preset	Ajuste preestablecido del acoplador
+	PDF 1.3 files have no transparency: the preset flattens it.	Los archivos PDF 1.3 no admiten transparencia: el ajuste preestablecido la acopla.
+	Medium Resolution	Resolución media
+	Low Resolution	Baja resolución
+	Document open password	Contraseña de apertura del documento
+	Require a password to open the document	Solicitar una contraseña para abrir el documento
+	Open password	Contraseña de apertura
+	Permissions	Permisos
+	Restrict printing, editing and other tasks	Restringir la impresión, la edición y otras tareas
+	Printing allowed	Impresión permitida
+	Changes allowed	Cambios permitidos
+	Enable copying of text, images and other content	Permitir copiar texto, imágenes y otro contenido
+	Enable text access for screen readers	Permitir el acceso al texto a los lectores de pantalla
+	Enable plaintext metadata	Permitir metadatos en texto sin cifrar
+	Files of a PDF standard can't be password-protected.	Los archivos de un estándar PDF no pueden protegerse con contraseña.
+	Encryption: {name} (set by Compatibility)	Cifrado: {name} (lo define Compatibilidad)
+	Encryption	Cifrado
+	None.	Ninguno.
+	{app} Default	Predeterminado de {app}
+	High Quality Print	Impresión de alta calidad
+	Press Quality	Calidad de imprenta
+	Smallest File Size	Tamaño de archivo mínimo
+	No downsampling	Sin reducción de resolución
+	Subsample	Submuestreo
+	Run Length	Longitud de serie (RLE)
+	No conversion	Sin conversión
+	Convert to destination	Convertir al destino
+	Convert to destination (preserve numbers)	Convertir al destino (conservar valores)
+	Don't include profiles	No incluir perfiles
+	Include all profiles	Incluir todos los perfiles
+	Include destination profile	Incluir el perfil de destino
+	Include tagged source profiles	Incluir los perfiles de origen etiquetados
+	Low resolution (150 ppi)	Baja resolución (150 ppi)
+	Inserting, deleting and rotating pages	Insertar, eliminar y girar páginas
+	Filling in form fields and signing	Rellenar campos de formulario y firmar
+	Commenting, filling in form fields and signing	Comentar, rellenar campos de formulario y firmar
+	Any except extracting pages	Cualquiera excepto extraer páginas
+	{standard} files can't be {version}	Los archivos {standard} no pueden ser {version}
+	{standard} files can't carry editing data: turn off Preserve editing capabilities	Los archivos {standard} no pueden llevar datos de edición: desactive Conservar las funciones de edición
+	{standard} files can't have PDF layers: turn off Create PDF layers	Los archivos {standard} no pueden tener capas PDF: desactive Crear capas PDF
+	{standard} files can't be password-protected: remove the passwords or choose no standard	Los archivos {standard} no pueden protegerse con contraseña: quite las contraseñas o no elija ningún estándar
+	The open and permissions passwords must differ	Las contraseñas de apertura y de permisos deben ser distintas
+	{version} can't limit printing to low resolution: choose PDF 1.4 or later, or allow high-resolution printing	{version} no puede limitar la impresión a baja resolución: elija PDF 1.4 o posterior, o permita la impresión en alta resolución
+	{field} must be {range} (got {value})	{field} debe ser {range} (se recibió {value})
+	Destination: no RGB or CMYK profile is called “{name}”	Destino: ningún perfil RGB o CMYK se llama «{name}»
+	Destination: {standard} files are CMYK, and “{name}” is an RGB profile	Destino: los archivos {standard} son CMYK y «{name}» es un perfil RGB
+	Output intent profile: {standard} files print in CMYK, and “{name}” is an RGB profile	Perfil de intención de salida: los archivos {standard} se imprimen en CMYK y «{name}» es un perfil RGB
+	Output intent profile: “{name}” is a grey profile, which can't be a {standard} output intent	Perfil de intención de salida: «{name}» es un perfil de grises, que no puede ser una intención de salida {standard}
+	Output intent profile: no profile is called “{name}”, and a {standard} output intent embeds its profile	Perfil de intención de salida: ningún perfil se llama «{name}», y una intención de salida {standard} incrusta su perfil
+	Output intent profile: no profile is called “{name}”: a {standard} output intent embeds a profile, or names a registered printing condition (condition identifier and registry)	Perfil de intención de salida: ningún perfil se llama «{name}»: una intención de salida {standard} incrusta un perfil o nombra una condición de impresión registrada (identificador de condición y registro)
+	{version} passwords can have up to {limit} ASCII characters (PDF 1.7 and later take any)	Las contraseñas de {version} admiten hasta {limit} caracteres ASCII (PDF 1.7 y posteriores admiten cualquiera)
+	Passwords can have up to {limit} bytes	Las contraseñas admiten hasta {limit} bytes
+	Range `{range}`: `{part}` is not a number from 1 to {count}	Intervalo `{range}`: `{part}` no es un número del 1 al {count}
+	Range `{range}`: `{part}` names no number	Intervalo `{range}`: `{part}` no indica ningún número
+	Range `{range}`: `{part}` runs backwards	Intervalo `{range}`: `{part}` va en orden inverso
+	Range `{range}` is empty	El intervalo `{range}` está vacío
+	Every option matches {preset}.	Todas las opciones coinciden con {preset}.
+	PDF layers need PDF 1.5 or later: every layer is plain page content	Las capas PDF requieren PDF 1.5 o posterior: todas las capas pasan a ser contenido normal de la página
+	Fonts are embedded as subsets of the characters used: a subset threshold below 100% is not applied	Las fuentes se incrustan como subconjuntos de los caracteres usados: no se aplica un umbral de subconjunto inferior al 100%
+	Permissions need a password: without one they are not applied	Los permisos requieren una contraseña: sin ella no se aplican
+	{version} encryption covers the metadata too: plaintext metadata needs PDF 1.5 or later	El cifrado de {version} también cubre los metadatos: los metadatos en texto sin cifrar requieren PDF 1.5 o posterior
+	{version} encrypts with a 40-bit key, which can be searched in minutes: choose PDF 1.6 or later for stronger protection	{version} cifra con una clave de 40 bits, que puede descifrarse en minutos: elija PDF 1.6 o posterior para una protección más fuerte
+	PDF/A files carry their own output intent: the output intent and Trapped entries are left out	Los archivos PDF/A llevan su propia intención de salida: se omiten las entradas de intención de salida y de reventado (Trapped)
+	No profile is called “{name}”: the output intent names it without embedding it	Ningún perfil se llama «{name}»: la intención de salida lo nombra sin incrustarlo
+	An output intent needs a profile or a condition identifier: the output condition and registry are left out	Una intención de salida necesita un perfil o un identificador de condición: se omiten la condición de salida y el registro
+	Rendering preview	Generando vista previa
+	Page {p} of {n}	Página {p} de {n}
+	Sheet {p} of {n}	Hoja {p} de {n}
+	Preview: page {p} of {n}	Vista previa: página {p} de {n}
+	Preview: sheet {p} of {n}	Vista previa: hoja {p} de {n}
+	No pages	No hay páginas
+	No sheets	No hay hojas
+	Reset Panel	Restablecer panel
+	{n} note	{n} nota
+	Success	Correcto
+	[Unnamed]	[Sin nombre]
+	2-Up	2 vistas
+	4-Up	4 vistas
+	New Preset	Nuevo ajuste preestablecido
+	Black-White	Blanco y negro
+	Lossy	Con pérdida
+	Matte color	Color mate
+	Art Optimized	Optimizado para ilustraciones
+	Type Optimized	Optimizado para texto
+	Clip to Artboard	Recortar a la mesa de trabajo
+	HTML and Images	HTML e imágenes
+	Preview in Browser	Vista previa en el navegador
+	Drag to pan · {modifier}+scroll to zoom · Double-click to fit	Arrastre para desplazar · {modifier}+rueda para hacer zoom · Doble clic para encajar
+	{seconds} sec @ {speed}	{seconds} s @ {speed}
+	  ·  {count} colors	  ·  {count} colores
+	  ·  Proxy preview	  ·  Vista previa provisional
+	Selected Slices	Sectores seleccionados
+	Shift to Web Palette	Desplazar a la paleta web
+	Unshift Colors	Deshacer desplazamiento de colores
+	Lock Colors	Bloquear colores
+	Map Colors to Transparent	Asignar colores a transparente
+	Delete Color	Eliminar color
+	Color Table Menu	Menú de la tabla de colores
+	Unshift All Colors	Deshacer desplazamiento de todos los colores
+	Order: Unsorted	Orden: sin ordenar
+	Order: Hue	Orden: tono
+	Order: Luminance	Orden: luminancia
+	Order: Popularity	Orden: frecuencia
+	The color table is not available because the preview could not be encoded.	La tabla de colores no está disponible porque no se pudo codificar la vista previa.
+	Restore Generated Table	Restaurar la tabla generada
+	Optimize to File Size…	Optimizar a tamaño de archivo…
+	Desired File Size (K)	Tamaño de archivo deseado (K)
+	Start With	Empezar con
+	Current Settings	Ajustes actuales
+	Auto Select GIF/JPEG	Seleccionar GIF/JPEG automáticamente
+	Each Slice	Cada sector
+	Current Slice	Sector actual
+	Cancel Optimize	Cancelar optimización
+	Optimized to {size} for a target of {target}	Optimizado a {size} para un objetivo de {target}
+	Closest found: {size} for a target of {target}	Lo más cercano encontrado: {size} para un objetivo de {target}
+	Width unit	Unidad de anchura
+	Height unit	Unidad de altura
+	Resample method	Método de remuestreo
+	Scale Styles	Escalar estilos
+	Anchor	Anclaje
+	Canvas extension color	Color de extensión del lienzo
+	Turn on Resample to change the number of pixels.	Active Remuestrear para cambiar el número de píxeles.
+	Each side must be 1 to {max} pixels.	Cada lado debe medir entre 1 y {max} píxeles.
+	Watermark text	Texto de la marca de agua
+	Inset X	Margen interior X
+	Inset Y	Margen interior Y
+	{name} in degrees	{name} en grados
+	{name} opacity	Opacidad de {name}
+	No history	Sin historial
+	Delete Current State	Eliminar el estado actual
+	Create New Snapshot	Crear una instantánea nueva
+	Create New Document from Current State	Crear un documento nuevo a partir del estado actual
+	History Brush Source	Origen del pincel de historia
+	Set {row} as History Brush Source	Definir {row} como origen del pincel de historia
+	{shown} of {n} results. Keep typing to narrow them.	{shown} de {n} resultados. Siga escribiendo para acotarlos.
+	{n} result	{n} resultado
+	Skip Tour	Omitir recorrido
+	{n} of {total}	{n} de {total}
+	Search settings	Buscar ajustes
+	Clear search	Borrar búsqueda
+	{n} match	{n} coincidencia
+	{n} matches	{n} coincidencias
+	These settings aren't available yet.	Estos ajustes aún no están disponibles.
+	Prev	Anterior
+	These settings can't be applied yet.	Estos ajustes aún no se pueden aplicar.
+	These settings can't be applied: {error}	Estos ajustes no se pueden aplicar: {error}
+	Preset actions	Acciones de ajustes preestablecidos
+	Preset menu	Menú de ajustes preestablecidos
+	{n} preset	{n} ajuste preestablecido
+	No presets	No hay ajustes preestablecidos
+	No presets match	Ningún ajuste preestablecido coincide
+	Loaded {file}	Se cargó {file}
+	Saved {file}	Se guardó {file}
+	Could not read {file}: {reason}	No se pudo leer {file}: {reason}
+	Could not save {file}: {reason}	No se pudo guardar {file}: {reason}
+	the file was not found	no se encontró el archivo
+	access was denied	se denegó el acceso
+	this is not available here	esto no está disponible aquí
+	the file system reported an error	el sistema de archivos informó de un error
+	Mixed	Mixto
+	{name} (built-in)	{name} (integrado)
+	A preset with this name already exists.	Ya existe un ajuste preestablecido con este nombre.
+	This name can't be used.	Este nombre no se puede usar.
+	Manage presets	Gestionar ajustes preestablecidos
+	Save as New Preset…	Guardar como nuevo ajuste preestablecido…
+	Document Tabs	Pestañas de documentos
+	Files you open show here.	Los archivos que abra aparecen aquí.
+	Last Opened	Última apertura
+	Created	Creado
+	Pinned Folders	Carpetas ancladas
+	Pin the folders you open often.	Ancle las carpetas que abre a menudo.
+	Looking for files…	Buscando archivos…
+	Folder unavailable	Carpeta no disponible
+	No files	No hay archivos
+	Show more	Mostrar más
+	Show less	Mostrar menos
+	The newest {shown} of {total}	Los {shown} más recientes de {total}
+	Unpin	Desanclar
+	Unpin {name}	Desanclar {name}
+	Pin Folder…	Anclar carpeta…
+	Recent file	Archivo reciente
+	Pinned folder	Carpeta anclada
+	Title Bar	Barra de título
+	{title} — Edited	{title} — Editado
+	Show the whole path	Mostrar la ruta completa
+	{n} Layer	{n} capa
+	Scratch: {used}/{available}	Memoria virtual: {used}/{available}
+	Efficiency: {value}	Eficiencia: {value}
+	Timing: {value}	Tiempo: {value}
+	{label} options	Opciones de {label}
+	Unrated	Sin clasificar
+	Page Up	Re Pág
+	Page Down	Av Pág
+	Escape	Esc
+	Space	Espacio
+	Hold {chord}	Mantenga {chord}
+	No errors	Sin errores
+	{n} warning	{n} advertencia
+	No events.	No hay eventos.
+	{n} message	{n} mensaje
+	Undo History	Historial de deshacer
+	Undo {n} Action	Deshacer {n} acción
+	No findings	Sin hallazgos
+	Clipped to the layer below	Recortado a la capa inferior
+	Expand {row}	Expandir {row}
+	Collapse {row}	Contraer {row}
+	Expand (Alt-click: all groups)	Expandir (Alt+clic: todos los grupos)
+	Collapse (Alt-click: all groups)	Contraer (Alt+clic: todos los grupos)
+	More ({row})	Más ({row})
+	remove, delete, erase, clear	quitar, eliminar, borrar, limpiar, remove, delete, erase, clear
+	background, bg	fondo, background, bg
+	image, picture, photo, img, bitmap	imagen, foto, fotografía, mapa de bits, image, picture, photo, img, bitmap
+	text, type	texto, tipo, text, type
+	reflect, flip	reflejar, voltear, invertir, reflect, flip
+	unite, combine	unir, combinar, unite, combine
+	trace, vectorize	calcar, vectorizar, trace, vectorize
+	gray, grey	gris, gray, grey
+	grayscale, greyscale	escala de grises, grayscale, greyscale
+	center, centre	centro, centrar, center, centre
+	duplicate, clone	duplicar, clonar, duplicate, clone
+	zoom, magnify	zoom, ampliar, aumentar, magnify
+	rotate, turn, spin	rotar, girar, rotate, turn, spin
+	scale, resize	escalar, redimensionar, cambiar tamaño, scale, resize
+	opacity, transparency	opacidad, transparencia, opacity, transparency
+	font, typeface	fuente, tipografía, letra, font, typeface
+	preferences, settings, prefs	preferencias, ajustes, configuración, preferences, settings, prefs
+	artboard, canvas	mesa de trabajo, lienzo, artboard, canvas
+	swatch, palette	muestra, paleta, swatch, palette
+	eyedropper, dropper	cuentagotas, eyedropper, dropper
+	Menu	Menú
+	Menu bar	Barra de menús
+	Move Panel To	Mover panel a
+	Auto-Collapse Iconic Panels	Contraer automáticamente los paneles de iconos
+	Collapse to Icons	Contraer a iconos
+	Expand Panels	Expandir paneles
+	…and {n} more	…y {n} más
+	The app	La aplicación
+	Some preferences were reset	Se restablecieron algunas preferencias
+	{app} keeps retrying; until a save succeeds, preference changes are lost when it closes.	{app} sigue reintentándolo; hasta que se guarde correctamente, los cambios de preferencias se pierden al cerrarlo.
+	The preferences file held values {app} can't read for {paths}. Those settings are back to their defaults; the rest of your preferences loaded.	El archivo de preferencias contenía valores que {app} no puede leer para {paths}. Esos ajustes vuelven a sus valores predeterminados; el resto de sus preferencias se cargó.
+	Preferences were reset; the unreadable file was kept as {path}.	Se restablecieron las preferencias; el archivo ilegible se conservó como {path}.
+	Preferences won't be saved: {reason}	Las preferencias no se guardarán: {reason}
+	Pick a date	Elija una fecha
+	Year	Año
+	Month	Mes
+	Day	Día
+	Today	Hoy
+	Pick by	Elegir por
+	Search icons	Buscar iconos
+	No icons match your search.	Ningún icono coincide con su búsqueda.
+	Reset Columns	Restablecer columnas
+	Filter fields	Filtrar campos
+	No metadata found	No se encontraron metadatos
+	No fields match	Ningún campo coincide
+	Show {row}	Mostrar {row}
+	Close {tab}	Cerrar {tab}
+	{tab}, modified	{tab}, modificado
+	More tabs	Más pestañas
+	Alt text	Texto alternativo
+	Mark as decorative	Marcar como decorativa
+	Several descriptions	Varias descripciones
+	Remove “{name}”	Quitar “{name}”
+	+{n} more	+{n} más
+	{name}, some of the selection	{name}, parte de la selección
+	More chips	Más etiquetas
+	Make all settings the same	Igualar todos los ajustes
+	Slider	Regulador
+	An integer between {low} and {high} is required. Closest value inserted.	Se requiere un número entero entre {low} y {high}. Se insertó el valor más cercano.
+	A value between {low} and {high} is required. Closest value inserted.	Se requiere un valor entre {low} y {high}. Se insertó el valor más cercano.
+	A number between {low} and {high} is required. Closest value inserted.	Se requiere un número entre {low} y {high}. Se insertó el valor más cercano.
+	{label} label	Etiqueta {label}
+	Preview failed	Error en la vista previa
+	Select {name}	Seleccionar {name}
+	Rating of {name}	Clasificación de {name}
+	Smaller Thumbnails	Miniaturas más pequeñas
+	Larger Thumbnails	Miniaturas más grandes
+	{name} end	Fin de {name}
+	{name} low	{name}: mínimo
+	{name} high	{name}: máximo
+	{from} to {to}	{from} a {to}
+	Update available	Actualización disponible
+	{app} {version} is available with the latest features and bug fixes.	{app} {version} está disponible con las últimas funciones y correcciones de errores.
+	Update and Restart	Actualizar y reiniciar
+	Restart to Update	Reiniciar para actualizar
+	Save and Update	Guardar y actualizar
+	Saving your work…	Guardando su trabajo…
+	What's New	Novedades
+	All releases are listed at	Todas las versiones se encuentran en
+	by {developer}	por {developer}
+	Installing…	Instalando…
+	Checking for updates…	Buscando actualizaciones…
+	{app} {running} is the newest version.	{app} {running} es la versión más reciente.
+	The update check failed.	No se pudo comprobar si hay actualizaciones.
+	GitHub's request limit was reached. Try again later.	Se alcanzó el límite de solicitudes de GitHub. Vuelva a intentarlo más tarde.
+	Check Again	Volver a comprobar
+	Check Now	Comprobar ahora
+	Updates have not been checked yet.	Aún no se han buscado actualizaciones.
+	Cannot auto-update this installation type. Please download manually.	Este tipo de instalación no se puede actualizar automáticamente. Descárguela manualmente.
+	Release Notes	Notas de la versión
+	Update ready. Close {app} to install it.	Actualización lista. Cierre {app} para instalarla.
+	The update is installed. Close {app} to finish; it restarts by itself.	La actualización está instalada. Cierre {app} para terminar; se reinicia solo.
+	{app} {running} follows the version chosen in the launcher, so it does not update itself.	{app} {running} sigue la versión elegida en el lanzador, por lo que no se actualiza solo.
+	Update checks are turned off in {app}.	La búsqueda de actualizaciones está desactivada en {app}.
+	{app} updated to {version}.	{app} se actualizó a {version}.
+	The update could not be installed: {reason}	No se pudo instalar la actualización: {reason}

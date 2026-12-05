@@ -42,7 +42,8 @@ impl Notice {
     /// `s` (the title or a line) in the current language, with [`Notice::args`] filled in.
     pub fn text(&self, s: &str) -> String {
         let args: Vec<(&str, &str)> = self.args.iter().map(|(k, v)| (k.as_str(), v.as_str())).collect();
-        crate::i18n::fmt(crate::i18n::t(s), &args)
+        // D21 Lienzo: lo que arma el motor, en español.
+        crate::d21_es::traducir(&crate::i18n::fmt(crate::i18n::t(s), &args)).into_owned()
     }
 }
 

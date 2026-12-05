@@ -59,6 +59,15 @@ fn craft_i18n() -> String {
             Vec::new()
         }
     };
+    // D21 Lienzo: nuestras traducciones (`d21/i18n/<locale>/`) encima de las de craft-i18n.
+    let entries: Vec<Locale> = entries
+        .into_iter()
+        .map(|(code, shared, app)| {
+            let shared = con_d21(&code, "common.tsv", shared);
+            let app = con_d21(&code, APP_CATALOG, Some(app.clone())).unwrap_or(app);
+            (code, shared, app)
+        })
+        .collect();
     let mut o = String::from("/// (locale, shared catalog, PhotoCraft's catalog), one entry per locale; `\"\"` for a missing file.\n");
     o.push_str("pub static CRAFT_I18N: &craft_i18n::Embedded = &[\n");
     for (code, shared, app) in entries {
@@ -68,6 +77,30 @@ fn craft_i18n() -> String {
     }
     o.push_str("];\n");
     o
+}
+
+/// D21 Lienzo: el catálogo `nombre` del idioma `code` con las filas de `d21/i18n/<code>/<nombre>`
+/// encima: una fila nuestra reemplaza la de craft-i18n con la misma clave (contexto + inglés). Sin
+/// archivo nuestro, el original tal cual. El resultado va a `OUT_DIR`.
+fn con_d21(code: &str, nombre: &str, original: Option<std::path::PathBuf>) -> Option<std::path::PathBuf> {
+    let nuestro = std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("../../d21/i18n").join(code).join(nombre);
+    println!("cargo::rerun-if-changed={}", nuestro.display());
+    let Ok(filas) = std::fs::read_to_string(&nuestro) else { return original };
+    let clave = |linea: &str| -> Option<(String, String)> {
+        if linea.starts_with('#') || linea.trim().is_empty() {
+            return None;
+        }
+        let mut c = linea.split('\t');
+        Some((c.next()?.to_string(), c.next()?.to_string()))
+    };
+    let nuestras: std::collections::HashSet<(String, String)> = filas.lines().filter_map(clave).collect();
+    let base = original.as_ref().and_then(|p| std::fs::read_to_string(p).ok()).unwrap_or_default();
+    let mut texto: String = base.lines().filter(|l| clave(l).is_none_or(|k| !nuestras.contains(&k))).map(|l| format!("{l}\n")).collect();
+    texto.push_str("# D21 Lienzo\n");
+    texto.push_str(&filas);
+    let out = std::path::PathBuf::from(std::env::var_os("OUT_DIR")?).join(format!("d21-{code}-{nombre}"));
+    std::fs::write(&out, texto).ok()?;
+    Some(out)
 }
 
 /// One embedded locale: its code, its `common.tsv` if it has one, and its PhotoCraft catalog.

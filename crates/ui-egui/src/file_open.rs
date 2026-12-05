@@ -454,6 +454,8 @@ impl PhotocraftApp {
         self.ui.status = msg.clone();
         self.ui.status_error = true;
         let id = crate::jobs_ui::open_failure_id(self);
+        // D21 Lienzo: lo que arma el motor, en español.
+        let msg = crate::d21_es::traducir(&msg).into_owned();
         self.framework.dialogs.open(OpenFailureAlert { id, alert: HostedAlert::new(Alert::new("PhotoCraft", msg)) });
     }
 
