@@ -339,6 +339,12 @@ mod d21_tests {
             sin_catalogo,
         );
         assert!(!pincel.contains("Could not use") && !pincel.contains("pixels in a group"), "{pincel}");
+        // El aviso de la pantalla sin perfil se arma al arrancar, antes de que cargue el idioma.
+        for linea in ["Intel(R) UHD Graphics 620 has no ICC profile", "The canvas on Intel(R) UHD Graphics 620 is shown as sRGB. Choose a monitor profile in Edit › Color Settings."] {
+            let es = traducir_con(linea, &p, sin_catalogo);
+            assert!(!es.contains("has no ICC") && !es.contains("is shown as") && !es.contains("Choose a"), "{es}");
+            assert!(es.contains("Intel(R) UHD Graphics 620"), "el nombre de la pantalla sigue: {es}");
+        }
     }
 
     /// Las plantillas reales: todas cargan con sus huecos bien puestos, y ninguna se pierde sin

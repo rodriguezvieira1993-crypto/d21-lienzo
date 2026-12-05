@@ -11,6 +11,8 @@
 scratch disk {} reached its size limit ({} MB) or is low on free space	el disco de memoria virtual {} llegó a su límite de tamaño ({} MB) o tiene poco espacio libre
 scratch disk {} is low on free space	el disco de memoria virtual {} tiene poco espacio libre
 command `{0}` is not available right now: {1}	esta acción no está disponible ahora: {1}
+{} has no ICC profile	{} no tiene perfil ICC
+The canvas on {display} is shown as sRGB. Choose a monitor profile in Edit › Color Settings.	El lienzo de {display} se muestra como sRGB. Elija un perfil de monitor en Edición › Ajustes de color.
 native coverage operation cancelled	la operación de cobertura nativa se canceló
 native coverage bounds are invalid	los límites de la cobertura nativa no son válidos
 native coverage operation requires an alpha-capable layer	la operación de cobertura nativa requiere una capa que admita transparencia
