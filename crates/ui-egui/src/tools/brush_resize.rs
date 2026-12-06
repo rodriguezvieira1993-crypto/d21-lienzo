@@ -48,9 +48,14 @@ pub(crate) struct PaintResize {
     opacity_changed: bool,
 }
 
-/// Tools the gesture resizes: every painting tool, and Quick Selection (it has a brush too).
-fn applies(tool: Tool) -> bool {
+/// Tools that have a brush the gesture can resize: every painting tool, and Quick Selection.
+fn brushlike(tool: Tool) -> bool {
     tool.is_brushlike() || tool == Tool::QuickSelection
+}
+
+/// Tools the gesture resizes. The Eraser's Block mode has no size or hardness to change (#17696).
+fn applies(app: &PhotocraftApp) -> bool {
+    !crate::eraser_ui::block_mode(app, app.ui.tool) && brushlike(app.ui.tool)
 }
 
 /// Whether "Vary Round Brush Hardness on HUD" is on: the vertical movement takes the hardness, else the opacity.
@@ -82,16 +87,21 @@ fn options(app: &PhotocraftApp) -> BrushResizeOptions {
 }
 
 impl PaintResize {
-    /// Whether the painting `tool` takes a press of `button` with `mods` held: the gesture's buttons and chords, on a
-    /// tool the gesture resizes.
-    pub(crate) fn takes(tool: Tool, button: PointerButton, mods: Mods) -> bool {
-        applies(tool) && BrushResize::takes(button, mods)
+    /// Whether the current painting tool takes a press of `button` with `mods` held: the gesture's buttons and chords
+    /// on a tool it resizes. The Eraser's Block mode still takes the chord so the paint tool claims the press without
+    /// resizing, erasing or opening a menu (#17696).
+    pub(crate) fn takes(app: &PhotocraftApp, button: PointerButton, mods: Mods) -> bool {
+        if crate::eraser_ui::block_mode(app, app.ui.tool) {
+            return BrushResize::chord(button, mods);
+        }
+        applies(app) && BrushResize::takes(button, mods)
     }
 
     /// Whether a press of `button` with `mods` on the painting `tool` is the resize gesture's chord (Ctrl+Alt with the
-    /// primary button): the tool takes that press even where it would hand the press to the ⌘ stand-in.
+    /// primary button): the tool takes that press even where it would hand the press to the ⌘ stand-in. Block mode
+    /// stays a chord here so the press reaches [`press`](Self::press), which claims it without resizing (#17696).
     pub(crate) fn chord(tool: Tool, button: PointerButton, mods: Mods) -> bool {
-        applies(tool) && BrushResize::chord(button, mods)
+        brushlike(tool) && BrushResize::chord(button, mods)
     }
 
     /// Whether a resize runs.
@@ -100,9 +110,15 @@ impl PaintResize {
     }
 
     /// A press: begins a resize when it is the gesture's chord on a tool it resizes, and says whether it did, so the
-    /// tool paints nothing.
+    /// tool paints nothing. In the Eraser's Block mode the chord is claimed without beginning a resize (#17696).
     pub(crate) fn press(&mut self, app: &mut PhotocraftApp, pointer: &ToolPointer, cx: &mut ToolContext<'_>) -> bool {
-        if !applies(app.ui.tool) || !BrushResize::chord(pointer.button, pointer.mods) {
+        if !BrushResize::chord(pointer.button, pointer.mods) {
+            return false;
+        }
+        if crate::eraser_ui::block_mode(app, app.ui.tool) {
+            return true;
+        }
+        if !applies(app) {
             return false;
         }
         let Some(space) = cx.space() else { return false };
@@ -228,6 +244,25 @@ impl PaintResize {
         if cancel && self.opacity_changed {
             after.opacity = self.start_opacity;
         }
+        // #17618: the HUD opacity drag can reach 0 % while `tools.setBrush` keeps its 1 % floor for
+        // typed input, digit keys and default command callers (#11812). A cancel that restores a start
+        // value of 0 % takes the same path, so Escape does not raise it to 1 %.
+        if !vary && !tolerance && after.opacity < 0.01 {
+            if before != after {
+                let p = serde_json::json!({
+                    "brush": {"size": after.size, "opacity": after.opacity},
+                    "coalesce": format!("brush-resize:{}", self.key),
+                    "allowZeroOpacity": true,
+                });
+                if let Err(e) = app.run("tools.setBrush", p) {
+                    app.ui.status = e;
+                }
+            }
+            if !cancel {
+                self.opacity_changed |= app.session.tools.brush.opacity.to_bits() != before.opacity.to_bits();
+            }
+            return;
+        }
         crate::panels::brush_panel::commit_keyed(app, &before, &after, Some(format!("brush-resize:{}", self.key)));
         if !cancel {
             self.opacity_changed |= app.session.tools.brush.opacity.to_bits() != before.opacity.to_bits();
@@ -265,3 +300,11 @@ mod brush_resize_opacity_rate_tests;
 #[cfg(test)]
 #[path = "mixer_hud_opacity_row_tests.rs"]
 mod mixer_hud_opacity_row_tests;
+
+#[cfg(test)]
+#[path = "brush_resize_opacity_zero_tests.rs"]
+mod brush_resize_opacity_zero_tests;
+
+#[cfg(test)]
+#[path = "eraser_block_mode_resize_tests.rs"]
+mod eraser_block_mode_resize_tests;
