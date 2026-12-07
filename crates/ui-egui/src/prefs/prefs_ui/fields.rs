@@ -237,6 +237,10 @@ pub(super) fn rules(ctx: &egui::Context) -> Vec<SettingRule> {
     tweak(&mut rules, "tools.nudgeBundlePauseMs", |r| r.shown_when("tools.bundleNudges", "true"));
 
     tweak(&mut rules, RESET_WARNING_DIALOGS_ROW, |r| r.label("Reset All Warning Dialogs").custom_rows());
+    // D21 Lienzo: sin buscador de actualizaciones de upstream (`d21_privado`).
+    if !crate::d21_privado::ACTUALIZADOR {
+        tweak(&mut rules, "general.automaticallyCheckUpdates", |r| r.hidden());
+    }
     rules.into_values().collect()
 }
 

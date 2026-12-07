@@ -403,6 +403,7 @@ pub fn menu_rows(app: &PhotocraftApp) -> Vec<Row> {
         Vec::new()
     };
     Customization::new(hidden, colors).apply(&mut rows);
+    crate::d21_privado::quitar_del_menu(&mut rows); // D21 Lienzo: sin enlaces externos.
     rows
 }
 

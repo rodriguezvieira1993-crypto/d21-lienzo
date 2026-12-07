@@ -25,8 +25,9 @@ pub(super) fn start_screen(app: &mut PhotocraftApp, ui: &mut egui::Ui) {
     let thumbs = crate::home_recent_ui::thumbnails(&ctx);
     // The source reads the app, so the page binds copies of the view and the sort and they are written back after.
     let (mut view, mut sort) = (app.ui.chrome.home_recent_view, app.ui.chrome.home_recent_sort);
-    let links = links();
-    let footer = footer_links();
+    // D21 Lienzo: sin Aprender, Sitio web, Discord ni GitHub de upstream.
+    let links = crate::d21_privado::enlaces_de_inicio(links());
+    let footer = crate::d21_privado::enlaces_de_inicio(footer_links());
     let actions = {
         let source = crate::home_recent_ui::source(app, &ctx);
         StartScreen::new(Bind::bound(&mut view), Bind::bound(&mut sort), &recent)

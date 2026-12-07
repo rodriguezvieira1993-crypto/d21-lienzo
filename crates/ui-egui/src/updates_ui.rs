@@ -26,9 +26,14 @@ impl Default for Runtime {
     fn default() -> Self {
         Self {
             #[cfg(not(target_arch = "wasm32"))]
-            updater: stable_updater(crate::os_window::identity(), || {
-                craft::update::updater::Updater::new(&crate::UPDATE_APP, photocraft_engine::build_info::VERSION)
-            }),
+            // D21 Lienzo: el Lienzo se actualiza por el lanzador D21, no por el buscador de upstream.
+            updater: if crate::d21_privado::ACTUALIZADOR {
+                stable_updater(crate::os_window::identity(), || {
+                    craft::update::updater::Updater::new(&crate::UPDATE_APP, photocraft_engine::build_info::VERSION)
+                })
+            } else {
+                None
+            },
             #[cfg(not(target_arch = "wasm32"))]
             result_dialog: None,
             #[cfg(not(target_arch = "wasm32"))]
