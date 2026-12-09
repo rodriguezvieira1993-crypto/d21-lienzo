@@ -133,6 +133,8 @@ struct Estado {
     notas: HashMap<String, String>,
     /// La pestaña «Laura» (el chat) en vez de «Fichas».
     pestana_chat: bool,
+    /// La lista de fichas guardó una posición de scroll que no es un número: volver arriba.
+    lista_arriba: bool,
 }
 
 fn estado() -> std::sync::MutexGuard<'static, Estado> {
@@ -152,6 +154,7 @@ fn estado() -> std::sync::MutexGuard<'static, Estado> {
             abiertos: HashSet::new(),
             notas: HashMap::new(),
             pestana_chat: false,
+            lista_arriba: false,
         })
     })
     .lock()
@@ -581,24 +584,30 @@ fn cuerpo(e: &mut Estado, ui: &mut egui::Ui, ctx: &egui::Context, acciones: &mut
 
     // Lo que ocupa el pie: cuántas elegidas, «Laura hace N a la vez», el botón y un aviso.
     let alto_pie = 118.0;
-    let id_lista = ui.make_persistent_id("d21-atlas-fichas");
-    sanear_scroll(ui.ctx(), id_lista);
-    let salida = egui::ScrollArea::vertical()
+    let mut lista = egui::ScrollArea::vertical()
         .id_salt("d21-atlas-fichas")
         .auto_shrink([false, false])
-        .max_height(alto_lista(ui.available_height(), alto_pie))
-        .show(ui, |ui| {
-            seccion_laura(e, ui, ctx, acciones);
-            if visibles.is_empty() {
-                ui.add_space(8.0);
-                ui.label(RichText::new("No hay fichas en esta vista.").weak());
-            }
-            for f in visibles {
-                tarjeta(e, ui, f, &hoy, acciones);
-                ui.add_space(4.0);
-            }
-        });
-    sanear_scroll(ui.ctx(), salida.id);
+        .max_height(alto_lista(ui.available_height(), alto_pie));
+    if std::mem::take(&mut e.lista_arriba) {
+        lista = lista.scroll_offset(egui::Vec2::ZERO);
+    }
+    let salida = lista.show(ui, |ui| {
+        seccion_laura(e, ui, ctx, acciones);
+        if visibles.is_empty() {
+            ui.add_space(8.0);
+            ui.label(RichText::new("No hay fichas en esta vista.").weak());
+        }
+        for f in visibles {
+            tarjeta(e, ui, f, &hoy, acciones);
+            ui.add_space(4.0);
+        }
+    });
+    // Una configuración ya dañada (posición NaN guardada en `ui.ron`) se cura sola: el cuadro
+    // siguiente vuelve arriba.
+    if !salida.state.unclamped_offset().is_finite() {
+        e.lista_arriba = true;
+        ctx.request_repaint();
+    }
 
     ui.separator();
     pie(e, ui, ctx, &fichas);
@@ -611,17 +620,6 @@ const ALTO_LISTA_FLOTANTE: f32 = 360.0;
 
 fn alto_lista(disponible: f32, alto_pie: f32) -> f32 {
     if disponible.is_finite() { (disponible - alto_pie).max(80.0) } else { ALTO_LISTA_FLOTANTE }
-}
-
-/// Una posición de scroll guardada que no es un número (NaN o infinita) vuelve a cero, para que
-/// una configuración ya dañada se cure sola al abrir el panel.
-fn sanear_scroll(ctx: &egui::Context, id: egui::Id) {
-    if let Some(mut estado) = egui::scroll_area::State::load(ctx, id) {
-        if !estado.offset.is_finite() {
-            estado.offset = egui::Vec2::ZERO;
-            estado.store(ctx, id);
-        }
-    }
 }
 
 /// «3 fichas elegidas · Laura hace [3] a la vez» y «Ejecutar con Laura (3)».
@@ -891,16 +889,6 @@ mod tests {
         assert!(alto_lista(600.0, 118.0) < 600.0, "deja sitio para el pie");
     }
 
-    #[test]
-    fn scroll_guardado_como_nan_vuelve_a_cero() {
-        let ctx = egui::Context::default();
-        let id = egui::Id::new("prueba-scroll");
-        let mut estado = egui::scroll_area::State::default();
-        estado.offset = egui::vec2(0.0, f32::NAN);
-        estado.store(&ctx, id);
-        sanear_scroll(&ctx, id);
-        assert!(egui::scroll_area::State::load(&ctx, id).is_some_and(|s| s.offset.is_finite()));
-    }
 
     #[test]
     fn respuesta_con_largo_y_en_trozos() {
