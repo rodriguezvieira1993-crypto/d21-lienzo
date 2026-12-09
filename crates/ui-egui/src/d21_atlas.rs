@@ -581,10 +581,12 @@ fn cuerpo(e: &mut Estado, ui: &mut egui::Ui, ctx: &egui::Context, acciones: &mut
 
     // Lo que ocupa el pie: cuántas elegidas, «Laura hace N a la vez», el botón y un aviso.
     let alto_pie = 118.0;
-    egui::ScrollArea::vertical()
+    let id_lista = ui.make_persistent_id("d21-atlas-fichas");
+    sanear_scroll(ui.ctx(), id_lista);
+    let salida = egui::ScrollArea::vertical()
         .id_salt("d21-atlas-fichas")
         .auto_shrink([false, false])
-        .max_height((ui.available_height() - alto_pie).max(80.0))
+        .max_height(alto_lista(ui.available_height(), alto_pie))
         .show(ui, |ui| {
             seccion_laura(e, ui, ctx, acciones);
             if visibles.is_empty() {
@@ -596,9 +598,30 @@ fn cuerpo(e: &mut Estado, ui: &mut egui::Ui, ctx: &egui::Context, acciones: &mut
                 ui.add_space(4.0);
             }
         });
+    sanear_scroll(ui.ctx(), salida.id);
 
     ui.separator();
     pie(e, ui, ctx, &fichas);
+}
+
+/// Alto de la lista de fichas. Abierto como ventanita desde la columna de iconos, el panel no
+/// tiene alto disponible finito: con ese valor la posición del scroll se volvía NaN, quedaba
+/// guardada en `ui.ron` y la lista salía vacía para siempre (Alejandro, 2026-12-08).
+const ALTO_LISTA_FLOTANTE: f32 = 360.0;
+
+fn alto_lista(disponible: f32, alto_pie: f32) -> f32 {
+    if disponible.is_finite() { (disponible - alto_pie).max(80.0) } else { ALTO_LISTA_FLOTANTE }
+}
+
+/// Una posición de scroll guardada que no es un número (NaN o infinita) vuelve a cero, para que
+/// una configuración ya dañada se cure sola al abrir el panel.
+fn sanear_scroll(ctx: &egui::Context, id: egui::Id) {
+    if let Some(mut estado) = egui::scroll_area::State::load(ctx, id) {
+        if !estado.offset.is_finite() {
+            estado.offset = egui::Vec2::ZERO;
+            estado.store(ctx, id);
+        }
+    }
 }
 
 /// «3 fichas elegidas · Laura hace [3] a la vez» y «Ejecutar con Laura (3)».
@@ -860,6 +883,24 @@ fn tarjeta(e: &mut Estado, ui: &mut egui::Ui, f: &Ficha, hoy: &str, acciones: &m
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn lista_con_alto_finito_aunque_el_panel_no_tenga_tope() {
+        assert!(alto_lista(f32::INFINITY, 118.0).is_finite());
+        assert!(alto_lista(f32::NAN, 118.0).is_finite());
+        assert!(alto_lista(600.0, 118.0) < 600.0, "deja sitio para el pie");
+    }
+
+    #[test]
+    fn scroll_guardado_como_nan_vuelve_a_cero() {
+        let ctx = egui::Context::default();
+        let id = egui::Id::new("prueba-scroll");
+        let mut estado = egui::scroll_area::State::default();
+        estado.offset = egui::vec2(0.0, f32::NAN);
+        estado.store(&ctx, id);
+        sanear_scroll(&ctx, id);
+        assert!(egui::scroll_area::State::load(&ctx, id).is_some_and(|s| s.offset.is_finite()));
+    }
 
     #[test]
     fn respuesta_con_largo_y_en_trozos() {
