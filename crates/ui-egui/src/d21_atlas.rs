@@ -9,6 +9,7 @@
 //! `%LOCALAPPDATA%\D21\Lienzo\canal.json`, que el launcher reescribe cada vez que arranca).
 //!
 //! La pestaña «Laura» (Fase 5) es el chat con Laura sobre el documento abierto: `d21_atlas/chat.rs`.
+//! Las referencias de cada ficha (miniaturas que se abren como pestaña): `d21_atlas/referencias.rs`.
 //!
 //! Todo vive en este archivo para que la fusión semanal con PhotoCraft no choque: fuera de aquí solo
 //! hay una línea en el registro de paneles, dos comandos y el título del menú «ATLAS».
@@ -25,6 +26,7 @@ use serde_json::{Value, json};
 use crate::PhotocraftApp;
 
 mod chat;
+mod referencias;
 
 /// ATLAS en internet: «Abrir ATLAS» y «Abrir en ATLAS» (la ruta de cada ficha va detrás).
 pub const ATLAS_URL: &str = "https://atlas-app.7iw1lw.easypanel.host";
@@ -478,6 +480,14 @@ pub(crate) fn panel(app: &mut PhotocraftApp, ui: &mut egui::Ui) {
     if estado().pestana_chat {
         chat::panel(app, ui, &ctx);
     }
+    // Las referencias ya bajadas: una imagen se abre como pestaña; lo demás, con su programa.
+    for (ruta, imagen) in referencias::por_abrir() {
+        if imagen {
+            acciones.push(Accion::AbrirPieza(ruta));
+        } else {
+            referencias::abrir_fuera(&ruta);
+        }
+    }
     for a in acciones {
         match a {
             Accion::Abrir(url) => {
@@ -592,7 +602,7 @@ fn cuerpo(e: &mut Estado, ui: &mut egui::Ui, ctx: &egui::Context, acciones: &mut
                 ui.label(RichText::new("No hay fichas en esta vista.").weak());
             }
             for f in visibles {
-                tarjeta(e, ui, f, &hoy, acciones);
+                tarjeta(e, ui, ctx, f, &hoy, acciones);
                 ui.add_space(4.0);
             }
         });
@@ -786,7 +796,7 @@ fn trabajo_ui(e: &mut Estado, ui: &mut egui::Ui, ctx: &egui::Context, t: &Trabaj
     }
 }
 
-fn tarjeta(e: &mut Estado, ui: &mut egui::Ui, f: &Ficha, hoy: &str, acciones: &mut Vec<Accion>) {
+fn tarjeta(e: &mut Estado, ui: &mut egui::Ui, ctx: &egui::Context, f: &Ficha, hoy: &str, acciones: &mut Vec<Accion>) {
     let elegida = e.elegidas.contains(&f.id);
     let mut frame = egui::Frame::group(ui.style());
     if elegida {
@@ -843,6 +853,7 @@ fn tarjeta(e: &mut Estado, ui: &mut egui::Ui, f: &Ficha, hoy: &str, acciones: &m
                     ui.add_space(3.0);
                 }
             }
+            referencias::seccion(ui, ctx, &f.id);
             ui.horizontal(|ui| {
                 if ui.button("Abrir en ATLAS").clicked() {
                     acciones.push(Accion::Abrir(format!("{ATLAS_URL}{}", f.ruta)));
