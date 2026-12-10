@@ -591,21 +591,24 @@ fn cuerpo(e: &mut Estado, ui: &mut egui::Ui, ctx: &egui::Context, acciones: &mut
 
     // Lo que ocupa el pie: cuántas elegidas, «Laura hace N a la vez», el botón y un aviso.
     let alto_pie = 118.0;
-    egui::ScrollArea::vertical()
-        .id_salt("d21-atlas-fichas")
-        .auto_shrink([false, false])
-        .max_height((ui.available_height() - alto_pie).max(80.0))
-        .show(ui, |ui| {
+    // El desplazamiento de craft, como los paneles de PhotoCraft: con `egui::ScrollArea` los cuadros
+    // en que el panel memorizado se repite no aplicaban el desplazamiento suave y la rueda iba a saltos.
+    use craft::ui::contract::{Scroll, ShowContainer as _};
+    use craft::ui::layout_components::Stack;
+    let alto_lista = (ui.available_height() - alto_pie).max(80.0);
+    Stack::new().fill_width().room_height(alto_lista).show(ui, |ui, _| {
+        Stack::new().fill().scroll(Scroll::vertical()).show(ui, |ui, _| {
             seccion_laura(e, ui, ctx, acciones);
             if visibles.is_empty() {
                 ui.add_space(8.0);
                 ui.label(RichText::new("No hay fichas en esta vista.").weak());
             }
-            for f in visibles {
+            for f in visibles.iter().copied() {
                 tarjeta(e, ui, ctx, f, &hoy, acciones);
                 ui.add_space(4.0);
             }
         });
+    });
 
     ui.separator();
     pie(e, ui, ctx, &fichas);
