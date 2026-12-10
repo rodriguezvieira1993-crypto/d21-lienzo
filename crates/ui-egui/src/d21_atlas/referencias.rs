@@ -227,7 +227,12 @@ pub(super) fn seccion(ui: &mut egui::Ui, ctx: &egui::Context, card: &str) {
                                     (true, Some(Mini::Lista(tex))) => {
                                         let [w, h] = tex.size();
                                         let ancho = (ALTO * w as f32 / h.max(1) as f32).clamp(ALTO * 0.5, ALTO * 1.4);
-                                        ui.add(egui::ImageButton::new(egui::Image::new((tex.id(), egui::vec2(ancho, ALTO)))))
+                                        let tam = egui::vec2(ancho, ALTO);
+                                        ui.add(
+                                            egui::Image::new(egui::load::SizedTexture::new(tex.id(), tam))
+                                                .fit_to_exact_size(tam)
+                                                .sense(egui::Sense::click()),
+                                        )
                                     }
                                     (true, Some(Mini::Pidiendo)) => {
                                         ui.add_sized([ALTO, ALTO], egui::Spinner::new())
