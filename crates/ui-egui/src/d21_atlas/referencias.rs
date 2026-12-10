@@ -34,7 +34,7 @@ struct Ref {
 
 enum Lista {
     Pidiendo,
-    Lista { refs: Vec<Ref>, drive_fallo: bool },
+    Hecha { refs: Vec<Ref>, drive_fallo: bool },
     Error(String),
 }
 
@@ -71,7 +71,7 @@ fn ref_de(v: &Value) -> Option<Ref> {
 }
 
 fn lista_de(v: &Value) -> Lista {
-    Lista::Lista {
+    Lista::Hecha {
         refs: v["referencias"].as_array().map(|a| a.iter().filter_map(ref_de).collect()).unwrap_or_default(),
         drive_fallo: v["driveFallo"].as_bool().unwrap_or(false),
     }
@@ -209,7 +209,7 @@ pub(super) fn seccion(ui: &mut egui::Ui, ctx: &egui::Context, card: &str) {
             Some(Lista::Error(m)) => {
                 ui.add(egui::Label::new(RichText::new(m.as_str()).small().color(ROJO)).wrap());
             }
-            Some(Lista::Lista { refs, drive_fallo }) => {
+            Some(Lista::Hecha { refs, drive_fallo }) => {
                 if refs.is_empty() {
                     ui.label(RichText::new("Esta ficha no tiene referencias subidas en ATLAS. Las que estén como enlace van en el brief.").small().weak());
                 }
@@ -294,7 +294,7 @@ mod tests {
               "driveFallo":true}"#,
         )
         .unwrap();
-        let Lista::Lista { refs, drive_fallo } = lista_de(&v) else { panic!("debía ser una lista") };
+        let Lista::Hecha { refs, drive_fallo } = lista_de(&v) else { panic!("debía ser una lista") };
         assert!(drive_fallo);
         assert_eq!(refs.len(), 2, "la que no trae id se descarta");
         assert!(refs[0].imagen && !refs[1].imagen);
