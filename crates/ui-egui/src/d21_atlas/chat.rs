@@ -350,6 +350,18 @@ pub(super) fn panel(app: &mut PhotocraftApp, ui: &mut egui::Ui, ctx: &egui::Cont
 
 type Voz3 = (bool, bool, Option<u64>);
 
+/// El chat se queda en un `ScrollArea` de egui porque baja solo al último mensaje. El panel es una
+/// vista memorizada: un cuadro que la repite no corre el `ScrollArea`, así que el desplazamiento
+/// suave de la rueda iba a saltos. Mientras quede desplazamiento por aplicar con el puntero encima,
+/// o se arrastre la barra, se pide el cuadro siguiente al runtime de craft.
+fn seguir_desplazando<R>(ui: &egui::Ui, salida: &egui::scroll_area::ScrollAreaOutput<R>) {
+    let encima = ui.rect_contains_pointer(salida.inner_rect);
+    let pendiente = ui.input(|i| i.smooth_scroll_delta != egui::Vec2::ZERO || i.pointer.is_decidedly_dragging());
+    if encima && pendiente {
+        craft::ui::runtime::frame::request_repaint_after(ui.ctx(), 0.0);
+    }
+}
+
 fn cuerpo(c: &mut Conversacion, ui: &mut egui::Ui, doc: &Doc, acciones: &mut Vec<Accion>, voz_ui: Voz3) {
     ui.add_space(2.0);
     ui.add(egui::Label::new(RichText::new(format!("Laura ve este documento: {} · {} × {}", recortar(&doc.nombre, 40), doc.ancho, doc.alto)).small().weak()).wrap());
@@ -357,7 +369,7 @@ fn cuerpo(c: &mut Conversacion, ui: &mut egui::Ui, doc: &Doc, acciones: &mut Vec
 
     let pensando = c.vista.as_ref().is_some_and(|v| v.pensando);
     let alto_redactor = 150.0;
-    egui::ScrollArea::vertical()
+    let salida = egui::ScrollArea::vertical()
         .id_salt(("d21-chat", doc.id))
         .auto_shrink([false, false])
         .stick_to_bottom(true)
@@ -391,6 +403,7 @@ fn cuerpo(c: &mut Conversacion, ui: &mut egui::Ui, doc: &Doc, acciones: &mut Vec
                 }
             }
         });
+    seguir_desplazando(ui, &salida);
 
     ui.separator();
     redactor(c, ui, doc, acciones, pensando, voz_ui);

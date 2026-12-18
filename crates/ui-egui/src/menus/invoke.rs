@@ -90,6 +90,7 @@ pub fn invoke(app: &mut PhotocraftApp, ctx: &egui::Context, id: &str, params: Va
     if matches!(id, "image.mode.grayscale" | "image.mode.bits32")
         && (params.is_null() || params.as_object().is_some_and(|object| object.is_empty()))
         && let Some(prompt) = crate::dialogs::mode_change_vibrance::ask(app, id)
+            .or_else(|| (id == "image.mode.grayscale").then(|| crate::dialogs::grayscale_mode_prompt::ask(app)).flatten())
     {
         return prompt.map(dialog_reply);
     }
@@ -101,6 +102,10 @@ pub fn invoke(app: &mut PhotocraftApp, ctx: &egui::Context, id: &str, params: Va
     // An item the menu greys for the layer selection opens nothing when invoked anyway (#18501).
     if let Some(why) = crate::enable_rules::refusal(app, id, &params) {
         return Err(why);
+    }
+    // The View items the menu greys with no document open change nothing then, so no later document opens flipped (#19551).
+    if crate::view_cmds::needs_document(id) && app.session.active().is_none() {
+        return Err(tl!("No document is open.").into());
     }
     if crate::discard_ui::intercept(app, id, &params) {
         return Ok(Value::Null);
